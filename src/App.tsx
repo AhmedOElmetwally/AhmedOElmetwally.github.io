@@ -38,21 +38,21 @@ const portfolioSearchItems: PortfolioSearchItem[] = [
     title: "ETAP Relay Coordination",
     category: "Power-System Protection",
     summary: "Six-position overcurrent coordination with approximately 0.4 s grading intervals.",
-    href: "#technical-project-02",
+    href: "#project-02",
     keywords: ["etap", "relay coordination", "overcurrent", "fault analysis", "protection"],
   },
   {
     title: "Revit MEP Electrical Parking Design",
     category: "Electrical Design & BIM",
     summary: "A 12-sheet coordinated package covering seven electrical and low-voltage systems.",
-    href: "#technical-project-03",
+    href: "#project-03",
     keywords: ["revit mep", "electrical design", "bim", "fire alarm", "security", "conduit", "cable tray"],
   },
   {
     title: "AutoCAD Electrical MCC & Panel Layout",
     category: "Electrical Design",
     summary: "Motor-control schematics, component tagging, wire numbering and panel-layout documentation.",
-    href: "#technical-project-05",
+    href: "#project-05",
     keywords: ["autocad electrical", "mcc", "motor control", "panel layout", "schematic", "electrical drawings"],
   },
   {
@@ -66,28 +66,28 @@ const portfolioSearchItems: PortfolioSearchItem[] = [
     title: "60 V Battery Swapping Station",
     category: "Battery Systems",
     summary: "Physical prototype with protected charging, monitoring, secure bays and thermal cut-off.",
-    href: "#technical-project-06",
+    href: "#project-06",
     keywords: ["battery swapping", "lithium-ion", "charging protection", "thermal monitoring", "prototype validation", "battery safety"],
   },
   {
     title: "EV Charging & Power Conversion",
     category: "Graduate Engineering Projects",
-    summary: "CC-CV charging, onboard charging, active power decoupling and DAB or SAB conversion.",
-    href: "#technical-project-09",
+    summary: "Constant-current and constant-voltage charging, on-board charging, active power decoupling and isolated converter studies.",
+    href: "#project-09",
     keywords: ["ev charging", "cc-cv", "onboard charger", "obc", "active power decoupling", "dab", "sab"],
   },
   {
     title: "Generation Economics & Dispatch",
     category: "Power-System Economics",
     summary: "Constrained dispatch, incremental cost, tariffs, transmission losses and penalty factors.",
-    href: "#technical-project-13",
+    href: "#project-13",
     keywords: ["economic dispatch", "generation economics", "incremental cost", "tariffs", "transmission losses", "penalty factors"],
   },
   {
     title: "Distribution, Lighting & Utilization",
     category: "Electrical Utilization",
     summary: "Lighting, feeders, distribution boards, electric traction and industrial heating calculations.",
-    href: "#technical-project-14",
+    href: "#project-14",
     keywords: ["lighting", "distribution", "feeders", "distribution boards", "electric traction", "industrial heating"],
   },
   {
@@ -107,14 +107,14 @@ const portfolioSearchItems: PortfolioSearchItem[] = [
   {
     title: "Engineering Expertise",
     category: "Skills & Tools",
-    summary: "Verified electrical, analytical, project and technical operations capabilities.",
+    summary: "Electrical, analytical, project and technical operations skills demonstrated through professional work, projects and training.",
     href: "#expertise",
     keywords: ["matlab", "simulink", "excel", "power bi", "power query", "project management", "technical skills"],
   },
   {
     title: "Certifications & Training",
     category: "Professional Development",
-    summary: "Honour Roll recognition, electrical design, power distribution, renewable energy, AI, procurement and OSPE membership evidence.",
+    summary: "Honour Roll recognition, electrical design, power distribution, renewable energy, AI, procurement and OSPE membership credentials.",
     href: "#certifications",
     keywords: ["certifications", "training", "honour roll", "academic recognition", "ospe", "professional membership", "generative ai", "procurement", "schneider electric"],
   },
@@ -157,14 +157,14 @@ const featuredItems: FeaturedItem[] = [
     category: "Professional Energy Analysis",
     title: "Ontario Electricity Market & Facility Cost Analysis",
     description:
-      "Built a three-year Ontario electricity-price forecast and facility billing model using IESO and Hydro One data. The work also supported incentive, solar-supplier and PPA or VPPA analysis for senior decision-making.",
+      "Built a three-year Ontario electricity-price forecast and facility billing model using data from Ontario's Independent Electricity System Operator and Hydro One. The work also supported incentive research, solar-supplier evaluation, and power purchase agreement or virtual power purchase agreement analysis for senior decision-making.",
     highlights: ["Ontario market", "Facility billing", "Renewable procurement"],
     tools: ["IESO", "Hydro One", "Forecasting", "Billing models"],
     metrics: [
-      { value: "3 years", label: "Electricity-price forecast" },
-      { value: "9.89", label: "Forecast MAE", note: "$/MWh" },
-      { value: "$50M+", label: "CAD incentives identified" },
-      { value: "14 + 11", label: "Solar suppliers + PPA/VPPA studies" },
+      { value: "3 years", label: "Ontario electricity-price forecast", note: "Built in Excel and Power Query to support facility cost planning." },
+      { value: "9.89", label: "Mean absolute error in $/MWh", note: "Measured the forecast against historical hourly market prices." },
+      { value: "$50M+", label: "CAD incentives identified", note: "Reviewed energy and industrial funding opportunities for PowerCo Canada." },
+      { value: "14 + 11", label: "Solar suppliers and procurement studies", note: "Compared 14 suppliers and 11 PPA or VPPA case studies." },
     ],
   },
   {
@@ -175,24 +175,24 @@ const featuredItems: FeaturedItem[] = [
     highlights: ["Supplier quality", "Corrective actions", "Process improvement"],
     tools: ["Technical review", "SOPs", "RACI", "Action tracking"],
     metrics: [
-      { value: "84%", label: "Supplier issues resolved", note: "of 433 issues" },
-      { value: "Up to 66%", label: "Downtime reduction", note: "across 53 teams" },
-      { value: "103K", label: "Devices recycled or refurbished" },
-      { value: "≈US$120K", label: "Savings" },
+      { value: "84%", label: "Supplier issues resolved", note: "Closed 84% of 433 cases through technical reviews and corrective-action follow-up." },
+      { value: "Up to 66%", label: "Downtime reduction across 53 teams", note: "Clarified unclaimed tasks using SOPs, RACI matrices, Gantt planning and clear ownership." },
+      { value: "103K", label: "Telecom devices recovered", note: "Recycled 22,000 ADSL units and refurbished 81,000 VDSL units for reuse." },
+      { value: "≈US$120K", label: "Savings from the recovery program", note: "Achieved through supplier negotiations and a revised business plan." },
     ],
   },
   {
     category: "Power Systems",
     title: "Modified IEEE 14-Bus Power-System Analysis",
     description:
-      "Led a two-person graduate project covering load flow, sequence-network fault calculations, voltage stability, N-1 contingency and transfer-capability analysis on a modified IEEE 14-bus system.",
-    highlights: ["57.25 MW N-1 secure ATC", "39.873 kA three-phase fault", "8-iteration power flow"],
+      "Led a two-person graduate project covering normal power flow, fault calculations, voltage stability and transfer limits on a modified IEEE 14-bus network. The study also tested whether the system could continue operating after one transmission line was disconnected.",
+    highlights: ["57.25 MW secure transfer limit after a line outage", "39.873 kA three-phase fault", "45% load increase tested"],
     tools: ["PSAT", "MATLAB", "Simulink", "Continuation power flow"],
     media: [
       {
         src: "/assets/featured/power-system-pv.png",
         alt: "PV curves at Bus 11 comparing the base case and a Line 2-4 outage",
-        caption: "Bus 11 PV curves showing the reduced voltage-stability margin after the Line 2-4 outage.",
+        caption: "Power-voltage curves at Bus 11 show how much additional load the system could support before voltage instability. After Line 2-4 was disconnected, the curve reached its limit earlier, indicating a smaller stability margin.",
       },
     ],
     links: [{ label: "View Project Report", href: "/reports/ieee-14-bus-project-report.pdf" }],
@@ -201,25 +201,22 @@ const featuredItems: FeaturedItem[] = [
     category: "EV Batteries & Charging Systems",
     title: "60 V Battery Swapping Station for Electric Scooters",
     description:
-      "Led a four-person capstone team from electrical design and battery-system integration through prototype validation. The station combined protected charging bays, voltage and temperature monitoring, secure locking and automated charging control.",
-    highlights: ["Physical prototype", "45°C charging cut-off", "117-page thesis"],
+      "Led a four-person team to design and build a station where electric-scooter users could exchange a discharged battery for a fully charged one. Three charging chambers used circuit breakers, relays, voltage and temperature monitoring, and mechanical and electrical interlocks to protect the batteries and control access.",
+    highlights: ["Physical prototype", "45°C charging cut-off"],
     tools: ["ETAP", "AutoCAD", "Lithium-ion Battery System", "Charging Protection", "Voltage & Temperature Monitoring", "Prototype Validation"],
     media: [
       {
         src: "/assets/featured/battery-prototype.jpg",
         alt: "Completed battery swapping station prototype beside an electric scooter",
-        caption: "Completed physical prototype with three battery bays and the electric scooter used for validation.",
+        caption: "Working three-chamber station built to hold and charge replacement scooter batteries, control access through electrical and mechanical interlocks, and support safe battery exchanges during testing.",
       },
       {
         src: "/assets/featured/battery-schematic.png",
         alt: "Battery swapping station control and charging schematic",
-        caption: "Control architecture linking battery sensors, protection relays, chargers and solenoid locks.",
+        caption: "Electrical control diagram showing how each charger, voltage and temperature sensor, protection relay and chamber lock worked together to charge batteries safely and prevent unauthorized access.",
       },
     ],
-    links: [
-      { label: "View Thesis", href: "/reports/battery-swapping-thesis.pdf" },
-      { label: "View Schematic", href: "/reports/battery-system-schematic.pdf" },
-    ],
+    links: [{ label: "View Schematic", href: "/reports/battery-system-schematic.pdf" }],
   },
   {
     category: "Electrical Design & BIM",
@@ -232,17 +229,17 @@ const featuredItems: FeaturedItem[] = [
       {
         src: "/assets/featured/revit-3d.png",
         alt: "Revit MEP three-dimensional electrical conduit coordination sheet",
-        caption: "3D electrical coordination view showing the routed conduit systems across the parking level.",
+        caption: "Three-dimensional Revit view showing how conduit routes for multiple electrical systems were coordinated through the parking level to avoid overlaps with other modelled services.",
       },
       {
         src: "/assets/featured/revit-total-plan.png",
         alt: "Revit MEP coordinated total electrical conduit plan",
-        caption: "Coordinated total conduit plan combining the electrical systems in one drawing.",
+        caption: "Combined conduit plan used to review all electrical routes together, identify conflicts and coordinate the installation before construction.",
       },
       {
         src: "/assets/featured/revit-legend.png",
         alt: "Revit MEP electrical legends and drawing-sheet index",
-        caption: "Project sheet index and electrical legends from the completed drawing package.",
+        caption: "Drawing index and electrical legends that organize the 12-sheet package and define the symbols used across the coordinated plans.",
       },
     ],
     links: [
@@ -253,10 +250,10 @@ const featuredItems: FeaturedItem[] = [
 ];
 
 const impactStats = [
-  { value: "93.13%", label: "MEng academic average", note: "University of Windsor | Honour Roll" },
-  { value: "$50M+", label: "CAD incentives identified", note: "Energy and industrial opportunities" },
-  { value: "103K", label: "Devices recovered", note: "Recycled or refurbished telecom equipment" },
-  { value: "Up to 66%", label: "Downtime reduction", note: "Process improvement across 53 teams" },
+  { value: "93.13%", label: "Master of Engineering average", note: "University of Windsor, Honour Roll recognition" },
+  { value: "$50M+", label: "CAD incentives identified at PowerCo", note: "Energy and industrial funding opportunities reviewed for procurement planning" },
+  { value: "103K", label: "Telecom devices recovered at Telecom Egypt", note: "22,000 ADSL units recycled and 81,000 VDSL units refurbished for reuse" },
+  { value: "Up to 66%", label: "Operational downtime reduced at Telecom Egypt", note: "Improved task ownership across 53 teams using SOPs, RACI matrices and Gantt planning" },
 ];
 
 const expertiseGroups = [
@@ -403,7 +400,7 @@ function ParticleCanvas() {
       frame = window.requestAnimationFrame(animate);
     };
 
-    const onPointerMove = (event: globalThis.PointerEvent) => {
+    const onPointerMove = (event: PointerEvent) => {
       const rect = canvas.getBoundingClientRect();
       pointer.x = event.clientX - rect.left;
       pointer.y = event.clientY - rect.top;
@@ -512,21 +509,12 @@ function FeaturedWork() {
             <h2 id="featured-title">Featured Engineering Work</h2>
           </div>
           <p className="section-intro">
-            Professional results and authentic engineering evidence, selected for technical depth,
-            measurable impact and relevance to electrical engineering roles.
+            Selected engineering projects and professional results, with the problem, method
+            and outcome explained for each.
           </p>
         </header>
 
         <div className="featured-stage-shell">
-          <button
-            className="project-edge-button is-previous"
-            type="button"
-            aria-label="Previous featured project"
-            onClick={() => selectItem(activeIndex - 1)}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
-          </button>
-
           <div className="featured-stage" aria-live="polite">
             <div className="featured-visual">
             <div className="featured-index" aria-hidden="true">{String(activeIndex + 1).padStart(2, "0")}</div>
@@ -543,16 +531,18 @@ function FeaturedWork() {
               </div>
             ) : current.media ? (
               <div className="featured-media-shell">
-                <div className="featured-media-frame">
-                  {current.media.map((media, index) => (
-                    <img
-                      key={media.src}
-                      className={index === activeMediaIndex ? "is-active" : ""}
-                      src={media.src}
-                      alt={media.alt}
-                      loading={activeIndex === 2 && index === 0 ? "eager" : "lazy"}
-                    />
-                  ))}
+                <div className="featured-media-visual">
+                  <div className="featured-media-frame">
+                    {current.media.map((media, index) => (
+                      <img
+                        key={media.src}
+                        className={index === activeMediaIndex ? "is-active" : ""}
+                        src={media.src}
+                        alt={media.alt}
+                        loading={activeIndex === 2 && index === 0 ? "eager" : "lazy"}
+                      />
+                    ))}
+                  </div>
                   {current.media.length > 1 && (
                     <div className="media-overlay-nav" aria-label="Project image navigation">
                       <button
@@ -618,14 +608,24 @@ function FeaturedWork() {
             </article>
           </div>
 
-          <button
-            className="project-edge-button is-next"
-            type="button"
-            aria-label="Next featured project"
-            onClick={() => selectItem(activeIndex + 1)}
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-          </button>
+          <div className="featured-stage-controls" aria-label="Featured project navigation">
+            <button
+              className="project-edge-button is-previous"
+              type="button"
+              aria-label="Previous featured project"
+              onClick={() => selectItem(activeIndex - 1)}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button
+              className="project-edge-button is-next"
+              type="button"
+              aria-label="Next featured project"
+              onClick={() => selectItem(activeIndex + 1)}
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
         </div>
 
         <div className="featured-controls">
@@ -712,8 +712,8 @@ function AboutExpertise() {
               <h2 id="expertise-title">Technical range,<br />organized with purpose.</h2>
             </div>
             <p>
-              A verified mix of electrical engineering, energy, design, supplier and project capabilities.
-              Each area is supported by academic projects, professional work or documented technical training.
+              Skills and tools demonstrated through academic projects, professional work and
+              documented technical training.
             </p>
           </header>
 
@@ -740,28 +740,28 @@ function AboutExpertise() {
 
 function ProfessionalExperience() {
   const powercoMedia: FeaturedMedia[] = [
-    { src: "/assets/experience/powerco/powerco-campus.webp", alt: "Ahmed ElMetwally outside PowerCo Canada", caption: "At PowerCo Canada during the engineering co-op term." },
-    { src: "/assets/experience/powerco/powerco-meeting-edited.webp", alt: "Ahmed ElMetwally participating in a PowerCo meeting", caption: "Edited meeting image with sensitive information removed." },
-    { src: "/assets/experience/powerco/powerco-presentation.webp", alt: "Ahmed ElMetwally presenting PowerCo engineering co-op work", caption: "Presenting the co-op research scope and technical work to an academic audience." },
+    { src: "/assets/experience/powerco/powerco-campus.webp", alt: "Ahmed ElMetwally outside PowerCo Canada", caption: "At PowerCo Canada during the four-month engineering co-op supporting energy-market analysis and procurement research." },
+    { src: "/assets/experience/powerco/powerco-meeting-edited.webp", alt: "Ahmed ElMetwally presenting battery-materials and energy-market findings to the PowerCo procurement team", caption: "Presenting battery-materials and energy-market findings to the procurement team and senior leadership, including current market updates and industry trends." },
+    { src: "/assets/experience/powerco/powerco-presentation.webp", alt: "Ahmed ElMetwally speaking at a Western University energy event", caption: "Presented at a Western University energy event to 100+ students and industry representatives from major Ontario companies, discussing energy markets, batteries and battery materials, Canadian government incentives, and sustainability." },
   ];
   const mediaBuyerMedia: FeaturedMedia[] = [
-    { src: "/assets/experience/media-buying/141843.webp", alt: "Campaign dashboard showing multi-client advertising performance", caption: "Campaign portfolio view used to compare spend, cost per result, reach and impressions." },
-    { src: "/assets/experience/media-buying/141902.webp", alt: "Campaign dashboard showing engagement and message results", caption: "Performance view covering engagement, message conversations and audience reach." },
-    { src: "/assets/experience/media-buying/141926.webp", alt: "Campaign dashboard showing traffic and lead results", caption: "Campaign evidence covering traffic, leads and cost-per-result monitoring." },
-    { src: "/assets/experience/media-buying/141403.webp", alt: "Campaign dashboard for a separate client advertising account", caption: "Client-level account view used for budget and delivery review." },
-    { src: "/assets/experience/media-buying/141619.webp", alt: "E-commerce campaign dashboard showing purchase results", caption: "E-commerce campaigns reviewed by spend, purchases and cost per purchase." },
-    { src: "/assets/experience/media-buying/141711.webp", alt: "Campaign dashboard showing active message campaigns", caption: "Active and completed campaign results used to compare delivery and acquisition cost." },
-    { src: "/assets/experience/media-buying/142237.webp", alt: "Shopify theme dashboard for an e-commerce store", caption: "Shopify storefront administration and theme performance view." },
-    { src: "/assets/experience/media-buying/142311.webp", alt: "Shopify theme editor for an e-commerce storefront", caption: "Storefront theme configuration supporting campaign landing-page delivery." },
+    { src: "/assets/experience/media-buying/141843.webp", alt: "Campaign dashboard showing multi-client advertising performance", caption: "Multi-client campaign dashboard used to compare advertising spend, audience reach, impressions and cost per result before reallocating budgets." },
+    { src: "/assets/experience/media-buying/141902.webp", alt: "Campaign dashboard showing engagement and message results", caption: "Campaign results used to monitor engagement, customer-message conversations and the cost of reaching each audience." },
+    { src: "/assets/experience/media-buying/141926.webp", alt: "Campaign dashboard showing traffic and lead results", caption: "Traffic and lead-generation results used to compare campaign delivery and cost per acquired result." },
+    { src: "/assets/experience/media-buying/141403.webp", alt: "Campaign dashboard for a separate client advertising account", caption: "Client account view used to review budget use, campaign delivery and performance against the campaign objective." },
+    { src: "/assets/experience/media-buying/141619.webp", alt: "E-commerce campaign dashboard showing purchase results", caption: "E-commerce results reviewed by advertising spend, completed purchases and cost per purchase." },
+    { src: "/assets/experience/media-buying/141711.webp", alt: "Campaign dashboard showing active message campaigns", caption: "Active and completed message campaigns compared by delivery volume and customer-acquisition cost." },
+    { src: "/assets/experience/media-buying/142237.webp", alt: "Shopify theme dashboard for an e-commerce store", caption: "Shopify storefront administration used to prepare the online store for campaign traffic and product promotion." },
+    { src: "/assets/experience/media-buying/142311.webp", alt: "Shopify theme editor for an e-commerce storefront", caption: "Storefront theme editor used to configure campaign landing pages and keep the customer journey consistent with the advertisements." },
   ];
   const khaldaMedia: FeaturedMedia[] = [
     { src: "/assets/experience/khalda/field-training.webp", alt: "Ahmed ElMetwally at a Khalda Petroleum field site", caption: "Electrical maintenance training in an operating oil and gas field environment." },
   ];
   const solarMedia: FeaturedMedia[] = [
-    { src: "/assets/experience/smart-solar/inverter-cabling.webp", alt: "Solar inverter and three-phase cabling", caption: "Inverter installation and three-phase cable terminations on the rooftop PV project." },
-    { src: "/assets/experience/smart-solar/rooftop-array.webp", alt: "Commercial rooftop photovoltaic array", caption: "Installed photovoltaic modules across the commercial rooftop." },
-    { src: "/assets/experience/smart-solar/cable-tray-routing.webp", alt: "Cable tray routing between photovoltaic module rows", caption: "Cable-tray and routing work between photovoltaic module rows." },
-    { src: "/assets/experience/smart-solar/pv-array-and-walkway.webp", alt: "Photovoltaic array and maintenance walkway", caption: "Completed array sections with coordinated service access and cable pathways." },
+    { src: "/assets/experience/smart-solar/inverter-cabling.webp", alt: "Solar inverter and three-phase cabling", caption: "Inverter and three-phase cable connections installed as part of the 500 kW factory rooftop solar system." },
+    { src: "/assets/experience/smart-solar/rooftop-array.webp", alt: "Commercial rooftop photovoltaic array", caption: "Photovoltaic modules mounted across the factory roof to form the main generating array." },
+    { src: "/assets/experience/smart-solar/cable-tray-routing.webp", alt: "Cable tray routing between photovoltaic module rows", caption: "Cable trays routed between module rows to organize and protect the electrical connections leading toward the inverters." },
+    { src: "/assets/experience/smart-solar/pv-array-and-walkway.webp", alt: "Photovoltaic array and maintenance walkway", caption: "Completed module rows with service walkways maintained for safe installation, inspection and future maintenance." },
   ];
   const europeMedia: FeaturedMedia[] = [
     { src: "/assets/experience/europe-education/industry-visit.webp", alt: "Europ Education technical training group at an industrial facility", caption: "Technical training group during an energy and industrial facility visit in Italy." },
@@ -830,6 +830,42 @@ function ProfessionalExperience() {
       detail:
         "Resolved 84% of 433 supplier issues through technical reviews, corrective action plans and cross-team follow-up.",
     },
+    {
+      number: "05",
+      title: "Quality inspections and supplier acceptance",
+      detail:
+        "Supported reliable equipment acceptance by inspecting random samples of refurbished units for condition, functionality, accessories and packaging, then reviewing supplier trial output before approval.",
+    },
+    {
+      number: "06",
+      title: "End-to-end acceptance control",
+      detail:
+        "Managed acceptance records for 103,000 recovered devices from purchase order through preliminary and final acceptance, coordinating suppliers, inspections, approvals and closeout documentation.",
+    },
+    {
+      number: "07",
+      title: "Supplier qualification and performance",
+      detail:
+        "Strengthened supplier oversight by supporting registration, qualification and annual performance reviews, then documenting improvement actions based on management feedback.",
+    },
+    {
+      number: "08",
+      title: "Project and commercial coordination",
+      detail:
+        "Kept supplier work moving by tracking schedules, deliverables, purchase requisitions and orders, invoices, payment approvals, risks, issues, changes, meeting actions and progress reports.",
+    },
+    {
+      number: "09",
+      title: "Sustainability and management reporting",
+      detail:
+        "Supported sustainability and management reporting by collecting operational data, coordinating stakeholders and preparing technical documentation and senior-leadership presentations across technical operations.",
+    },
+    {
+      number: "10",
+      title: "Remote acceptance and continuity planning",
+      detail:
+        "Evaluated vendor software for remote site acceptance and supported crisis-management planning to maintain technical acceptance activities when normal on-site workflows were disrupted.",
+    },
   ];
 
   const telecomTools = [
@@ -856,9 +892,9 @@ function ProfessionalExperience() {
     },
     {
       number: "02",
-      title: "Rotating and power equipment",
+      title: "Electrical machines and power equipment",
       detail:
-        "Supported preventive and corrective maintenance activities involving ESP motors, transformers and variable speed drives.",
+        "Supported preventive and corrective maintenance activities involving electric motors, electric submersible pump (ESP) motors, power transformers and variable-speed drives (VSDs).",
     },
     {
       number: "03",
@@ -883,33 +919,33 @@ function ProfessionalExperience() {
   const solarContributions = [
     {
       number: "01",
-      title: "PV layout and mounting",
+      title: "Factory rooftop solar installation",
       detail:
-        "Supported rooftop PV layout work and module mounting activities for a 500 kW installation.",
+        "Helped position and mount photovoltaic modules across a factory roof while maintaining access paths for installation and future maintenance.",
     },
     {
       number: "02",
-      title: "Cabling and inverter setup",
+      title: "Electrical connections and inverter setup",
       detail:
-        "Assisted with project cabling and inverter setup as the system progressed through installation.",
+        "Supported cable-tray routing, array and inverter cable connections, and inverter setup as the 500 kW system progressed through construction.",
     },
     {
       number: "03",
-      title: "Testing, commissioning and HSE",
+      title: "Testing, commissioning and site safety",
       detail:
-        "Supported system testing and commissioning activities while following site HSE requirements.",
+        "Assisted with pre-commissioning checks and system testing while following rooftop HSE and electrical-safety requirements.",
     },
   ];
 
   const solarTools = [
-    "Rooftop Solar PV",
-    "PV Layout",
+    "Factory Rooftop Solar",
+    "Module Placement",
     "Module Mounting",
-    "Electrical Cabling",
+    "Solar Cable Connections",
     "Inverter Setup",
     "System Testing",
     "Commissioning Support",
-    "HSE",
+    "Site Safety",
   ];
 
   return (
@@ -918,7 +954,7 @@ function ProfessionalExperience() {
         <header className="experience-heading">
           <div>
             <p className="section-label section-label-light">Professional Experience</p>
-            <h2 id="experience-title">Industry work,<br />measured clearly.</h2>
+            <h2 id="experience-title">Engineering work.<br />Measurable results.</h2>
           </div>
           <p>
             Industry experience across energy analysis, procurement research, supplier quality,
@@ -964,21 +1000,21 @@ function ProfessionalExperience() {
             <div className="role-metrics" aria-label="PowerCo selected results">
               <div>
                 <strong>9.89</strong>
-                <span>$/MWh forecast MAE</span>
+                <span>Mean absolute error in $/MWh for the three-year Ontario electricity-price forecast.</span>
               </div>
               <div>
                 <strong>$50M+ CAD</strong>
-                <span>Incentives identified</span>
+                <span>Energy and industrial incentives identified to support PowerCo procurement planning.</span>
               </div>
               <div>
                 <strong>14 + 11</strong>
-                <span>Suppliers + PPA/VPPA studies</span>
+                <span>Compared 14 solar suppliers and 11 PPA or VPPA case studies for renewable electricity decisions.</span>
               </div>
             </div>
 
             <div className="role-body">
               <div className="role-contributions">
-                <p className="role-subheading">Selected contributions</p>
+                <p className="role-subheading">Contributions</p>
                 <div className="contribution-list">
                   {powercoContributions.map((item) => (
                     <div className="contribution-item" key={item.number}>
@@ -1010,7 +1046,7 @@ function ProfessionalExperience() {
               </aside>
             </div>
             <div className="role-evidence experience-media">
-              <p className="role-subheading">Experience gallery</p>
+              <p className="role-subheading">PowerCo experience</p>
               <ProjectMediaCarousel media={powercoMedia} label="PowerCo Canada experience" />
             </div>
           </div>
@@ -1058,25 +1094,25 @@ function ProfessionalExperience() {
             <div className="role-metrics role-metrics-four" aria-label="Telecom Egypt selected results">
               <div>
                 <strong>84%</strong>
-                <span>Of 433 supplier issues resolved</span>
+                <span>Resolved 84% of 433 supplier issues through technical reviews and corrective-action follow-up.</span>
               </div>
               <div>
                 <strong>Up to 66%</strong>
-                <span>Downtime reduction across 53 teams</span>
+                <span>Reduced unclaimed-task downtime across 53 teams using SOPs, RACI matrices, Gantt planning and clear ownership.</span>
               </div>
               <div>
                 <strong>103K</strong>
-                <span>Devices recycled or refurbished</span>
+                <span>Recovered 22,000 ADSL units through recycling and 81,000 VDSL units through refurbishment.</span>
               </div>
               <div>
                 <strong>≈ US$120K</strong>
-                <span>Savings secured</span>
+                <span>Saved through supplier negotiations and a revised business plan for the equipment-recovery program.</span>
               </div>
             </div>
 
             <div className="role-body">
               <div className="role-contributions">
-                <p className="role-subheading">Selected contributions</p>
+                <p className="role-subheading">Contributions</p>
                 <div className="contribution-list">
                   {telecomContributions.map((item) => (
                     <div className="contribution-item" key={item.number}>
@@ -1150,15 +1186,15 @@ function ProfessionalExperience() {
             </div>
 
             <div className="role-systems" aria-label="Khalda Petroleum equipment exposure">
-              <div><span>01</span><strong>MV Systems</strong><p>Field maintenance</p></div>
-              <div><span>02</span><strong>ESP Motors</strong><p>Oil-field equipment</p></div>
-              <div><span>03</span><strong>Transformers</strong><p>Power equipment</p></div>
-              <div><span>04</span><strong>VSDs</strong><p>Motor control</p></div>
+              <div><span>01</span><strong>Medium-voltage systems</strong><p>Observed field diagnostics and maintenance activities on the electrical distribution system.</p></div>
+              <div><span>02</span><strong className="role-system-title-long">Electric submersible pump motors</strong><p>Reviewed the motors used to operate pumps in oil wells.</p></div>
+              <div><span>03</span><strong className="role-system-title-long">Power transformers</strong><p>Supported maintenance exposure around equipment that changes voltage levels for field operations.</p></div>
+              <div><span>04</span><strong>Variable-speed drives</strong><p>Reviewed electronic drive systems used to control motor speed and operation.</p></div>
             </div>
 
             <div className="role-body">
               <div className="role-contributions">
-                <p className="role-subheading">Selected experience</p>
+                <p className="role-subheading">Experience</p>
                 <div className="contribution-list">
                   {khaldaContributions.map((item) => (
                     <div className="contribution-item" key={item.number}>
@@ -1190,7 +1226,7 @@ function ProfessionalExperience() {
               </aside>
             </div>
             <div className="role-evidence experience-media">
-              <p className="role-subheading">Field evidence</p>
+              <p className="role-subheading">Field training photo</p>
               <ProjectMediaCarousel media={khaldaMedia} label="Khalda Petroleum field training" />
               <a className="experience-certificate-link" href="/certificates/khalda-petroleum-electrical-training.pdf" target="_blank" rel="noreferrer">View Training Certificate <span>↗</span></a>
             </div>
@@ -1230,21 +1266,15 @@ function ProfessionalExperience() {
             <div className="role-overview">
               <p className="role-overview-label">Role overview</p>
               <p>
-                Supported the installation and commissioning of a 500 kW rooftop photovoltaic
-                system through layout, mounting, cabling, inverter setup and testing activities.
+                Supported construction of a 500 kW solar system on a factory rooftop. The work
+                included positioning and mounting photovoltaic modules, routing and connecting
+                cables, setting up inverters, supporting testing and following site-safety requirements.
               </p>
-            </div>
-
-            <div className="role-systems role-systems-solar" aria-label="Smart Solar project exposure">
-              <div><span>01</span><strong>500 kW</strong><p>Rooftop PV system</p></div>
-              <div><span>02</span><strong>PV Layout</strong><p>Module placement</p></div>
-              <div><span>03</span><strong>Cabling</strong><p>Electrical installation</p></div>
-              <div><span>04</span><strong>Inverters</strong><p>Setup and testing</p></div>
             </div>
 
             <div className="role-body">
               <div className="role-contributions">
-                <p className="role-subheading">Selected experience</p>
+                <p className="role-subheading">Experience</p>
                 <div className="contribution-list">
                   {solarContributions.map((item) => (
                     <div className="contribution-item" key={item.number}>
@@ -1276,7 +1306,7 @@ function ProfessionalExperience() {
               </aside>
             </div>
             <div className="role-evidence experience-media">
-              <p className="role-subheading">Installation evidence</p>
+              <p className="role-subheading">500 kW installation gallery</p>
               <ProjectMediaCarousel media={solarMedia} label="Smart Solar rooftop photovoltaic training" />
               <a className="experience-certificate-link" href="/certificates/smart-solar-training.pdf" target="_blank" rel="noreferrer">View Training Certificate <span>↗</span></a>
             </div>
@@ -1287,11 +1317,11 @@ function ProfessionalExperience() {
           <header className="additional-experience-heading">
             <div>
               <p className="section-label section-label-light">Additional Experience</p>
-              <h3 id="additional-experience-title">Commercial perspective.<br />International exposure.</h3>
+              <h3 id="additional-experience-title">Commercial work.<br />International technical training.</h3>
             </div>
             <p>
-              Supporting experience that adds budgeting, pricing, client coordination and
-              cross-sector technical awareness to the core engineering profile.
+              Additional work in budgeting, pricing, client coordination and international
+              technical training that complements the engineering experience above.
             </p>
           </header>
 
@@ -1308,9 +1338,9 @@ function ProfessionalExperience() {
                 prices, negotiated fees and tracked revenue, margins and return on investment.
               </p>
               <div className="additional-metrics" aria-label="Businex selected results">
-                <div><strong>≈ US$10K</strong><span>Monthly ad budget</span></div>
-                <div><strong>14</strong><span>Client accounts</span></div>
-                <div><strong>≈ US$40K</strong><span>Combined monthly revenue</span></div>
+                <div><strong>≈ US$10K</strong><span>Monthly advertising budget managed across client campaigns</span></div>
+                <div><strong>14</strong><span>Client advertising accounts coordinated</span></div>
+                <div><strong>≈ US$40K</strong><span>Combined monthly revenue tracked across the client portfolio</span></div>
               </div>
               <div className="additional-tags" aria-label="Businex skills">
                 {[
@@ -1323,7 +1353,7 @@ function ProfessionalExperience() {
                 ].map((item) => <span key={item}>{item}</span>)}
               </div>
               <div className="additional-experience-evidence experience-media media-buying-evidence">
-                <p className="role-subheading">Selected campaign evidence</p>
+                <p className="role-subheading">Campaign performance dashboards</p>
                 <ProjectMediaCarousel media={mediaBuyerMedia} label="Media buying campaign results" />
               </div>
             </article>
@@ -1376,17 +1406,17 @@ const ieeeProjectMedia: FeaturedMedia[] = [
   {
     src: "/assets/projects/ieee14/pv-curves.png",
     alt: "Bus 11 PV curves comparing the base case and the Line 2-4 outage",
-    caption: "Continuation power flow at Bus 11. The Line 2-4 outage reduced the voltage-stability margin and maximum loading point.",
+    caption: "Power-voltage curves at Bus 11 show how much additional load the network could support before voltage became unstable. Disconnecting Line 2-4 caused the curve to reach its limit earlier, reducing the system's stability margin.",
   },
   {
     src: "/assets/projects/ieee14/fault-summary.png",
     alt: "Thevenin impedances and calculated fault currents at Bus 6",
-    caption: "Sequence-network results at Bus 6. The three-phase solid fault produced the highest calculated current at 39.873 kA.",
+    caption: "Calculated fault currents at Bus 6. The three-phase solid fault produced the largest current at 39.873 kA, making it the most demanding case for equipment interrupting capacity in this study.",
   },
   {
     src: "/assets/projects/ieee14/atc-summary.png",
     alt: "Available transfer capability summary for the base and Line 2-4 tripped cases",
-    caption: "Available transfer capability fell from 72.70 MW to 57.25 MW after the Line 2-4 outage, which governed the N-1 result.",
+    caption: "Available transfer capability fell from 72.70 MW to 57.25 MW after Line 2-4 was disconnected. The lower value is the N-1 secure limit because the system must remain acceptable after the loss of one component.",
   },
 ];
 
@@ -1409,42 +1439,48 @@ function ProjectMediaCarousel({ media, label }: { media: FeaturedMedia[]; label:
       onKeyDown={onKeyDown}
       aria-label={`${label} image carousel`}
     >
-      <div className="project-media-frame">
-        {media.map((item, index) => (
-          <img
-            key={item.src}
-            className={index === activeMedia ? "is-active" : ""}
-            src={item.src}
-            alt={item.alt}
-            loading="lazy"
-          />
-        ))}
-        <div className="project-media-arrows" aria-label="Project image controls">
-          <button type="button" onClick={() => changeMedia(-1)} aria-label="Previous project image">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
-          </button>
-          <button type="button" onClick={() => changeMedia(1)} aria-label="Next project image">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-          </button>
+      <div className="project-media-visual">
+        <div className="project-media-frame">
+          {media.map((item, index) => (
+            <img
+              key={item.src}
+              className={index === activeMedia ? "is-active" : ""}
+              src={item.src}
+              alt={item.alt}
+              loading="lazy"
+            />
+          ))}
         </div>
+        {media.length > 1 && (
+          <div className="project-media-arrows" aria-label="Project image controls">
+            <button type="button" onClick={() => changeMedia(-1)} aria-label="Previous project image">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button type="button" onClick={() => changeMedia(1)} aria-label="Next project image">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
+        )}
       </div>
       <div className="project-media-footer" aria-live="polite">
         <div>
           <span>{String(activeMedia + 1).padStart(2, "0")} / {String(media.length).padStart(2, "0")}</span>
           <p>{media[activeMedia].caption}</p>
         </div>
-        <div className="project-media-dots" aria-label="Choose a project image">
-          {media.map((item, index) => (
-            <button
-              key={item.src}
-              className={index === activeMedia ? "is-active" : ""}
-              type="button"
-              aria-label={`Show image ${index + 1}`}
-              aria-current={index === activeMedia ? "true" : undefined}
-              onClick={() => setActiveMedia(index)}
-            />
-          ))}
-        </div>
+        {media.length > 1 && (
+          <div className="project-media-dots" aria-label="Choose a project image">
+            {media.map((item, index) => (
+              <button
+                key={item.src}
+                className={index === activeMedia ? "is-active" : ""}
+                type="button"
+                aria-label={`Show image ${index + 1}`}
+                aria-current={index === activeMedia ? "true" : undefined}
+                onClick={() => setActiveMedia(index)}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );
@@ -1456,6 +1492,7 @@ type ProjectDetail = {
 };
 
 type ProjectCaseData = {
+  id: string;
   number: string;
   category: string;
   date: string;
@@ -1503,32 +1540,32 @@ function ProjectEndMarker({ number }: { number: string }) {
 }
 
 const batteryProject: ProjectCaseData = {
-  number: "06",
+  id: "06",
+  number: "01",
   category: "EV Batteries & Charging Systems",
   date: "Sep 2022 to Jul 2023",
   context: "AASTMT | Bachelor Graduation Project",
   title: "60 V Battery Swapping Station for Electric Scooters",
   overview:
-    "Led a four-person capstone team through electrical design, protection work, control integration and physical prototype validation for a three-bay battery swapping station.",
+    "Led a four-person team to design and build a three-bay station where electric-scooter users could exchange a discharged battery for a fully charged one. Mechanical and electrical interlocks controlled access to each chamber, while circuit breakers, relays, voltage monitoring and temperature protection supported safe charging and battery exchange.",
   role: "Project lead | Four-person team",
   tools: "ETAP | AutoCAD | Proteus | Embedded Control",
   media: [
     {
       src: "/assets/featured/battery-prototype.jpg",
       alt: "Completed three-bay battery swapping station prototype beside an electric scooter",
-      caption: "Completed physical prototype with three battery bays and the electric scooter used for project validation.",
+      caption: "Working station with three individual battery chambers beside the electric scooter used for testing. Each chamber could store and charge a replacement battery while interlocks controlled access during the exchange process.",
     },
     {
       src: "/assets/featured/battery-schematic.png",
       alt: "Battery swapping station charging, sensing and control schematic",
-      caption: "Control schematic linking chargers, voltage and temperature sensing, protection relays and chamber locks.",
+      caption: "Control schematic showing how the chargers, sensors, relays and chamber locks were connected so a battery could be charged, monitored and released only under safe operating conditions.",
     },
   ],
   metrics: [
     { value: "60 V", label: "Lithium-ion scooter battery system" },
     { value: "3 bays", label: "Protected charging chambers" },
     { value: "45°C", label: "Automatic charging cut-off threshold" },
-    { value: "117 pages", label: "Engineering thesis and documentation" },
   ],
   objectiveTitle: "Reduce charging delay while protecting batteries during unattended operation.",
   objective:
@@ -1540,14 +1577,12 @@ const batteryProject: ProjectCaseData = {
     { title: "Prototype validation", detail: "Developed and tested a preliminary model before integrating the full physical station, control hardware and electric scooter." },
   ],
   methods: ["Lithium-ion Battery System", "Charging Protection", "Voltage Monitoring", "Temperature Monitoring", "Electrical SLD", "ETAP Load & Protection Work", "PCB Design", "Prototype Validation"],
-  links: [
-    { label: "View Full Thesis", href: "/reports/battery-swapping-thesis.pdf" },
-    { label: "View Control Schematic", href: "/reports/battery-system-schematic.pdf" },
-  ],
+  links: [{ label: "View Control Schematic", href: "/reports/battery-system-schematic.pdf" }],
 };
 
 const revitProject: ProjectCaseData = {
-  number: "03",
+  id: "03",
+  number: "01",
   category: "Electrical Design & BIM",
   date: "June 2026",
   context: "Revit MEP Electrical Design Project",
@@ -1560,24 +1595,24 @@ const revitProject: ProjectCaseData = {
     {
       src: "/assets/featured/revit-3d.png",
       alt: "Revit three-dimensional electrical conduit coordination drawing",
-      caption: "Three-dimensional coordination view showing routed conduit systems across the parking level.",
+      caption: "Three-dimensional Revit view showing how conduit routes for multiple electrical systems were coordinated through the parking level to prevent overlaps with other modelled services.",
     },
     {
       src: "/assets/featured/revit-total-plan.png",
       alt: "Revit parking electrical total plan drawing",
-      caption: "Coordinated total plan bringing the principal electrical systems into one drawing view.",
+      caption: "Combined plan used to compare the main electrical routes in one view, resolve clashes and coordinate the parking-level installation.",
     },
     {
       src: "/assets/featured/revit-legend.png",
       alt: "Revit electrical symbols, schedules and legend sheet",
-      caption: "Legend and documentation sheet with symbols, schedules, tags and equipment information.",
+      caption: "Documentation sheet defining the electrical symbols, schedules, tags and equipment information used throughout the drawing set.",
     },
   ],
   metrics: [
     { value: "12 sheets", label: "Coordinated drawing package" },
-    { value: "7 systems", label: "Electrical and low-voltage scopes" },
+    { value: "7 systems", label: "Lighting, emergency lighting, fire alarm, security, receptacles, cable trays and conduit" },
     { value: "3D BIM", label: "Model-based coordination" },
-    { value: "A3", label: "Issued drawing-sheet format" },
+    { value: "A3", label: "Drawing-sheet size used for the issued package" },
   ],
   objectiveTitle: "Coordinate a complete parking electrical model and drawing set.",
   objective:
@@ -1597,12 +1632,12 @@ const revitProject: ProjectCaseData = {
 
 function ProjectCaseStudy({ project }: { project: ProjectCaseData }) {
   return (
-    <article id={`project-${project.number}`} className="project-case-study project-case-study-secondary" data-project={project.number} aria-labelledby={`project-${project.number}-title`}>
+    <article id={`project-${project.id}`} className="project-case-study project-case-study-secondary" data-project={project.id} aria-labelledby={`project-${project.id}-title`}>
       <ProjectChapterHeader number={project.number} category={project.category} date={project.date} />
       <header className="project-case-header">
         <div>
           <p className="project-case-context">{project.context}</p>
-          <h3 id={`project-${project.number}-title`}>{project.title}</h3>
+          <h3 id={`project-${project.id}-title`}>{project.title}</h3>
         </div>
         <div className="project-case-summary">
           <p className="project-summary-label">Project overview</p>
@@ -1616,7 +1651,7 @@ function ProjectCaseStudy({ project }: { project: ProjectCaseData }) {
       <div className="project-case-visual">
         <ProjectMediaCarousel media={project.media} label={project.title} />
       </div>
-      <div className="project-results" aria-label={`${project.title} selected facts`}>
+      <div className={`project-results project-results-${project.metrics.length}`} aria-label={`${project.title} selected facts`}>
         {project.metrics.map((metric, index) => (
           <div key={metric.label}><span>{String(index + 1).padStart(2, "0")}</span><strong>{metric.value}</strong><p>{metric.label}</p></div>
         ))}
@@ -1665,12 +1700,12 @@ const schneiderSessions = [
 ];
 
 const schneiderPhaseTwoTopics = [
-  { title: "MV switchgear and substations", detail: "Reviewed MV distribution configurations, switchgear classifications, RMUs, GIS and AIS arrangements, service continuity and IEC 62271-200 concepts." },
-  { title: "Coordinated design development", detail: "Worked through BODR, design-development and detailed-design deliverables, including SLDs, panel schedules, cable sizing, voltage drop and equipment layouts." },
-  { title: "MCCs and motor starting", detail: "Studied motor-control centres, motor starters, protection considerations and their relationship to building electrical distribution." },
-  { title: "Power quality and PFC", detail: "Reviewed harmonic sources, resonance, filtering approaches, capacitor-bank selection and detuned-reactor applications for power-factor correction." },
+  { title: "Medium-voltage switchgear and substations", detail: "Reviewed medium-voltage distribution configurations, switchgear classifications, ring main units, gas-insulated and air-insulated arrangements, service continuity and IEC 62271-200 concepts." },
+  { title: "Coordinated design development", detail: "Worked through basis-of-design, design-development and detailed-design deliverables, including single-line diagrams, panel schedules, cable sizing, voltage drop and equipment layouts." },
+  { title: "Motor control and starting", detail: "Studied motor-control centres, motor starters, protection considerations and their relationship to building electrical distribution." },
+  { title: "Power quality and power-factor correction", detail: "Reviewed harmonic sources, resonance, filtering approaches, capacitor-bank selection and detuned-reactor applications for power-factor correction." },
   { title: "Outdoor lighting", detail: "Covered street, parking, tunnel, obstruction and landscape lighting, with DIALux-based configuration and lighting-evaluation exercises." },
-  { title: "Lightning and surge protection", detail: "Reviewed risk assessment, external and internal lightning protection, earthing interfaces, lightning-protection zones and SPD coordination." },
+  { title: "Lightning and surge protection", detail: "Reviewed risk assessment, external and internal lightning protection, earthing interfaces, lightning-protection zones and surge-protection-device coordination." },
 ];
 
 const schneiderProjectMedia: FeaturedMedia[] = [
@@ -1692,22 +1727,12 @@ const schneiderProjectMedia: FeaturedMedia[] = [
   {
     src: "/assets/projects/schneider/electrical-points-layout.png",
     alt: "Electrical points layout around generator, transformer and UPS rooms",
-    caption: "Coordinated electrical-points plan around dedicated generator, transformer, RMU and UPS spaces.",
+    caption: "Electrical-points plan coordinated around dedicated generator, transformer, ring-main-unit and uninterruptible-power-supply rooms.",
   },
   {
     src: "/assets/projects/schneider/multilevel-distribution.png",
     alt: "Multi-level building electrical distribution diagram from the Schneider training practice models",
-    caption: "Multi-level distribution exercise connecting main boards, sub-main boards and downstream loads across building levels.",
-  },
-  {
-    src: "/assets/projects/schneider/phase-2/harmonic-pfc-detuned-reactor.png",
-    alt: "Power factor correction training example showing a detuned reactor resonance result",
-    caption: "Phase 2 power-quality example covering harmonic resonance and detuned-reactor selection for capacitor-bank protection.",
-  },
-  {
-    src: "/assets/projects/schneider/phase-2/coordinated-design-deliverables.png",
-    alt: "Training slide listing coordinated single-line diagram design deliverables",
-    caption: "Phase 2 coordinated-design workflow linking final load distribution, panel schedules, cable sizing, voltage drop, short-circuit calculations and breaker ratings.",
+    caption: "Multi-level distribution exercise showing how the main switchboard supplies sub-main boards and final loads across multiple building levels.",
   },
 ];
 
@@ -1741,7 +1766,7 @@ function SchneiderDistributionProject() {
 
   return (
     <article id="project-04" className="project-case-study schneider-project" data-project="04" aria-labelledby="project-04-title">
-      <ProjectChapterHeader number="04" category="Electrical Distribution Design" date="July to August 2023" />
+      <ProjectChapterHeader number="02" category="Electrical Distribution Design" date="July to August 2023" />
       <header className="project-case-header schneider-project-header">
         <div>
           <p className="project-case-context">Schneider Electric Engineering Lab | Syndicate of Egyptian Engineers</p>
@@ -1750,11 +1775,11 @@ function SchneiderDistributionProject() {
         <div className="project-case-summary">
           <p className="project-summary-label">Training overview</p>
           <p>
-            Completed two certified 24-hour phases. Phase 1 followed the building electrical-design process from early load and source strategy through LV distribution, protection, lighting, cables, single-line diagrams and earthing. Phase 2 extended the scope into MV/LV systems, coordinated design stages, motor control, power quality, outdoor lighting and lightning protection.
+            Completed two certified 24-hour phases. Phase 1 followed the building electrical-design process from early load and source strategy through low-voltage distribution, protection, lighting, cables, single-line diagrams and earthing. Phase 2 extended the scope into medium- and low-voltage systems, coordinated design stages, motor control, power quality, outdoor lighting and lightning protection.
           </p>
           <dl>
             <div><dt>Format</dt><dd>Two certified phases | 48 training hours</dd></div>
-            <div><dt>Scope</dt><dd>Building LV design | MV/LV systems | Coordination</dd></div>
+            <div><dt>Scope</dt><dd>Building low-voltage design | Medium- and low-voltage systems | Coordination</dd></div>
           </dl>
         </div>
       </header>
@@ -1784,14 +1809,14 @@ function SchneiderDistributionProject() {
 
       <div className="project-results" aria-label="Schneider Electrical Distribution training facts">
         <div><span>01</span><strong>48 hours</strong><p>Two certified training phases</p></div>
-        <div><span>02</span><strong>MV | LV</strong><p>Distribution and coordination scope</p></div>
-        <div><span>03</span><strong>IEC 62271-200</strong><p>MV switchgear reference framework</p></div>
-        <div><span>04</span><strong>0.83 to 0.95</strong><p>Worked power-factor reference case</p></div>
+        <div><span>02</span><strong>MV and LV</strong><p>Medium- and low-voltage distribution topics covered across the two phases</p></div>
+        <div><span>03</span><strong>IEC 62271-200</strong><p>International standard reviewed for metal-enclosed medium-voltage switchgear</p></div>
+        <div><span>04</span><strong>0.83 to 0.95</strong><p>Power factor improved in a worked correction example</p></div>
       </div>
 
       <section className="schneider-session-section" aria-labelledby="schneider-session-title">
         <header>
-          <p className="project-block-label">Verified Phase 1 curriculum</p>
+          <p className="project-block-label">Phase 1 curriculum</p>
           <h4 id="schneider-session-title">Eight connected design sessions.</h4>
         </header>
         <div className="schneider-session-grid">
@@ -1807,7 +1832,7 @@ function SchneiderDistributionProject() {
 
       <section className="schneider-session-section schneider-phase-two" aria-labelledby="schneider-phase-two-title">
         <header>
-          <p className="project-block-label">Verified Phase 2 scope</p>
+          <p className="project-block-label">Phase 2 curriculum</p>
           <h4 id="schneider-phase-two-title">MV/LV systems, coordination and power quality.</h4>
         </header>
         <div className="schneider-session-grid">
@@ -1824,7 +1849,7 @@ function SchneiderDistributionProject() {
       <div className="schneider-scope-note">
         <div>
           <span>Evidence note</span>
-          <p>The displayed drawings and course slides are authentic training references. Ahmed reviewed, interpreted and worked through them during the program. They are not presented as independently authored, approved or stamped engineering drawings.</p>
+          <p>The drawings and slides shown here are course materials that Ahmed reviewed and worked through during the certified training. They demonstrate the design topics covered and are not presented as independently issued engineering drawings.</p>
         </div>
         <div className="schneider-evidence-links">
           <a className="project-report-link" href="/reports/schneider-electrical-distribution-practice-models.pdf" target="_blank" rel="noreferrer">
@@ -1848,7 +1873,7 @@ function SchneiderDistributionProject() {
         <p className="project-block-label">Electrical design methods and systems</p>
         <div>{methods.map((method) => <span key={method}>{method}</span>)}</div>
       </footer>
-      <ProjectEndMarker number="04" />
+      <ProjectEndMarker number="02" />
     </article>
   );
 }
@@ -1856,6 +1881,7 @@ function SchneiderDistributionProject() {
 type ProjectDiscipline = "power" | "design" | "battery" | "renewable" | "computational";
 
 type TechnicalProjectData = {
+  id: string;
   number: string;
   discipline: ProjectDiscipline;
   category: string;
@@ -1871,49 +1897,51 @@ type TechnicalProjectData = {
 
 const technicalProjects: TechnicalProjectData[] = [
   {
-    number: "07",
+    id: "07",
+    number: "02",
     discipline: "battery",
     category: "Power Conversion Foundations",
-    context: "University of Windsor | EV Power Conversion | Assignment 01",
-    title: "Buck-Boost, Reference Frames & VSI Analysis",
+    context: "University of Windsor | EV Power Conversion | Project 01",
+    title: "Buck-Boost, Reference Frames & Voltage-Source Inverter Analysis",
     overview:
       "Completed analytical and simulation studies covering buck-boost conversion, Clarke and Park reference-frame transformations and the eight switching states of a three-phase voltage-source inverter.",
     scope: [
       { label: "Buck-boost conversion", detail: "Related duty ratio, input voltage and output voltage for continuous-conduction operation." },
-      { label: "Reference frames", detail: "Applied abc, alpha-beta and rotating dq transformations to three-phase quantities." },
+      { label: "Reference frames", detail: "Converted three-phase quantities into stationary and rotating reference frames so voltage and current control could be analysed more easily." },
       { label: "RL load response", detail: "Examined current and voltage behaviour for a converter-fed inductive load." },
-      { label: "VSI switching", detail: "Evaluated the eight switching states and resulting three-phase output vectors." },
+      { label: "Inverter switching", detail: "Evaluated the eight switching states of a three-phase voltage-source inverter and the output-voltage vector produced by each state." },
     ],
     methods: ["MATLAB", "Simulink", "Buck-Boost Converter", "Clarke Transform", "Park Transform", "Voltage-Source Inverter", "Switching-State Analysis"],
     media: [
-      { src: "/assets/projects/ev-conversion/ev-foundations.svg", alt: "Summary of EV power conversion foundations", caption: "Portfolio summary of the converter, reference-frame and VSI studies completed in Assignment 01." },
-      { src: "/assets/projects/ev-conversion/vsi-three-phase-model.png", alt: "Three-phase voltage-source inverter model in Simulink", caption: "Three-phase VSI model used to evaluate switching states and the resulting phase voltages and currents." },
-      { src: "/assets/projects/ev-conversion/vsi-pwm-generator.png", alt: "Three-phase PWM switching-signal generator in Simulink", caption: "PWM subsystem producing the six gate signals used by the three-phase inverter model." },
+      { src: "/assets/projects/ev-conversion/ev-foundations.svg", alt: "Summary of EV power conversion foundations", caption: "Summary of three connected studies: buck-boost converter voltage control, transformation of three-phase signals into rotating reference frames, and the eight switching states of a three-phase inverter." },
+      { src: "/assets/projects/ev-conversion/vsi-three-phase-model.png", alt: "Three-phase voltage-source inverter model in Simulink", caption: "Three-phase voltage-source inverter model used to test how different switch combinations change the output phase voltages and currents." },
+      { src: "/assets/projects/ev-conversion/vsi-pwm-generator.png", alt: "Three-phase PWM switching-signal generator in Simulink", caption: "Pulse-width-modulation subsystem producing the six gate signals that control the inverter's semiconductor switches." },
     ],
     reportLinks: [
-      { label: "View Assignment Work", href: "/reports/ev-power-electronics-foundations-report.pdf" },
+      { label: "View Project Work", href: "/reports/ev-power-electronics-foundations-report.pdf" },
       { label: "Download VSI Simulink Model", href: "/models/ev/ev-vsi-switching-model.slx" },
     ],
   },
   {
-    number: "08",
+    id: "08",
+    number: "03",
     discipline: "battery",
     category: "EV Motor Control",
     context: "University of Windsor | EV Power Conversion",
-    title: "Tesla Model 3 PMSM DQ Modelling & Field-Oriented Control",
+    title: "Tesla Model 3 Permanent-Magnet Motor Modelling & Field-Oriented Control",
     overview:
-      "Developed a simulation-based permanent-magnet synchronous motor study using a Tesla Model 3 motor as the application context. The project focused on the DQ model, reference-frame transformations and the control structure used for electric-vehicle traction.",
+      "Developed a simulation-based permanent-magnet synchronous motor study using a Tesla Model 3 motor as the application case. The project transformed three-phase motor quantities into a rotating reference frame so torque and magnetic flux could be controlled independently for electric-vehicle traction.",
     scope: [
-      { label: "Motor model", detail: "Represented PMSM electrical behaviour in the rotating DQ reference frame." },
-      { label: "Transformations", detail: "Applied Clarke and Park transformations between three-phase and rotating coordinates." },
-      { label: "Control structure", detail: "Studied field-oriented current control for torque and flux regulation." },
-      { label: "EV context", detail: "Connected the control approach to Tesla Model 3 traction-motor operation without claiming physical vehicle testing." },
+      { label: "Motor model", detail: "Represented permanent-magnet motor voltage, current and torque behaviour in a rotating DQ reference frame." },
+      { label: "Transformations", detail: "Applied Clarke and Park transformations to convert measured three-phase quantities into coordinates used by the controller." },
+      { label: "Control structure", detail: "Used field-oriented current control to regulate motor torque and magnetic flux through separate control loops." },
+      { label: "EV application", detail: "Applied the simulated control structure to a Tesla Model 3 traction-motor case." },
     ],
     methods: ["MATLAB", "Simulink", "PMSM", "DQ Modelling", "Field-Oriented Control", "Clarke Transform", "Park Transform", "Current Control", "EV Traction"],
     media: [
-      { src: "/assets/projects/ev-conversion/pmsm-foc-full-model.png", alt: "Full Tesla Model 3 PMSM field-oriented control model in Simulink", caption: "Full motor-control model connecting the speed controller, DQ current loops, transformations, inverter and PMSM plant." },
-      { src: "/assets/projects/ev-conversion/pmsm-foc-model.webp", alt: "PMSM field-oriented control model in Simulink", caption: "DQ control structure with Clarke and Park transformations, current regulators and the physical inverter-motor model." },
-      { src: "/assets/projects/ev-conversion/pmsm-foc-results.webp", alt: "PMSM field-oriented control simulation results", caption: "Selected simulated motor-control responses from the team report." },
+      { src: "/assets/projects/ev-conversion/pmsm-foc-full-model.png", alt: "Full Tesla Model 3 PMSM field-oriented control model in Simulink", caption: "Complete motor-control model connecting the speed controller, two rotating-axis current-control loops, coordinate transformations, inverter and permanent-magnet motor." },
+      { src: "/assets/projects/ev-conversion/pmsm-foc-model.webp", alt: "PMSM field-oriented control model in Simulink", caption: "Field-oriented control structure that converts three-phase motor measurements into rotating coordinates, regulates torque and flux currents separately and sends commands to the inverter." },
+      { src: "/assets/projects/ev-conversion/pmsm-foc-results.webp", alt: "PMSM field-oriented control simulation results", caption: "Simulation plots used to compare commanded and measured motor speed, current and torque responses and assess whether the controller followed its reference signals." },
     ],
     reportLinks: [
       { label: "View PMSM Team Report", href: "/reports/ev-pmsm-foc-team-report.pdf" },
@@ -1921,23 +1949,24 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
-    number: "09",
+    id: "09",
+    number: "04",
     discipline: "battery",
     category: "EV Charging",
     context: "University of Windsor | EV Power Conversion",
-    title: "Three-Phase CC-CV EV Charging",
+    title: "Three-Phase Constant-Current and Constant-Voltage EV Charging",
     overview:
-      "Modelled a three-phase EV charging system in MATLAB and Simulink, focusing on the transition between constant-current and constant-voltage charging and the power-conversion stages connecting the grid to the battery.",
+      "Modelled a three-phase electric-vehicle charging system in MATLAB and Simulink. The controller charged the battery at constant current first, then changed to constant voltage as the battery approached its upper voltage limit.",
     scope: [
-      { label: "Charging profile", detail: "Studied constant-current and constant-voltage operating regions." },
+      { label: "Charging profile", detail: "Controlled the transition from constant-current charging to constant-voltage charging as battery voltage increased." },
       { label: "Grid interface", detail: "Examined the three-phase front-end conversion path used for EV charging." },
       { label: "DC regulation", detail: "Assessed converter control needed to regulate battery-side voltage and current." },
-      { label: "Simulation review", detail: "Evaluated charging behaviour from model signals and simulated responses, not physical charger hardware." },
+      { label: "Simulation review", detail: "Used model signals and simulated responses to evaluate battery current, voltage and charging-state transitions." },
     ],
     methods: ["MATLAB", "Simulink", "Three-Phase Charging", "CC-CV Control", "Grid Interface", "Voltage Regulation", "Current Regulation", "EV Battery Charging"],
     media: [
-      { src: "/assets/projects/ev-conversion/cccv-full-model.png", alt: "Full three-phase CC-CV electric-vehicle charging model in Simulink", caption: "Full charging model connecting grid-side conversion, DQ control, CC-CV logic, capacity estimation and the battery." },
-      { src: "/assets/projects/ev-conversion/cccv-charging-model.webp", alt: "Three-phase CC-CV EV charging model in Simulink", caption: "Detailed model view showing the abc and dq control paths, CC-CV logic, inverter, battery and three-phase grid interface." },
+      { src: "/assets/projects/ev-conversion/cccv-full-model.png", alt: "Full three-phase CC-CV electric-vehicle charging model in Simulink", caption: "Complete charging model connecting the three-phase grid, converter controls, constant-current and constant-voltage logic, battery-capacity estimation and the battery model." },
+      { src: "/assets/projects/ev-conversion/cccv-charging-model.webp", alt: "Three-phase CC-CV EV charging model in Simulink", caption: "Detailed control view showing how measured grid and battery signals move through the current and voltage controllers before generating inverter commands." },
     ],
     reportLinks: [
       { label: "View Parameter Script", href: "/code/ev-cccv-parameters.m" },
@@ -1945,23 +1974,24 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
-    number: "10",
+    id: "10",
+    number: "05",
     discipline: "battery",
     category: "On-Board Charging",
     context: "University of Windsor | EV Power Conversion",
-    title: "Single-Phase OBC & Active Power Decoupling",
+    title: "Single-Phase On-Board Charger & Active Power Decoupling",
     overview:
-      "Investigated a single-phase on-board charger and active power-decoupling approaches used to manage the twice-line-frequency power ripple that appears between the AC grid and the EV battery.",
+      "Investigated a single-phase on-board charger and an active power-decoupling circuit used to reduce the low-frequency power ripple transferred from the alternating-current grid toward the electric-vehicle battery.",
     scope: [
-      { label: "OBC architecture", detail: "Reviewed the conversion stages used between a single-phase source and the battery." },
-      { label: "Power pulsation", detail: "Examined the origin and system impact of twice-line-frequency power ripple." },
+      { label: "Charger architecture", detail: "Reviewed the conversion and control stages between a single-phase alternating-current source and the battery." },
+      { label: "Power pulsation", detail: "Examined why single-phase power creates a ripple at twice the grid frequency and how that ripple can stress the direct-current link and battery." },
       { label: "Active decoupling", detail: "Investigated active power-decoupling concepts for reducing low-frequency ripple stress." },
       { label: "Converter behaviour", detail: "Used simulation-based analysis to interpret voltage, current and control behaviour." },
     ],
     methods: ["MATLAB", "Simulink", "On-Board Charger", "Single-Phase Conversion", "Active Power Decoupling", "DC-Link Ripple", "Power Electronics"],
     media: [
-      { src: "/assets/projects/ev-conversion/obc-apd-full-control.png", alt: "Full single-phase on-board charger and active power-decoupling control model in Simulink", caption: "Full control model showing grid synchronization, voltage and current regulation, transformations and the power stage." },
-      { src: "/assets/projects/ev-conversion/obc-apd-control.webp", alt: "On-board charger and active power decoupling model", caption: "Single-phase OBC and active power-decoupling model used to study twice-line-frequency ripple management." },
+      { src: "/assets/projects/ev-conversion/obc-apd-full-control.png", alt: "Full single-phase on-board charger and active power-decoupling control model in Simulink", caption: "Complete controller showing grid synchronization, voltage regulation, current regulation and the additional circuit used to absorb low-frequency power ripple." },
+      { src: "/assets/projects/ev-conversion/obc-apd-control.webp", alt: "On-board charger and active power decoupling model", caption: "Single-phase charger model used to examine how active power decoupling can reduce twice-grid-frequency ripple before it reaches the battery." },
     ],
     reportLinks: [
       { label: "View OBC and APD Report", href: "/reports/ev-obc-apd-report.pdf" },
@@ -1969,16 +1999,17 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
-    number: "11",
+    id: "11",
+    number: "06",
     discipline: "battery",
     category: "Isolated DC-DC Conversion",
     context: "University of Windsor | EV Power Conversion",
-    title: "DAB & SAB Isolated Converter Comparison",
+    title: "Dual-Active-Bridge & Single-Active-Bridge Converter Comparison",
     overview:
-      "Built and compared dual-active-bridge and single-active-bridge isolated DC-DC converter models. The study focused on topology differences, switching behaviour, transformer isolation and simulated voltage and current response.",
+      "Built and compared dual-active-bridge and single-active-bridge isolated direct-current converter models. The study examined how replacing one controlled bridge with a diode rectifier changes circuit complexity, switching control and voltage and current response.",
     scope: [
-      { label: "DAB topology", detail: "Modelled two active bridges connected through a high-frequency transformer." },
-      { label: "SAB topology", detail: "Replaced the secondary active bridge with a diode rectifier for comparison." },
+      { label: "Dual-active-bridge topology", detail: "Modelled two controlled switching bridges connected through a high-frequency transformer." },
+      { label: "Single-active-bridge topology", detail: "Replaced the secondary controlled bridge with a diode rectifier to compare the simpler topology." },
       { label: "Control", detail: "Examined switching signals and phase-shift-based power transfer." },
       { label: "Output response", detail: "Compared regulated voltage and converter-current waveforms in simulation." },
     ],
@@ -1987,32 +2018,32 @@ const technicalProjects: TechnicalProjectData[] = [
       {
         src: "/assets/projects/ev-conversion/dab-sab-full-model.png",
         alt: "Full DAB and SAB isolated converter comparison model in Simulink",
-        caption: "Full comparison model connecting the DAB and SAB power stages, control blocks and measured outputs.",
+        caption: "Complete comparison model connecting both converter power stages, their control blocks and the voltage and current measurements used for evaluation.",
       },
       {
         src: "/assets/projects/ev-conversion/dab-control-model.webp",
         alt: "Dual active bridge model with phase-shift control",
-        caption: "Detailed DAB model showing the two bridge stages, transformer, rectification path and phase-shift controller.",
+        caption: "Dual-active-bridge model showing two controlled bridges, the high-frequency transformer and the phase-shift controller used to regulate power transfer.",
       },
       {
         src: "/assets/projects/ev-conversion/dab-simulink-model.jpg",
         alt: "Dual active bridge converter model in Simulink",
-        caption: "DAB Simulink implementation with two active bridges, a high-frequency transformer and phase-shift control.",
+        caption: "Dual-active-bridge implementation with two controlled switching bridges, a high-frequency transformer for electrical isolation and phase-shift control for power transfer.",
       },
       {
         src: "/assets/projects/ev-conversion/dab-waveforms.jpg",
         alt: "Dual active bridge voltage current and control waveforms",
-        caption: "DAB simulation outputs used to examine voltage regulation, switching signals and transformer current.",
+        caption: "Dual-active-bridge outputs used to check voltage regulation, switching timing and current through the high-frequency transformer.",
       },
       {
         src: "/assets/projects/ev-conversion/sab-simulink-model.jpg",
         alt: "Single active bridge converter model in Simulink",
-        caption: "SAB model created by replacing the secondary active bridge with a diode rectifier for topology comparison.",
+        caption: "Single-active-bridge model created by replacing the secondary controlled bridge with a diode rectifier for a direct topology comparison.",
       },
       {
         src: "/assets/projects/ev-conversion/sab-waveforms.jpg",
         alt: "Single active bridge voltage current and control waveforms",
-        caption: "SAB waveforms showing the regulated output, switching pattern and converter current response.",
+        caption: "Single-active-bridge waveforms showing the regulated output voltage, switching pattern and converter current response.",
       },
     ],
     reportLinks: [
@@ -2022,39 +2053,41 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
-    number: "12",
+    id: "12",
+    number: "07",
     discipline: "battery",
     category: "Battery Systems",
     context: "University of Windsor | Advanced Energy Storage Systems",
-    title: "Battery Pack Design, ECM & Drive-Cycle Studies",
+    title: "Battery Pack Design, Equivalent-Circuit Modelling & Drive-Cycle Studies",
     overview:
-      "Individual MATLAB studies covered lithium-ion chemistry and pack sizing, a two-RC equivalent-circuit cell model, and pack-level UDDS and HWFET drive-cycle analysis.",
+      "Completed individual MATLAB studies covering lithium-ion chemistry selection, electric-vehicle pack sizing, a two-branch resistance-capacitance equivalent-circuit cell model and pack performance under urban and highway drive cycles.",
     scope: [
-      { label: "Chemistry comparison", detail: "Evaluated NMC, NCA and LFP options against application requirements." },
+      { label: "Chemistry comparison", detail: "Compared nickel manganese cobalt, nickel cobalt aluminium and lithium iron phosphate cells against application voltage, energy and performance requirements." },
       { label: "Pack sizing", detail: "Developed series-parallel arrangements for power, energy and voltage targets, including a modular 18 x 34S10P EV architecture." },
-      { label: "Equivalent-circuit model", detail: "Simulated a two-RC cell model under step, square and sinusoidal 1C current profiles and examined its Nyquist response." },
-      { label: "Drive-cycle scaling", detail: "Scaled an Rint model to a 110S72P pack and evaluated terminal voltage and state of charge under UDDS and HWFET cycles." },
+      { label: "Equivalent-circuit model", detail: "Simulated a two-branch resistance-capacitance cell model under step, square and sinusoidal current profiles and examined its frequency response." },
+      { label: "Drive-cycle scaling", detail: "Scaled the cell model to a pack with 110 series groups and 72 parallel cells per group, then evaluated terminal voltage and state of charge under urban and highway driving cycles." },
     ],
     methods: ["MATLAB", "NMC", "NCA", "LFP", "Series-Parallel Sizing", "Modular Pack Architecture", "Two-RC ECM", "Rint Model", "Nyquist Analysis", "UDDS", "HWFET", "State of Charge"],
     media: [
-      { src: "/assets/projects/battery-ecm/step-current-voltage.png", alt: "Battery equivalent-circuit response to a step current profile", caption: "Two-RC cell-model voltage response under a 1C step-current input." },
-      { src: "/assets/projects/battery-ecm/square-current-voltage.png", alt: "Battery equivalent-circuit response to a square current profile", caption: "Two-RC cell-model voltage response under a 1C square-current input." },
-      { src: "/assets/projects/battery-ecm/sine-current-voltage.png", alt: "Battery equivalent-circuit response to a sinusoidal current profile", caption: "Two-RC cell-model voltage response under a 1C sinusoidal-current input." },
-      { src: "/assets/projects/battery-ecm/nyquist-2rc-ecm.png", alt: "Nyquist plot for the two-RC battery equivalent-circuit model", caption: "Frequency-domain response showing the resistive intercepts and fast and slow polarization behaviour." },
-      { src: "/assets/projects/battery-ecm/drive-cycle-current.png", alt: "UDDS and HWFET battery-pack drive-cycle current profiles", caption: "UDDS and HWFET current profiles applied to the scaled 110S72P pack model." },
-      { src: "/assets/projects/battery-ecm/udds-voltage-soc.png", alt: "UDDS pack terminal voltage and state-of-charge results", caption: "Pack terminal voltage and state-of-charge response under the UDDS drive cycle." },
-      { src: "/assets/projects/battery-ecm/hwfet-voltage-soc.png", alt: "HWFET pack terminal voltage and state-of-charge results", caption: "Pack terminal voltage and state-of-charge response under the HWFET drive cycle." },
+      { src: "/assets/projects/battery-ecm/step-current-voltage.png", alt: "Battery equivalent-circuit response to a step current profile", caption: "Cell voltage response after the current changes suddenly from zero to a one-hour discharge rate. The immediate voltage drop and slower settling show the model's internal resistance and polarization behaviour." },
+      { src: "/assets/projects/battery-ecm/square-current-voltage.png", alt: "Battery equivalent-circuit response to a square current profile", caption: "Cell voltage rises and falls as a repeating square-current demand is applied, showing how the equivalent-circuit model responds to repeated load changes." },
+      { src: "/assets/projects/battery-ecm/sine-current-voltage.png", alt: "Battery equivalent-circuit response to a sinusoidal current profile", caption: "Cell voltage follows a smoothly varying current demand, demonstrating the model's dynamic response rather than only a steady-state value." },
+      { src: "/assets/projects/battery-ecm/nyquist-2rc-ecm.png", alt: "Nyquist plot for the two-RC battery equivalent-circuit model", caption: "Frequency-response plot used to separate the cell's direct resistance from its faster and slower polarization effects." },
+      { src: "/assets/projects/battery-ecm/drive-cycle-current.png", alt: "UDDS and HWFET battery-pack drive-cycle current profiles", caption: "Urban and highway drive-cycle current demands applied to the 110-series, 72-parallel battery-pack model." },
+      { src: "/assets/projects/battery-ecm/udds-voltage-soc.png", alt: "UDDS pack terminal voltage and state-of-charge results", caption: "Battery-pack voltage and state of charge during the urban drive cycle, ending at 49.08% from a 50% starting state of charge." },
+      { src: "/assets/projects/battery-ecm/hwfet-voltage-soc.png", alt: "HWFET pack terminal voltage and state-of-charge results", caption: "Battery-pack voltage and state of charge during the highway drive cycle, ending at 48.29% from a 50% starting state of charge." },
     ],
     results: [
       { value: "367.2 V", label: "Nominal EV pack voltage" },
       { value: "105.8 kWh", label: "Estimated pack energy" },
-      { value: "110S72P", label: "Drive-cycle simulation pack" },
-      { value: "48.29%", label: "HWFET ending state of charge from a 50% start" },
+      { value: "110S72P", label: "110 series groups with 72 parallel cells in each group for the drive-cycle simulation" },
+      { value: "48.29%", label: "Ending state of charge after the highway drive cycle, from a 50% start" },
     ],
     reportLinks: [{ label: "View ECM and Drive-Cycle Study", href: "/reports/battery-ecm-pack-study.pdf" }],
   },
   {
-    number: "13",
+    id: "13",
+    number: "03",
     discipline: "power",
     category: "Power-System Economics",
     context: "AASTMT | Generation Economics & Operation",
@@ -2068,22 +2101,23 @@ const technicalProjects: TechnicalProjectData[] = [
       { label: "System context", detail: "Connected the worked example to tariffs, plant economics, losses and penalty-factor studies." },
     ],
     methods: ["Economic Dispatch", "Incremental Cost", "Generation Limits", "Power Balance", "Tariff Analysis", "Transmission Losses", "Penalty Factors"],
-    media: [{ src: "/assets/projects/economics/economic-dispatch.svg", alt: "Economic dispatch allocation for a 975 megawatt demand", caption: "Redrawn portfolio result for the verified constrained dispatch example." }],
+    media: [{ src: "/assets/projects/economics/economic-dispatch.svg", alt: "Economic dispatch allocation for a 975 megawatt demand", caption: "A 975 MW demand allocated across three generators while respecting each unit's output limits. The final allocation equalizes the cost of producing the next unit of energy at $9.40/MWh for the generators that are not constrained." }],
     results: [
       { value: "975 MW", label: "Total system demand" },
       { value: "450 MW", label: "Unit 1 dispatch" },
       { value: "325 + 200 MW", label: "Units 2 and 3 dispatch" },
-      { value: "9.40 $/MWh", label: "Incremental cost" },
+      { value: "$9.40/MWh", label: "Common incremental generation cost after dispatching all three units" },
     ],
   },
   {
-    number: "14",
+    id: "14",
+    number: "04",
     discipline: "design",
     category: "Electrical Utilization",
     context: "AASTMT | Utilization of Electrical Energy",
     title: "Distribution, Lighting, Traction & Industrial Heating",
     overview:
-      "Completed structured engineering calculations across lighting, distribution, electric traction and industrial heating. The portfolio presentation redraws selected verified results instead of publishing the original course sheets.",
+      "Completed engineering calculations across lighting, building distribution, electric traction and industrial heating. Selected results are redrawn as clear diagrams so the assumptions, units and engineering meaning can be reviewed quickly.",
     scope: [
       { label: "Lighting", detail: "Applied luminous-intensity and flux relationships to practical illumination calculations." },
       { label: "Distribution", detail: "Worked through residential circuits, feeders, breakers and distribution-board selection." },
@@ -2091,22 +2125,23 @@ const technicalProjects: TechnicalProjectData[] = [
       { label: "Heating", detail: "Compared resistance connections and completed industrial furnace power and time calculations." },
     ],
     methods: ["Illumination", "Luminous Flux", "Distribution Boards", "Feeder Design", "Electric Traction", "Specific Energy", "Resistance Heating", "Arc Furnace"],
-    media: [{ src: "/assets/projects/utilization/utilization-summary.svg", alt: "Summary of lighting, traction and industrial heating results", caption: "Verified calculation examples redrawn as a clear engineering summary." }],
+    media: [{ src: "/assets/projects/utilization/utilization-summary.svg", alt: "Summary of lighting, traction and industrial heating results", caption: "Three calculation results shown in context: light output from a source with 25 candela mean intensity, peak speed in an electric-traction example and the 16-fold heating-power increase when identical resistors are reconnected from series to parallel." }],
     results: [
-      { value: "314 lm", label: "Flux from 25 cd mean spherical intensity" },
+      { value: "314 lm", label: "Calculated luminous flux from a source with 25 candela mean spherical intensity" },
       { value: "48.22 km/h", label: "Calculated peak traction speed" },
       { value: "38.24 Wh/t-km", label: "Specific traction energy" },
-      { value: "1 to 16 kW", label: "Series versus parallel heating power" },
+      { value: "1 to 16 kW", label: "Heating power increase when the same resistors change from series to parallel connection" },
     ],
   },
   {
-    number: "05",
+    id: "05",
+    number: "03",
     discipline: "design",
     category: "Motor Control & Panel Design",
     context: "AutoCAD Electrical 2026 | Training Project | May 2026",
     title: "AutoCAD Electrical MCC Schematic & Panel Layout",
     overview:
-      "Created an AutoCAD Electrical training package for a three-phase motor control centre. The work organized busbars, motor starters, contactors, terminal blocks and motor loads into a coordinated schematic, then developed the associated panel component layout.",
+      "Developed a three-phase motor control in AutoCAD Electrical, coordinating busbars, motor starters, contactors, terminal blocks and motor loads within the schematic and creating the associated panel component layout.",
     scope: [
       { label: "MCC schematic", detail: "Documented 14 motor feeders connected to the 1L1, 1L2 and 1L3 three-phase busbars." },
       { label: "Motor loads", detail: "Identified pumps and agitators with ratings from 0.2 kW to 3.7 kW." },
@@ -2118,7 +2153,7 @@ const technicalProjects: TechnicalProjectData[] = [
       {
         src: "/assets/projects/autocad-electrical/mcc-schematic.png",
         alt: "AutoCAD Electrical three-phase motor control centre schematic with 14 motor feeders",
-        caption: "Three-phase MCC schematic showing busbars 1L1, 1L2 and 1L3, 14 starter and contactor branches, terminal blocks and the connected motor loads.",
+        caption: "Three-phase motor-control-centre schematic showing the three supply busbars, 14 starter and contactor branches, terminal blocks and the connected motor loads.",
       },
       {
         src: "/assets/projects/autocad-electrical/panel-layout.png",
@@ -2133,7 +2168,7 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
     results: [
       { value: "14", label: "Motor feeders documented" },
-      { value: "3-phase", label: "1L1, 1L2 and 1L3 busbars" },
+      { value: "3-phase", label: "Power distributed through the L1, L2 and L3 busbars" },
       { value: "0.2 to 3.7 kW", label: "Motor load range shown" },
     ],
     reportLinks: [
@@ -2142,6 +2177,7 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
+    id: "02",
     number: "02",
     discipline: "power",
     category: "Power-System Protection",
@@ -2160,17 +2196,17 @@ const technicalProjects: TechnicalProjectData[] = [
       {
         src: "/assets/projects/protection/etap-one-line.png",
         alt: "ETAP one-line diagram for relay coordination and power-system protection studies",
-        caption: "ETAP network used to connect load-flow and short-circuit results with protection settings and relay locations.",
+        caption: "ETAP one-line model used to calculate normal power flow and fault current at each protection location before selecting relay settings.",
       },
       {
         src: "/assets/projects/protection/relay-calculations.png",
         alt: "Overcurrent relay grading calculations from the protection report",
-        caption: "Documented grading calculations, current-transformer ratios and relay-setting logic from the protection study.",
+        caption: "Worked calculations used fault current and current-transformer ratios to select pickup settings and time delays for each relay position.",
       },
       {
         src: "/assets/projects/protection/relay-coordination.png",
         alt: "Relay coordination curves and calculated protection settings",
-        caption: "Report results showing coordinated operating times and approximately 0.4 second grading intervals.",
+        caption: "Final relay sequence showing approximately 0.4 seconds between upstream and downstream operating times so the relay closest to a fault can trip first.",
       },
     ],
     reportLinks: [
@@ -2178,7 +2214,8 @@ const technicalProjects: TechnicalProjectData[] = [
     ],
   },
   {
-    number: "15",
+    id: "15",
+    number: "01",
     discipline: "computational",
     category: "MATLAB Image Processing",
     context: "University of Windsor | Individual Coursework",
@@ -2186,8 +2223,8 @@ const technicalProjects: TechnicalProjectData[] = [
     overview:
       "A collection of individual MATLAB projects covering enhancement, feature detection, geometric processing and quantitative image-quality evaluation. Each exercise linked algorithm selection to visual and numerical results.",
     scope: [
-      { label: "Edges and features", detail: "Compared Sobel, Prewitt, LoG and Canny edge detection approaches." },
-      { label: "Noise and quality", detail: "Applied Gaussian noise studies with RMSE, PSNR and SSIM evaluation." },
+      { label: "Edges and features", detail: "Compared Sobel, Prewitt, Laplacian of Gaussian and Canny methods for detecting object boundaries." },
+      { label: "Noise and quality", detail: "Added controlled Gaussian noise and compared results using root-mean-square error, peak signal-to-noise ratio and structural-similarity measurements." },
       { label: "Shape detection", detail: "Used Hough line and circle detection, ROI filtering, morphology and segmentation." },
       { label: "Geometry", detail: "Implemented 3D-to-2D perspective and weak-perspective projection plus geometric transformations." },
     ],
@@ -2196,17 +2233,17 @@ const technicalProjects: TechnicalProjectData[] = [
       {
         src: "/assets/projects/image-processing/rmse-comparison.png",
         alt: "RMSE comparison of edge detection methods under Gaussian noise",
-        caption: "Quantitative RMSE comparison of Sobel, Prewitt, LoG and Canny outputs as Gaussian-noise variance increased.",
+        caption: "Root-mean-square error comparison showing how Sobel, Prewitt, Laplacian of Gaussian and Canny edge-detection results changed as image noise increased.",
       },
       {
         src: "/assets/projects/image-processing/log-result.png",
         alt: "Laplacian of Gaussian edge detection result in MATLAB",
-        caption: "Laplacian of Gaussian output highlighting its sensitivity to fine texture and noise.",
+        caption: "Laplacian of Gaussian result detecting fine texture as well as object boundaries, which explains its greater sensitivity to image noise in the quantitative comparison.",
       },
       {
         src: "/assets/projects/image-processing/canny-result.png",
         alt: "Canny edge detection result in MATLAB",
-        caption: "Canny output showing more continuous object boundaries under the tested image conditions.",
+        caption: "Canny result preserving more continuous object boundaries while suppressing more background noise under the tested image conditions.",
       },
       {
         src: "/assets/projects/image-processing/hough-lines-original.png",
@@ -2233,14 +2270,14 @@ const technicalProjects: TechnicalProjectData[] = [
 
 function TechnicalProjectCard({ project }: { project: TechnicalProjectData }) {
   return (
-    <article id={`project-${project.number}`} className={`technical-project-card ${project.media ? "has-evidence" : ""}`} aria-labelledby={`technical-project-${project.number}`}>
+    <article id={`project-${project.id}`} className={`technical-project-card ${project.media ? "has-evidence" : ""}`} aria-labelledby={`technical-project-${project.id}`}>
       <div className="technical-project-topline">
         <span>Project {project.number}</span>
         <span>{project.category}</span>
       </div>
       <div className="technical-project-copy">
         <p className="technical-project-context">{project.context}</p>
-        <h3 id={`technical-project-${project.number}`}>{project.title}</h3>
+        <h3 id={`technical-project-${project.id}`}>{project.title}</h3>
         <p className="technical-project-overview">{project.overview}</p>
       </div>
       <div className="technical-project-board" aria-label={`${project.title} technical scope`}>
@@ -2282,6 +2319,7 @@ function TechnicalProjectCard({ project }: { project: TechnicalProjectData }) {
 }
 
 type AdditionalProjectData = {
+  number: string;
   discipline: ProjectDiscipline;
   title: string;
   category: string;
@@ -2295,44 +2333,46 @@ type AdditionalProjectData = {
 
 const additionalProjects: AdditionalProjectData[] = [
   {
+    number: "01",
     discipline: "renewable",
     title: "Wind-Turbine Design & Testing",
     category: "Renewable Energy",
-    detail: "Designed and simulated a QBlade rotor using the NACA 4412 airfoil, evaluated aerodynamic coefficients and the turbine power curve, then supported physical HAWT testing with Cp and energy calculations.",
-    tools: "QBlade | NACA 4412 | Cp Analysis",
+    detail: "Designed and simulated a horizontal-axis wind-turbine rotor in QBlade using the NACA 4412 airfoil. The work compared lift and drag, predicted turbine power across wind speeds and supported physical turbine testing with coefficient-of-power and energy calculations.",
+    tools: "QBlade | NACA 4412 Airfoil | Coefficient-of-Power Analysis",
     media: [
       { src: "/assets/projects/wind/naca-4412-airfoil.png", alt: "NACA 4412 airfoil analysis in QBlade", caption: "NACA 4412 airfoil model and pressure distribution used as the aerodynamic basis for the blade design." },
-      { src: "/assets/projects/wind/glide-ratio.png", alt: "QBlade glide ratio curve", caption: "Glide-ratio curve across angle of attack, used to examine aerodynamic performance." },
-      { src: "/assets/projects/wind/lift-coefficient.png", alt: "QBlade lift coefficient curve", caption: "Lift-coefficient response used with drag behaviour to support blade-angle decisions." },
-      { src: "/assets/projects/wind/drag-coefficient.png", alt: "QBlade drag coefficient curve", caption: "Drag-coefficient response across the tested angle-of-attack range." },
-      { src: "/assets/projects/wind/power-curve.png", alt: "QBlade wind turbine power curve", caption: "Simulated turbine power curve showing output response across wind speed." },
-      { src: "/assets/projects/wind/qblade-turbine.png", alt: "Three-dimensional QBlade wind turbine simulation", caption: "Three-dimensional turbine simulation used to review rotor geometry and operating configuration." },
+      { src: "/assets/projects/wind/glide-ratio.png", alt: "QBlade glide ratio curve", caption: "Lift-to-drag ratio across blade angle of attack, used to identify the region where the airfoil produces useful lift with comparatively low aerodynamic resistance." },
+      { src: "/assets/projects/wind/lift-coefficient.png", alt: "QBlade lift coefficient curve", caption: "Lift coefficient across the tested angles of attack, used with the drag result to support blade operating-angle decisions." },
+      { src: "/assets/projects/wind/drag-coefficient.png", alt: "QBlade drag coefficient curve", caption: "Drag coefficient across the tested angles of attack, showing the aerodynamic resistance that reduces rotor efficiency." },
+      { src: "/assets/projects/wind/power-curve.png", alt: "QBlade wind turbine power curve", caption: "Predicted electrical output across wind speed, used to show the turbine's operating range and expected change in generation." },
+      { src: "/assets/projects/wind/qblade-turbine.png", alt: "Three-dimensional QBlade wind turbine simulation", caption: "Three-dimensional rotor model used to review blade geometry, rotor diameter and the turbine configuration used for simulation." },
     ],
     reportHref: "/reports/qblade-wind-turbine-report.pdf",
     reportLabel: "View QBlade Report",
   },
-  { discipline: "renewable" as ProjectDiscipline, title: "12 V PV Battery-Charging System", category: "Photovoltaics", detail: "Built and evaluated a small physical photovoltaic system that charged a 12 V battery and supplied a DC motor.", tools: "PV Module | Battery Charging | DC Motor" },
-  { discipline: "battery" as ProjectDiscipline, title: "Power Electronics & DC-DC Converters", category: "Power Conversion", detail: "Studied buck, boost, buck-boost and Cuk converters, PCB layouts, a MOSFET inverter, thyristor switching and RCC or choke converter behaviour.", tools: "Proteus | Simulink | PCB Layout" },
-  { discipline: "computational" as ProjectDiscipline, title: "PIC Digital Stopwatch", category: "Programmable Devices", detail: "Programmed a PIC16F877A digital stopwatch in C, verified the circuit in Proteus and assembled a physical prototype.", tools: "PIC16F877A | mikroC | Proteus" },
-  { discipline: "battery" as ProjectDiscipline, title: "Bidirectional Electrical Drives", category: "Electrical Drives", detail: "Analysed bidirectional AC-DC dual converters, regenerative operation and isolated bidirectional DC-DC conversion for drive applications.", tools: "Regeneration | Dual Converters | DC-DC" },
+  { number: "02", discipline: "renewable" as ProjectDiscipline, title: "12 V PV Battery-Charging System", category: "Photovoltaics", detail: "Built and tested a small photovoltaic system that used a solar module to charge a 12 V battery, then powered a direct-current motor from the stored energy.", tools: "Photovoltaic Module | 12 V Battery Charging | Direct-Current Motor" },
+  { number: "08", discipline: "battery" as ProjectDiscipline, title: "Power Electronics & DC-DC Converters", category: "Power Conversion", detail: "Studied how buck, boost, buck-boost and Cuk converters raise or lower direct-current voltage. The work also covered circuit and printed-circuit-board layouts, a MOSFET inverter, thyristor switching and resonant converter behaviour.", tools: "Proteus | Simulink | Printed-Circuit-Board Layout" },
+  { number: "02", discipline: "computational" as ProjectDiscipline, title: "PIC Digital Stopwatch", category: "Programmable Devices", detail: "Programmed a stopwatch in C for a PIC16F877A microcontroller, verified the timing and display circuit in Proteus and assembled a working physical prototype.", tools: "PIC16F877A Microcontroller | mikroC | Proteus" },
+  { number: "09", discipline: "battery" as ProjectDiscipline, title: "Bidirectional Electrical Drives", category: "Electrical Drives", detail: "Analysed converter arrangements that allow an electric drive to move power in both directions, including regenerative operation that returns braking energy to the electrical source.", tools: "Regenerative Operation | Dual Converters | Bidirectional DC-DC Conversion" },
   {
+    number: "03",
     discipline: "renewable" as ProjectDiscipline,
     title: "Sustainable Building & Circular-Economy Studies",
     category: "Sustainability",
-    detail: "Compared building orientations and material configurations using physical models, thermal imaging, solar-radiation analysis, heat-transfer calculations and U-values, alongside material-flow and circular-economy studies.",
-    tools: "Thermal Imaging | Heat Transfer | U-Value | MFA",
+    detail: "Compared building orientations and construction materials using physical models, thermal-camera measurements, solar-radiation data and heat-transfer calculations. The study used thermal transmittance, or U-value, to compare how well each configuration limited heat gain, then connected the design work to material-flow and circular-economy analysis.",
+    tools: "Thermal Imaging | Heat Transfer | Thermal Transmittance | Material-Flow Analysis",
     media: [
-      { src: "/assets/projects/sustainable-building/thermal-model-01.jpg", alt: "Thermal image of a physical building model during orientation testing", caption: "Infrared measurement of a physical building model during the orientation and heat-transfer study." },
-      { src: "/assets/projects/sustainable-building/thermal-model-02.jpg", alt: "Thermal image comparing surface temperatures on a building model", caption: "Surface-temperature distribution recorded for a tested building orientation." },
-      { src: "/assets/projects/sustainable-building/thermal-model-03.jpg", alt: "Infrared view of the sustainable-building physical model", caption: "Thermal-camera evidence used to compare heat exposure across model surfaces." },
-      { src: "/assets/projects/sustainable-building/thermal-model-04.jpg", alt: "Thermal measurement of a second building-model configuration", caption: "Infrared measurement from a second model configuration in the comparative study." },
-      { src: "/assets/projects/sustainable-building/thermal-model-05.jpg", alt: "Infrared image showing heat distribution across a physical building model", caption: "Recorded heat distribution used with the building-orientation calculations." },
-      { src: "/assets/projects/sustainable-building/thermal-model-06.jpg", alt: "Thermal-camera result for the sustainable-building study", caption: "Final thermal-camera result from the physical building-model investigation." },
+      { src: "/assets/projects/sustainable-building/thermal-model-01.jpg", alt: "Thermal image of a physical building model during orientation testing", caption: "Thermal-camera image showing warmer and cooler surfaces on a physical building model. These measured temperature differences were used to compare heat gain between model orientations." },
+      { src: "/assets/projects/sustainable-building/thermal-model-02.jpg", alt: "Thermal image comparing surface temperatures on a building model", caption: "Surface-temperature distribution on a tested model, with the colour scale used to locate the areas receiving and retaining more heat." },
+      { src: "/assets/projects/sustainable-building/thermal-model-04.jpg", alt: "Thermal measurement of a second building-model configuration", caption: "A second building configuration measured under the same study approach so orientation and material changes could be compared consistently." },
+      { src: "/assets/projects/sustainable-building/thermal-model-05.jpg", alt: "Infrared image showing heat distribution across a physical building model", caption: "Infrared view used with solar-radiation and heat-transfer calculations to compare the measured surface pattern with the predicted heat gain." },
+      { src: "/assets/projects/sustainable-building/thermal-model-06.jpg", alt: "Thermal-camera result for the sustainable-building study", caption: "Thermal result showing the final model configuration and its measured hot and cool regions for the comparative building study." },
     ],
     reportHref: "/reports/sustainable-building-heat-transfer.pdf",
     reportLabel: "View Heat-Transfer Report",
   },
   {
+    number: "05",
     discipline: "design",
     title: "AutoCAD Building Lighting & Power Design",
     category: "Building Electrical Design",
@@ -2346,25 +2386,27 @@ const additionalProjects: AdditionalProjectData[] = [
     reportLabel: "View Drawing Set",
   },
   {
+    number: "03",
     discipline: "computational" as ProjectDiscipline,
     title: "UAV Cloud Seeding & Wildfire Prevention",
     category: "Technical Communications",
-    detail: "Co-developed a proposal and synthesized white paper evaluating UAV-based cloud seeding and AI-assisted monitoring as a proactive wildfire-risk strategy for Fort McMurray.",
-    tools: "Technical Proposal | Evidence Synthesis | Sustainability | Risk",
+    detail: "Co-developed a proposal and white paper assessing whether unmanned aerial vehicles could support cloud seeding and automated environmental monitoring as part of a proactive wildfire-risk strategy for Fort McMurray.",
+    tools: "Technical Proposal | Research Synthesis | Sustainability | Risk Assessment",
     reportLinks: [
       { label: "View Team Proposal", href: "/reports/uav-cloud-seeding-project-proposal.pdf" },
       { label: "View White Paper", href: "/reports/uav-cloud-seeding-white-paper.pdf" },
     ],
   },
   {
+    number: "04",
     discipline: "computational" as ProjectDiscipline,
     title: "MATLAB Logic & Dynamic-System Studies",
     category: "Computational Methods",
-    detail: "Implemented an 8 x 8 chessboard encoding method using parity, six-bit binary states and XOR logic, alongside coursework in optimization, Fourier analysis, PID control and dynamic-system modelling.",
-    tools: "MATLAB | XOR Logic | PID | Fourier",
+    detail: "Implemented an 8 x 8 chessboard logic method in MATLAB where changing one coin encodes a hidden square and a second player can recover that location from the board state. The code uses parity checks, six-bit binary states and exclusive-OR logic. Related coursework covered optimization, Fourier analysis, proportional-integral-derivative control and dynamic-system modelling.",
+    tools: "MATLAB | Exclusive-OR Logic | PID Control | Fourier Analysis",
     reportLinks: [{ label: "View Chessboard MATLAB Code", href: "/code/matlab-chessboard-logic.m" }],
   },
-  { discipline: "computational" as ProjectDiscipline, title: "Wireless Robotic Arm", category: "Embedded Systems", detail: "Developed a wireless 3D-printed robotic arm using servo control, Bluetooth communication, joystick input and PWM control.", tools: "Arduino C++ | Bluetooth | PWM" },
+  { number: "05", discipline: "computational" as ProjectDiscipline, title: "Wireless Robotic Arm", category: "Embedded Systems", detail: "Developed a 3D-printed robotic arm controlled wirelessly through Bluetooth. Joystick inputs were translated into pulse-width-modulated servo commands to position the arm joints.", tools: "Arduino C++ | Bluetooth | Pulse-Width Modulation" },
 ];
 
 const projectDisciplines: {
@@ -2432,11 +2474,11 @@ const projectDirectory: Record<ProjectDiscipline, { title: string; href: string;
   ],
   battery: [
     { title: "60 V Battery Swapping Station for Electric Scooters", href: "#project-06", type: "Primary case study" },
-    { title: "Buck-Boost, Reference Frames & VSI Analysis", href: "#project-07", type: "Focused case study" },
-    { title: "Tesla Model 3 PMSM DQ Modelling & Field-Oriented Control", href: "#project-08", type: "Focused case study" },
-    { title: "Three-Phase CC-CV EV Charging", href: "#project-09", type: "Focused case study" },
-    { title: "Single-Phase OBC & Active Power Decoupling", href: "#project-10", type: "Focused case study" },
-    { title: "DAB & SAB Isolated Converter Comparison", href: "#project-11", type: "Focused case study" },
+    { title: "Buck-Boost, Reference Frames & Voltage-Source Inverter Analysis", href: "#project-07", type: "Focused case study" },
+    { title: "Tesla Model 3 Permanent-Magnet Motor Modelling & Field-Oriented Control", href: "#project-08", type: "Focused case study" },
+    { title: "Three-Phase Constant-Current and Constant-Voltage EV Charging", href: "#project-09", type: "Focused case study" },
+    { title: "Single-Phase On-Board Charger & Active Power Decoupling", href: "#project-10", type: "Focused case study" },
+    { title: "Dual-Active-Bridge & Single-Active-Bridge Converter Comparison", href: "#project-11", type: "Focused case study" },
     { title: "Battery Pack Design, ECM & Drive-Cycle Studies", href: "#project-12", type: "Focused case study" },
     { title: "Power Electronics & DC-DC Converters", href: "#project-power-electronics-dc-dc-converters", type: "Related technical work" },
     { title: "Bidirectional Electrical Drives", href: "#project-bidirectional-electrical-drives", type: "Related technical work" },
@@ -2549,7 +2591,7 @@ function ProjectDisciplineHeader({ discipline }: { discipline: (typeof projectDi
         <span>{discipline.description}</span>
       </div>
       <div className="project-discipline-count">
-        <span>Portfolio scope</span>
+        <span>Section scope</span>
         <strong>{discipline.count}</strong>
       </div>
     </header>
@@ -2557,7 +2599,9 @@ function ProjectDisciplineHeader({ discipline }: { discipline: (typeof projectDi
 }
 
 function TechnicalProjectCollection({ discipline }: { discipline: ProjectDiscipline }) {
-  const projects = technicalProjects.filter((project) => project.discipline === discipline);
+  const projects = technicalProjects
+    .filter((project) => project.discipline === discipline)
+    .sort((a, b) => Number(a.number) - Number(b.number));
   if (!projects.length) return null;
 
   return (
@@ -2569,7 +2613,7 @@ function TechnicalProjectCollection({ discipline }: { discipline: ProjectDiscipl
         </div>
       </header>
       <div className="technical-projects-grid">
-        {projects.map((project) => <TechnicalProjectCard project={project} key={project.number} />)}
+        {projects.map((project) => <TechnicalProjectCard project={project} key={project.id} />)}
       </div>
     </section>
   );
@@ -2578,7 +2622,7 @@ function TechnicalProjectCollection({ discipline }: { discipline: ProjectDiscipl
 function AdditionalProjectGallery({ discipline }: { discipline: ProjectDiscipline }) {
   const projects = additionalProjects
     .filter((project) => project.discipline === discipline)
-    .sort((a, b) => Number(Boolean(b.media)) - Number(Boolean(a.media)));
+    .sort((a, b) => Number(a.number) - Number(b.number));
   if (!projects.length) return null;
   const hasFeaturedMedia = projects.some((project) => project.media);
 
@@ -2591,9 +2635,9 @@ function AdditionalProjectGallery({ discipline }: { discipline: ProjectDisciplin
         </div>
       </header>
       <div className={`additional-projects-grid ${hasFeaturedMedia ? "has-featured-media" : ""}`}>
-        {projects.map((project, index) => (
+        {projects.map((project) => (
           <article id={`project-${projectSlug(project.title)}`} className={`additional-project-card ${project.media ? "has-media" : ""}`} key={project.title}>
-            <div><span>{String(index + 1).padStart(2, "0")}</span><span>{project.category}</span></div>
+            <div><span>{project.number}</span><span>{project.category}</span></div>
             <h4>{project.title}</h4>
             <p>{project.detail}</p>
             {project.media ? (
@@ -2639,15 +2683,11 @@ function SelectedProjects() {
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-title">
       <div className="projects-shell">
-        <header className="projects-heading">
+        <header className="projects-heading projects-heading-solo">
           <div>
             <p className="section-label">Selected Engineering Projects</p>
             <h2 id="projects-title">Technical work,<br />shown in depth.</h2>
           </div>
-          <p>
-            Academic engineering projects supported by original reports, calculations, models and
-            technical visuals. Each case study focuses on the engineering problem, method and result.
-          </p>
         </header>
 
         <ProjectDisciplineNav />
@@ -2657,7 +2697,7 @@ function SelectedProjects() {
           <DisciplineProjectIndex discipline={projectDisciplines[0]} />
 
           <article id="project-01" className="project-case-study" data-project="01" aria-labelledby="ieee-project-title">
-          <ProjectChapterHeader number="01" category="Graduate Power Systems" date="March 2026" />
+          <ProjectChapterHeader number="01" category="Graduate Power Systems Analysis and Control Course" date="March 2026" />
 
           <header className="project-case-header">
             <div>
@@ -2667,9 +2707,11 @@ function SelectedProjects() {
             <div className="project-case-summary">
               <p className="project-summary-label">Project overview</p>
               <p>
-                Led a two-person study of a modified IEEE 14-bus system under steady-state,
-                short-circuit, voltage-stability and N-1 operating conditions. PSAT supported power
-                flow and continuation power flow, while MATLAB was used for sequence YBUS and fault calculations.
+                Led a two-person study using the IEEE 14-bus benchmark, a model that represents
+                generators, substations, loads and transmission lines in a small power network. We
+                evaluated normal operation, fault current, voltage stability and N-1 security, which
+                tests whether the network can continue operating after one line or transformer is lost.
+                PSAT supported power-flow studies, while MATLAB was used for network and fault calculations.
               </p>
               <dl>
                 <div><dt>Role</dt><dd>Project lead | Two-person team</dd></div>
@@ -2683,10 +2725,10 @@ function SelectedProjects() {
           </div>
 
           <div className="project-results" aria-label="Selected project findings">
-            <div><span>01</span><strong>8</strong><p>Power-flow iterations with reactive limits enforced</p></div>
+            <div><span>01</span><strong>8 iterations</strong><p>Base-case power flow converged with realistic generator reactive-power limits enforced</p></div>
             <div><span>02</span><strong>39.873 kA</strong><p>Three-phase solid-fault current calculated at Bus 6</p></div>
-            <div><span>03</span><strong>Bus 14</strong><p>Better shunt location under a 45% load increase</p></div>
-            <div><span>04</span><strong>57.25 MW</strong><p>N-1 secure available transfer capability</p></div>
+            <div><span>03</span><strong>Bus 14</strong><p>Better location for capacitor support when system load was increased by 45%</p></div>
+            <div><span>04</span><strong>57.25 MW</strong><p>Secure additional transfer limit after the Line 2-4 outage</p></div>
           </div>
 
           <div className="project-analysis-grid">
@@ -2711,7 +2753,7 @@ function SelectedProjects() {
               </div>
               <div>
                 <span>02</span>
-                <div><h4>Shunt compensation</h4><p>Under a 45% load increase, a 47.430 Mvar capacitor at Bus 14 left one voltage violation and performed better than compensation at Bus 12.</p></div>
+                <div><h4>Voltage support</h4><p>Under a 45% load increase, a 47.430 megavolt-ampere reactive capacitor bank at Bus 14 left only one bus voltage outside its limit and performed better than the same support placed at Bus 12.</p></div>
               </div>
               <div>
                 <span>03</span>
@@ -2902,11 +2944,11 @@ const credentials: Credential[] = [
     previewSrc: "/assets/certificates/nrea-renewable-energy-technologies.webp",
   },
   {
-    name: "Renewable Energy Intensive Course",
+    name: "Photovoltaic Manufacturing & Renewable Energy Training",
     provider: "Arab Organization for Industrialization | AREECO",
     date: "July 24 to 28, 2022",
     category: "Renewable Energy",
-    description: "Intensive renewable-energy training completed through AREECO, part of the Arab Organization for Industrialization.",
+    description: "Practical training in photovoltaic manufacturing processes and renewable-energy systems through AREECO, part of the Arab Organization for Industrialization.",
     href: "/certificates/areeco-renewable-energy-training.pdf",
     previewSrc: "/assets/certificates/areeco-renewable-energy-training.webp",
   },
@@ -3024,9 +3066,10 @@ function EducationSection() {
                   <figcaption>Master of Engineering graduation | Honour cords and academic recognition</figcaption>
                 </figure>
                 <p className="education-summary">
-                  Completed all degree requirements, including the engineering co-op work term.
-                  Coursework concentrated on power systems, energy storage, EV conversion,
-                  engineering modelling using MATLAB, Simulink and PSAT, and project management.
+                  Completed all degree requirements, including an engineering co-op work term.
+                  Graduate coursework focused on power systems, energy storage, EV power conversion,
+                  engineering modelling and simulation using MATLAB, Simulink and PSAT, and engineering
+                  project management.
                 </p>
               </div>
               <div className="education-coursework" aria-label="Master of Engineering coursework">
@@ -3084,11 +3127,16 @@ function CertificationsContact() {
               <p className="section-label">Certifications &amp; Training</p>
               <h2 id="certifications-title">Continued technical development.</h2>
             </div>
-            <p>
-              Verified courses and substantial training across electrical design, distribution,
-              renewable energy, procurement, automation and professional tools. Every credential
-              shown below includes its original PDF evidence.
-            </p>
+            <div className="certifications-intro">
+              <p>
+                Courses, technical training and professional credentials across electrical design,
+                power distribution, renewable energy, artificial intelligence, procurement and automation.
+                Each item below includes the original certificate or supporting PDF.
+              </p>
+              <p className="certifications-name-note">
+                Some certificates use Ahmed&apos;s full name, while this portfolio uses Ahmed ElMetwally.
+              </p>
+            </div>
           </header>
 
           <div className="certification-grid">
@@ -3143,18 +3191,13 @@ function CertificationsContact() {
               <strong>ahmedoelmetwally@gmail.com</strong>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
             </a>
-            <a href="tel:+12263400506">
-              <span>02 | Phone</span>
-              <strong>+1 (226) 340-0506</strong>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
-            </a>
             <a href="https://www.linkedin.com/in/ahmedoelmetwally/" target="_blank" rel="noreferrer">
-              <span>03 | LinkedIn</span>
+              <span>02 | LinkedIn</span>
               <strong>linkedin.com/in/ahmedoelmetwally</strong>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
             </a>
             <a href="/resume/Ahmed-ElMetwally-Resume.pdf" target="_blank" rel="noreferrer">
-              <span>04 | Resume</span>
+              <span>03 | Resume</span>
               <strong>View current resume</strong>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
             </a>
@@ -3196,7 +3239,7 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    const onKeyDown = (event: globalThis.KeyboardEvent) => {
+    const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setMenuOpen(false);
         setSearchOpen(false);
@@ -3348,7 +3391,7 @@ export default function Home() {
           <div className="portfolio-search-head">
             <div>
               <span>Portfolio Search</span>
-              <strong>Find the evidence that matters to your role.</strong>
+              <strong>Find the projects, skills and results most relevant to your role.</strong>
             </div>
             <button type="button" onClick={() => setSearchOpen(false)} aria-label="Close portfolio search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
@@ -3380,7 +3423,7 @@ export default function Home() {
           <div className="portfolio-search-results" aria-live="polite">
             <div className="portfolio-search-results-head">
               <span>{normalizedSearchQuery ? `${searchResults.length} matches` : "Suggested paths"}</span>
-              <small>Click a result to jump directly to the evidence</small>
+              <small>Choose a result to jump directly to that section</small>
             </div>
             {searchResults.length ? (
               <div className="portfolio-search-result-list">
@@ -3440,9 +3483,12 @@ export default function Home() {
                 <span>•</span> EV Batteries <span>•</span> Project Coordination
               </p>
               <p className="hero-intro">
-                I combine graduate engineering study with professional experience in energy
-                analysis, supplier operations and project coordination. My work spans
-                power-system modelling, electrical design, renewable energy and practical battery projects.
+                I bring together power-system analysis, electrical design, renewable energy and battery
+                engineering with professional experience in energy markets, supplier management and
+                project coordination. Across academic and professional work, I have built forecasting
+                and billing models, coordinated technical suppliers, produced electrical drawings,
+                analysed power networks and developed battery-system prototypes. I focus on clear
+                engineering decisions and practical results.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#featured">
@@ -3455,13 +3501,13 @@ export default function Home() {
               </div>
               <ul className="hero-meta" aria-label="Professional details">
                 <li><span>Education</span>Master of Engineering (MEng)</li>
-                <li><span>Professional path</span>EIT (EGBC) Pending</li>
-                <li><span>Focus:</span>Electrical engineering</li>
+                <li><span>Registration status</span>Engineer-in-Training (EIT) application pending, Engineers and Geoscientists British Columbia (EGBC)</li>
+                <li><span>Focus</span>Electrical Engineering</li>
               </ul>
             </div>
 
             <aside className="hero-visual" aria-label="Engineering focus areas">
-              <div className="visual-topline"><span>01</span><span>Electrical Engineering Portfolio</span></div>
+              <div className="visual-topline visual-topline-single"><span>Electrical Engineering Portfolio</span></div>
               <div className="visual-structure" aria-hidden="true">
                 <span className="beam beam-a" /><span className="beam beam-b" /><span className="beam beam-c" />
                 <span className="structure-node node-a" /><span className="structure-node node-b" /><span className="structure-node node-c" />
@@ -3477,7 +3523,7 @@ export default function Home() {
                 <div className="proof-row">
                   <div>
                     <span className="proof-institution">University of Windsor</span>
-                    <p>MEng cumulative average | Honour Roll</p>
+                    <p>Master of Engineering | Honour Roll</p>
                   </div>
                   <strong className="proof-grade">
                     <span className="grade-main">93.13%</span>
@@ -3500,7 +3546,7 @@ export default function Home() {
           </div>
           <div className="hero-bottom">
             <a href="#featured" className="scroll-cue"><span aria-hidden="true" />Scroll to selected work</a>
-            <p>Engineering evidence, measured outcomes and authentic project work.</p>
+            <p>Engineering projects explained through their context, calculations, visuals and results.</p>
           </div>
         </section>
 

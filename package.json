@@ -1,14 +1,14 @@
 {
-  "name": "ahmedoelmetwally-github-pages-portfolio",
+  "name": "ahmed-elmetwally-portfolio",
   "version": "0.1.0",
   "private": true,
   "engines": {
     "node": ">=22.13.0"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

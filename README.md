@@ -1,22 +1,24 @@
 # Ahmed ElMetwally Electrical Engineering Portfolio
 
-This repository publishes Ahmed ElMetwally's electrical engineering portfolio at:
+Source for the portfolio published at [ahmedoelmetwally.github.io](https://ahmedoelmetwally.github.io/).
 
-https://ahmedoelmetwally.github.io/
+The portfolio presents professional experience and documented projects across electrical engineering, project delivery and controls, power systems, electrical design, AI-assisted technical operations, renewable energy, batteries and EV power conversion.
 
-The portfolio includes professional experience, education, engineering projects, certifications, images, reports, code samples and downloadable model files.
+## Publishing updates
+
+GitHub Actions builds and publishes the portfolio automatically after changes are pushed to the `main` branch.
 
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Production build
+Create the static production build with:
 
 ```bash
 npm run build
 ```
 
-GitHub Actions deploys the generated static site automatically after changes are pushed to the `main` branch.
+The exported website is written to the `out` directory.

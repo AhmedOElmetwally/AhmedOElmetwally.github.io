@@ -5,4 +5,14 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p00-office-electrical-design/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p01-data-centre-critical-power/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p02-switchgear-schedule-recovery/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p03-ev-depot-charging/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p04-flexible-electricity-demand/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p06-telecom-service-recovery/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p07-ups-delivery-economics/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p5a-battery-capacity-forecasts/</loc></url>
+  <url><loc>https://ahmedoelmetwally.github.io/studies/p5b-dc-buck-converter/</loc></url>
 </urlset>

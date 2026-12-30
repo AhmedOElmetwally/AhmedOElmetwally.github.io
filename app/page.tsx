@@ -1,5 +1,7 @@
 "use client";
 
+import Script from "next/script";
+
 import {
   useEffect,
   useRef,
@@ -26,19 +28,116 @@ type PortfolioSearchItem = {
 };
 
 const portfolioSearchItems: PortfolioSearchItem[] = [
+
+  {
+    "title": "Data centre power during maintenance",
+    "category": "Case studies",
+    "summary": "A trial transformer tap raised the lowest estimated rack voltage from 97.88% to 98.52% with balanced sharing across 100 feeds.",
+    "href": "/studies/p01-data-centre-critical-power/index.html",
+    "keywords": [
+      "Revit 2024",
+      "ETAP 19.0.1",
+      "1 MW IT load",
+      "415 V",
+      "Critical power"
+    ]
+  },
+  {
+    "title": "Overnight charging for an Ontario depot",
+    "category": "Case studies",
+    "summary": "The 150 kW grid option met the overnight duty in 12 hours. With only 10 hours, the modelled fleet fell 162.5 kWh short even before charging taper.",
+    "href": "/studies/p03-ev-depot-charging/index.html",
+    "keywords": [
+      "AutoCAD",
+      "ETAP",
+      "Python",
+      "Power BI",
+      "Excel",
+      "EV infrastructure"
+    ]
+  },
+  {
+    "title": "Office electrical design and coordination",
+    "category": "Case studies",
+    "summary": "I checked 85 populated branch circuits across four office levels. Upsizing 13 branches brought the highest estimated voltage drop to 4.931%, including the design allowance.",
+    "href": "/studies/p00-office-electrical-design/index.html",
+    "keywords": [
+      "AutoCAD",
+      "Excel",
+      "Four levels",
+      "2,880 m²",
+      "Building services"
+    ]
+  },
+
+  {
+    "title": "Electricity cost and flexible-load recovery",
+    "category": "Case studies",
+    "summary": "Moving flexible work earlier cut the simulated June bill by 16.21%. The process still finished on time in all 9,840 single-interruption tests.",
+    "href": "/studies/p04-flexible-electricity-demand/index.html",
+    "keywords": [
+      "Python",
+      "Excel",
+      "Ontario tariff study",
+      "Synthetic June 2026",
+      "Energy analytics"
+    ]
+  },
+  {
+    "title": "Battery degradation and capacity forecasts",
+    "category": "Case studies",
+    "summary": "I compared four forecasts using 636 NASA discharge records. The latest measurement led at one step, while a recent trend performed better at several longer horizons.",
+    "href": "/studies/p5a-battery-capacity-forecasts/index.html",
+    "keywords": [
+      "NASA Ames data",
+      "Python",
+      "MATLAB",
+      "Excel",
+      "Power BI",
+      "Battery analytics"
+    ]
+  },
+  {
+    "title": "5 V, 2 A buck converter and thermal margins",
+    "category": "Case studies",
+    "summary": "I routed a two-layer 5 V board and modelled 115,968 operating points. Worst-case full-load efficiency fell below the 80% goal. Bench testing remains open.",
+    "href": "/studies/p5b-dc-buck-converter/index.html",
+    "keywords": [
+      "KiCad",
+      "ngspice",
+      "MATLAB and Simulink",
+      "LM2596",
+      "Power electronics"
+    ]
+  },
+
+  {
+    "title": "The cost of earlier UPS delivery",
+    "category": "Case studies",
+    "summary": "With a fixed CAD 175,000 premium, moving demand from July 5 to July 19 changed mean incremental NPV from a CAD 10,937 gain to a CAD 3,735 loss across 3,000 paired trials.",
+    "href": "/studies/p07-ups-delivery-economics/index.html",
+    "keywords": [
+      "Python",
+      "Excel",
+      "Power BI",
+      "Simulated 1 MW data centre investment",
+      "Investment advisory"
+    ]
+  }
+,
   {
     title: "Data-Centre Electrical Project Delivery & Controls",
     category: "Project Delivery & Controls",
     summary: "A 1 MW data-centre electrical delivery simulation covering scope, schedule, cost, procurement, risk, change control and recovery planning.",
     href: "#project-data-center-delivery",
-    keywords: ["data centre", "project management", "project controls", "schedule", "earned value", "procurement", "risk", "recovery planning"],
+    keywords: ["data centre", "project management", "project controls", "schedule", "earned value", "procurement", "risk", "recovery planning", "switchgear", "ProjectLibre", "factory production", "delay"],
   },
   {
     title: "AI-Assisted Telecom Service Recovery",
     category: "AI, Data & Technical Operations",
     summary: "A synthetic-data prototype combining Python, Salesforce, Power BI, SQL, Jira and Miro with controlled human review.",
     href: "#project-ai-telecom-recovery",
-    keywords: ["ai", "telecom", "service recovery", "salesforce", "power bi", "python", "sql", "jira", "miro", "human review"],
+    keywords: ["ai", "telecom", "service recovery", "salesforce", "power bi", "python", "sql", "jira", "miro", "human review", "topic accuracy", "referrals", "offline assistant", "critical cases"],
   },
   {
     title: "Electrical Design & BIM",
@@ -134,7 +233,7 @@ const portfolioSearchItems: PortfolioSearchItem[] = [
   {
     title: "Certifications & Training",
     category: "Professional Development",
-    summary: "Honour Roll recognition, electrical design, power distribution, renewable energy, AI, procurement and OSPE membership credentials.",
+    summary: "Golden Key lifetime membership, Honour Roll recognition, electrical design, power distribution, renewable energy, AI, procurement and OSPE membership credentials.",
     href: "#certifications",
     keywords: ["certifications", "training", "honour roll", "academic recognition", "ospe", "professional membership", "generative ai", "procurement", "schneider electric"],
   },
@@ -172,19 +271,19 @@ type FeaturedItem = {
   links?: { label: string; href: string }[];
 };
 
-const featuredItems: FeaturedItem[] = [
+const portfolioExamples: FeaturedItem[] = [
   {
     category: "Project Delivery & Controls | Independent Portfolio Simulation",
     title: "Data-Centre Electrical Project Delivery & Controls",
     description:
-      "Developed a controlled delivery plan for the electrical scope and enabling interfaces of a fictional 1 MW data-centre project. The simulation connects scope, a logic-linked schedule, cost controls, procurement, risk, change management and commissioning records, with schedule scenarios verified in ProjectLibre.",
+      "A simulated switchgear delay put a data centre handover 15 working days behind schedule. I tested a CAD 45,000 plan that could recover ten days. It still left a five-day gap and depended on a faster factory schedule.",
     highlights: ["Electrical delivery plan", "Schedule and cost control", "Delay recovery analysis"],
     tools: ["Excel", "ProjectLibre", "Python", "CPM scheduling"],
     metrics: [
       { value: "43", label: "Logic-linked activities", note: "Structured from electrical design and procurement through installation, commissioning and closeout." },
       { value: "218 days", label: "Baseline working duration", note: "Verified after importing the schedule into ProjectLibre." },
       { value: "CAD 5.505M", label: "Distributed cost baseline", note: "Fictional planning value supported by a CAD 550,500 management reserve." },
-      { value: "10 days", label: "Delay recovery proposed", note: "A simulated switchgear delay of 15 days was reduced by 10 days through a CAD 45,000 recovery proposal." },
+      { value: "10 days", label: "Delay recovery proposed", note: "The proposal depended on the supplier increasing its production rate by 65.1%." },
     ],
     links: [
       { label: "View Project Brief", href: "/reports/data-center-delivery-project-brief.pdf" },
@@ -199,7 +298,7 @@ const featuredItems: FeaturedItem[] = [
     highlights: ["Human review controls", "Salesforce workflow", "Operational analytics"],
     tools: ["Python", "Salesforce", "Power BI", "SQL", "Jira", "Miro"],
     metrics: [
-      { value: "25 / 30", label: "Held-out cases classified correctly", note: "The TF-IDF prototype achieved 83.3% accuracy and 0.842 macro F1 on the synthetic held-out set." },
+      { value: "25 / 30", label: "Original held-out cases classified correctly", note: "The original TF-IDF prototype achieved 83.3% accuracy and 0.842 macro F1. The revised regression run scored 28/30. The separate 204-case benchmark remained at 86.76%." },
       { value: "600", label: "Synthetic cases analysed", note: "Power BI and SQL checks confirmed 600 unique cases and a 43.17% repeat-case rate." },
       { value: "25", label: "Automated tests passed", note: "Tests covered the local assistance engine, review metadata and financial-model data checks." },
       { value: "6", label: "Salesforce cases tested", note: "Approval, rejection, referral, changed-case protection and approval invalidation were exercised in a trial environment." },
@@ -213,27 +312,27 @@ const featuredItems: FeaturedItem[] = [
     category: "Professional Energy Analysis",
     title: "Ontario Electricity Market & Facility Cost Analysis",
     description:
-      "Built a three-year Ontario electricity-price forecast and facility billing model using data from Ontario's Independent Electricity System Operator and Hydro One. The work also supported incentive research, solar-supplier evaluation, and power purchase agreement or virtual power purchase agreement analysis for senior decision-making.",
+      "I used data from Ontario’s Independent Electricity System Operator and Hydro One to build a three-year price forecast and a facility billing model. For senior leaders, I compared solar suppliers, reviewed incentives and assessed physical and virtual power purchase agreements.",
     highlights: ["Ontario market", "Facility billing", "Renewable procurement"],
     tools: ["IESO", "Hydro One", "Forecasting", "Billing models"],
     metrics: [
       { value: "3 years", label: "Ontario electricity-price forecast", note: "Built in Excel and Power Query to support facility cost planning." },
-      { value: "9.89", label: "Mean absolute error in $/MWh", note: "Measured the forecast against historical hourly market prices." },
-      { value: "$50M+", label: "CAD incentives identified", note: "Reviewed energy and industrial funding opportunities for PowerCo Canada." },
-      { value: "14 + 11", label: "Solar suppliers and PPA/VPPA case studies", note: "Compared 14 solar suppliers and reviewed 11 PPA/VPPA cases for renewable-energy procurement analysis." },
+      { value: "9.89", label: "Mean absolute error in CAD/MWh", note: "Measured the forecast against historical hourly market prices." },
+      { value: "CAD 50M+", label: "Potential incentives identified", note: "Reviewed energy and industrial funding opportunities for PowerCo Canada." },
+      { value: "14", label: "Solar suppliers assessed", note: "Compared 14 solar suppliers and reviewed 11 PPA/VPPA cases for renewable-energy procurement analysis." },
     ],
   },
   {
     category: "Supplier Quality & Technical Operations",
     title: "Telecom Supplier and Process Improvement",
     description:
-      "Combined technical vendor management, issue resolution and process improvement across supplier and field operations. The work linked supplier quality, corrective actions, equipment recovery and measurable operational results.",
+      "At Telecom Egypt, I worked with suppliers and 53 technical teams to get equipment back into service. We refurbished 81,000 devices and recycled another 22,000.",
     highlights: ["Supplier quality", "Corrective actions", "Process improvement"],
     tools: ["Technical review", "SOPs", "RACI", "Action tracking"],
     metrics: [
       { value: "84%", label: "Supplier issues resolved", note: "Closed 84% of 433 cases through technical reviews and corrective-action follow-up." },
-      { value: "Up to 66%", label: "Downtime reduction across 53 teams", note: "Clarified unclaimed tasks using SOPs, RACI matrices, Gantt planning and clear ownership." },
-      { value: "103K", label: "Telecom devices recovered", note: "Recycled 22,000 ADSL units and refurbished 81,000 VDSL units for reuse." },
+      { value: "Up to 66%", label: "Reduction in downtime from unassigned tasks across 53 teams", note: "Clarified unclaimed tasks using SOPs, RACI matrices, Gantt planning and clear ownership." },
+      { value: "103,000", label: "Telecom devices recovered", note: "Recycled 22,000 ADSL units and refurbished 81,000 VDSL units for reuse." },
       { value: "≈US$120K", label: "Savings from the recovery program", note: "Achieved through supplier negotiations and a revised business plan." },
     ],
   },
@@ -304,48 +403,73 @@ const featuredItems: FeaturedItem[] = [
     links: [{ label: "View Schematic", href: "/reports/battery-system-schematic.pdf" }],
   },
 ];
+const featuredItems: FeaturedItem[] = [
+  portfolioExamples[2], portfolioExamples[3], portfolioExamples[6],
+  portfolioExamples[0],
+  {
+    title: "Office electrical design", category: "Building services · Design study",
+    description: "I checked 85 branch circuits across four floors. Increasing conductor sizes on 13 circuits brought the highest estimated voltage drop to 4.931%, just below the 5% design limit.",
+    highlights: ["85 circuits","Four floors"], tools: ["AutoCAD","Excel"],
+    media: [{src:"/assets/diagrams/office.webp",alt:"Office electrical design drawing",caption:"Office electrical layout · Four-level design study"}],
+    links: [{label:"Read the study",href:"/studies/p00-office-electrical-design/index.html"}]
+  },
+  portfolioExamples[5],
+  {
+    title:"Overnight EV depot charging", category:"Transport electrification · Design study",
+    description:"Could 12 vehicles finish charging by 6 a.m.? A 150 kW supply met the target with 12 hours available. A two-hour delay left a 162.5 kWh shortfall, even before allowing for slower charging near full capacity.",
+    highlights:["12 vehicles","1,350 kWh required"],tools:["ETAP","Python","AutoCAD"],
+    media:[{src:"/assets/diagrams/depot.webp",alt:"EV charging depot layout",caption:"Ontario depot · Overnight fleet charging study"}],
+    links:[{label:"Read the study",href:"/studies/p03-ev-depot-charging/index.html"}]
+  },
+];
+
 
 const impactStats = [
   { value: "93.13%", label: "Master of Engineering average", note: "University of Windsor, Honour Roll recognition" },
-  { value: "$50M+", label: "CAD incentives identified at PowerCo", note: "Energy and industrial funding opportunities reviewed for procurement planning" },
-  { value: "103K", label: "Telecom devices recovered at Telecom Egypt", note: "22,000 ADSL units recycled and 81,000 VDSL units refurbished for reuse" },
-  { value: "Up to 66%", label: "Operational downtime reduced at Telecom Egypt", note: "Improved task ownership across 53 teams using SOPs, RACI matrices and Gantt planning" },
+  { value: "CAD 50M+", label: "In potential incentives reviewed at PowerCo", note: "Canadian energy and industrial funding programs assessed for procurement planning" },
+  { value: "103,000", label: "Devices recovered at Telecom Egypt", note: "22,000 ADSL units recycled and 81,000 VDSL units refurbished for reuse" },
+  { value: "Up to 66%", label: "Reduction in downtime from unassigned tasks", note: "Improved task ownership across 53 teams using SOPs, RACI matrices and Gantt planning" },
 ];
 
 const expertiseGroups = [
   {
     number: "01",
+    example: "IEEE 14-bus study", href: "#project-01",
     title: "Power Systems & Analysis",
-    description: "System modelling, fault studies, stability assessment and protection work across academic and applied engineering projects.",
+    description: "I modelled power flows, calculated fault currents and compared protection settings. On a modified IEEE 14-bus network, I assessed how a line outage changed transfer capacity.",
     skills: ["ETAP", "PSAT", "MATLAB", "Simulink", "Power Flow", "Short-Circuit Analysis", "Voltage Stability", "N-1 Contingency", "Protection"],
     className: "expertise-power",
   },
   {
     number: "02",
+    example: "Revit parking design", href: "#project-03",
     title: "Electrical Design",
-    description: "Electrical drawings, coordinated building systems and design documentation from concept through drawing production.",
+    description: "I coordinated building services in Revit MEP and prepared lighting plans, motor control schematics and panel layouts in AutoCAD and AutoCAD Electrical.",
     skills: ["AutoCAD", "AutoCAD Electrical", "Revit MEP", "DIALux", "Electrical Layouts", "Wiring Diagrams", "Panel Drawings"],
     className: "expertise-design",
   },
   {
     number: "03",
+    example: "PowerCo Canada co-op", href: "#role-powerco",
     title: "Energy, Markets & Renewables",
-    description: "Electricity-market research, cost modelling and renewable-energy evaluation supported by professional experience in Ontario's energy sector.",
+    description: "At PowerCo Canada, I used Ontario market and utility data to forecast electricity costs, check invoices and compare options for rooftop solar.",
     skills: ["Ontario Electricity Market", "IESO", "Hydro One", "Energy Forecasting", "Facility Billing", "Solar PV", "PPA/VPPA", "PVsyst", "QBlade"],
     className: "expertise-energy",
   },
   {
     number: "04",
-    title: "Project, Supplier & Technical Operations",
-    description: "Coordinated technical work across suppliers, procurement activities, corrective actions and cross-functional teams.",
+    example: "Telecom Egypt equipment recovery", href: "#role-telecom",
+    title: "Project coordination and supplier quality",
+    description: "At Telecom Egypt, I coordinated supplier inspections, tracked corrective actions and managed acceptance records from purchase order to final sign-off.",
     skills: ["Project Coordination", "Supplier Management", "Procurement Support", "Technical Vendor Management", "Tender Requirements", "SOP Development", "RACI", "Corrective Actions", "Supplier Performance"],
     className: "expertise-operations",
   },
   {
     number: "05",
-    title: "Data & Engineering Tools",
-    description: "Analysis, reporting and engineering software used to turn technical information into clear decisions and deliverables.",
-    skills: ["Excel", "Power Query", "Power BI", "think-cell", "Microsoft Project", "SharePoint", "Proteus"],
+    example: "Battery forecasting study", href: "/studies/p5a-battery-capacity-forecasts/index.html",
+    title: "Data analysis and engineering software",
+    description: "I use Excel and Power Query for cost models, Python for scenario analysis, and Power BI to compare results. My engineering projects also include circuit simulation and PCB layout.",
+    skills: ["Excel", "Power Query", "Power BI", "think-cell", "Microsoft Project", "SharePoint", "Proteus", "Python", "SQL", "KiCad", "ProjectLibre"],
     className: "expertise-tools",
   },
 ];
@@ -561,12 +685,11 @@ function FeaturedWork() {
       <div className="featured-shell">
         <header className="featured-heading">
           <div>
-            <p className="section-label">Selected Highlights</p>
-            <h2 id="featured-title">Featured Engineering Work</h2>
+            <p className="section-label">Portfolio highlights</p>
+            <h2 id="featured-title">Selected engineering work</h2>
           </div>
           <p className="section-intro">
-            Selected engineering projects and professional results, with the problem, method
-            and outcome explained for each.
+            Two workplace projects, a working prototype and four design and analysis studies.
           </p>
         </header>
 
@@ -729,28 +852,22 @@ function AboutExpertise() {
           <div className="about-heading">
             <div>
               <p className="section-label section-label-light">About</p>
-              <h2 id="about-title">Complex systems.<br />Clear engineering decisions.</h2>
+              <h2 id="about-title">Electrical design and<br />energy analysis</h2>
             </div>
             <div className="about-copy">
               <p className="about-lead">
-                My background combines electrical engineering analysis with project coordination and technical operations.
+                I’m a Field/Office Coordinator in Kiewit’s Ganotec District. I earned my MEng in Electrical and Computer Engineering at the University of Windsor.
               </p>
               <p>
-                I have analysed power systems, developed energy forecasts and facility cost models,
-                coordinated suppliers and corrective actions, produced electrical design work, and
-                completed projects in battery systems, EV power conversion and renewable energy. I am
-                particularly interested in work that combines technical analysis with structured execution,
-                from understanding a system and identifying the problem to coordinating the information,
-                people and actions needed to deliver a practical result.
-              </p>
+                My interest in renewable energy took me from installing rooftop solar panels to comparing power purchase agreements. I like working through the practical questions behind a design. How much power is available? What happens if equipment arrives late? Which costs change if we move a load to a different hour?</p>
             </div>
           </div>
 
           <div className="about-focus" aria-label="Professional focus">
             <p>Professional focus</p>
-            <div><span>01</span><strong>Analyze complex systems</strong></div>
-            <div><span>02</span><strong>Translate findings into clear decisions</strong></div>
-            <div><span>03</span><strong>Coordinate technical work through delivery</strong></div>
+            <div><span>01</span><strong>Electrical engineering</strong></div>
+            <div><span>02</span><strong>Renewable energy engineering</strong></div>
+            <div><span>03</span><strong>Electrical and computer engineering</strong></div>
           </div>
 
           <div className="impact-grid" aria-label="Selected impact statistics">
@@ -771,11 +888,10 @@ function AboutExpertise() {
           <header className="expertise-heading">
             <div>
               <p className="section-label">Engineering Expertise</p>
-              <h2 id="expertise-title">Engineering capabilities<br />and tools.</h2>
+              <h2 id="expertise-title">Technical skills and tools</h2>
             </div>
             <p>
-              Skills and tools demonstrated through academic projects, professional work and
-              documented technical training.
+              Each skill area links to a project, work assignment or technical study that shows how I applied it.
             </p>
           </header>
 
@@ -791,6 +907,7 @@ function AboutExpertise() {
                 <div className="expertise-skills" aria-label={`${group.title} skills`}>
                   {group.skills.map((skill) => <span key={skill}>{skill}</span>)}
                 </div>
+                <a className="skill-example" href={group.href}>{group.example} <span aria-hidden="true">→</span></a>
               </article>
             ))}
           </div>
@@ -802,9 +919,9 @@ function AboutExpertise() {
 
 function ProfessionalExperience() {
   const powercoMedia: FeaturedMedia[] = [
-    { src: "/assets/experience/powerco/powerco-campus.webp", alt: "Ahmed ElMetwally outside PowerCo Canada", caption: "At PowerCo Canada during the four-month engineering co-op supporting energy-market analysis and procurement research." },
-    { src: "/assets/experience/powerco/powerco-meeting-edited.webp", alt: "Ahmed ElMetwally presenting battery-materials and energy-market findings to the PowerCo procurement team", caption: "Presenting battery-materials and energy-market findings to the procurement team and senior leadership, including current market updates and industry trends." },
-    { src: "/assets/experience/powerco/powerco-presentation.webp", alt: "Ahmed ElMetwally speaking at a Western University energy event", caption: "Presented at a Western University energy event to 100+ students and industry representatives from major Ontario companies, discussing energy markets, batteries and battery materials, Canadian government incentives, and sustainability." },
+    { src: "/assets/experience/powerco/powerco-campus.webp", alt: "Ahmed Elmetwally outside PowerCo Canada", caption: "At PowerCo Canada during the four-month engineering co-op supporting energy-market analysis and procurement research." },
+    { src: "/assets/experience/powerco/powerco-meeting-edited.webp", alt: "Ahmed Elmetwally presenting battery-materials and energy-market findings to the PowerCo procurement team", caption: "Presenting battery-materials and energy-market findings to the procurement team and senior leadership, including current market updates and industry trends." },
+    { src: "/assets/experience/powerco/powerco-presentation.webp", alt: "Ahmed Elmetwally speaking at a Western University energy event", caption: "Presented at a Western University energy event to 100+ students and industry representatives from major Ontario companies, discussing energy markets, batteries and battery materials, Canadian government incentives, and sustainability." },
   ];
   const mediaBuyerMedia: FeaturedMedia[] = [
     { src: "/assets/experience/media-buying/141843.webp", alt: "Campaign dashboard showing multi-client advertising performance", caption: "Multi-client campaign dashboard used to compare advertising spend, audience reach, impressions and cost per result before reallocating budgets." },
@@ -812,7 +929,7 @@ function ProfessionalExperience() {
     { src: "/assets/experience/media-buying/142311.webp", alt: "Shopify theme editor for an e-commerce storefront", caption: "Storefront theme editor used to configure campaign landing pages and keep the customer journey consistent with the advertisements." },
   ];
   const khaldaMedia: FeaturedMedia[] = [
-    { src: "/assets/experience/khalda/field-training.webp", alt: "Ahmed ElMetwally at a Khalda Petroleum field site", caption: "Electrical maintenance training in an operating oil and gas field environment." },
+    { src: "/assets/experience/khalda/field-training.webp", alt: "Ahmed Elmetwally at a Khalda Petroleum field site", caption: "Electrical maintenance training in an operating oil and gas field environment." },
   ];
   const solarMedia: FeaturedMedia[] = [
     { src: "/assets/experience/smart-solar/inverter-cabling.webp", alt: "Solar inverter and three-phase cabling", caption: "Inverter and three-phase cable connections installed as part of the 500 kW factory rooftop solar system." },
@@ -828,7 +945,7 @@ function ProfessionalExperience() {
       number: "01",
       title: "Ontario electricity forecasting",
       detail:
-        "Built a three-year electricity-price forecast in Excel and Power Query, achieving a mean absolute error of $9.89/MWh for cost planning.",
+        "Built a three-year Ontario electricity price forecast in Excel and Power Query. The mean absolute error was CAD 9.89/MWh.",
     },
     {
       number: "02",
@@ -840,7 +957,7 @@ function ProfessionalExperience() {
       number: "03",
       title: "Market and procurement reporting",
       detail:
-        "Prepared quarterly procurement reporting on Ontario electricity markets, energy policy, solar energy, battery materials and mining for senior leadership.",
+        "Prepared quarterly reports for senior leaders on Ontario electricity markets, energy policy, solar energy, battery materials and mining.",
     },
     {
       number: "04",
@@ -865,7 +982,7 @@ function ProfessionalExperience() {
   const telecomContributions = [
     {
       number: "01",
-      title: "Circular equipment recovery",
+      title: "Equipment recycling and refurbishment",
       detail:
         "Coordinated suppliers and internal teams to recycle 22,000 ADSL units and refurbish 81,000 VDSL units for reuse.",
     },
@@ -879,7 +996,7 @@ function ProfessionalExperience() {
       number: "03",
       title: "Process ownership and downtime reduction",
       detail:
-        "Reduced downtime by up to 66% across 53 teams through SOPs, RACI matrices, Gantt planning and clearer ownership.",
+        "Used standard operating procedures, RACI matrices and Gantt schedules to assign responsibility across 53 teams. Downtime from unassigned tasks fell by up to 66%.",
     },
     {
       number: "04",
@@ -895,7 +1012,7 @@ function ProfessionalExperience() {
     },
     {
       number: "06",
-      title: "End-to-end acceptance control",
+      title: "Purchase orders and equipment acceptance",
       detail:
         "Managed acceptance records for 103,000 recovered devices from purchase order through Preliminary Acceptance Certificate (PAC) and Final Acceptance Certificate (FAC), coordinating suppliers, inspections, approvals and closeout documentation.",
     },
@@ -903,13 +1020,13 @@ function ProfessionalExperience() {
       number: "07",
       title: "Supplier qualification and performance",
       detail:
-        "Strengthened supplier oversight by supporting registration, qualification and annual performance reviews, then documenting improvement actions based on management feedback.",
+        "Supported supplier registration, qualification and annual reviews. Documented improvement actions following management feedback.",
     },
     {
       number: "08",
       title: "Project and commercial coordination",
       detail:
-        "Coordinated supplier execution by tracking schedules, deliverables, purchase requisitions and orders, invoices, approvals, risks, changes, meeting actions and progress reporting.",
+        "Tracked supplier schedules, deliverables, requisitions, purchase orders, invoices and approvals. Reported risks, changes, progress and outstanding actions from meetings.",
     },
   ];
 
@@ -931,7 +1048,7 @@ function ProfessionalExperience() {
   const khaldaContributions = [
     {
       number: "01",
-      title: "MV maintenance exposure",
+      title: "Medium-voltage fieldwork",
       detail:
         "Supported on-site electrical maintenance activities and gained practical exposure to medium-voltage distribution in an operating oil and gas environment.",
     },
@@ -999,17 +1116,33 @@ function ProfessionalExperience() {
         <header className="experience-heading">
           <div>
             <p className="section-label section-label-light">Professional Experience</p>
-            <h2 id="experience-title">Engineering experience<br />and measurable results.</h2>
+            <h2 id="experience-title">Field operations<br />and procurement</h2>
           </div>
           <p>
-            Industry experience across energy analysis, procurement research, supplier quality,
-            renewable energy, electrical maintenance and technical operations.
+            I started with solar installation and electrical maintenance. Since then, I’ve coordinated supplier work, forecast electricity costs and joined Ganotec’s industrial construction team.
           </p>
         </header>
 
-        <article className="experience-role" aria-labelledby="powerco-role-title">
+        <nav className="role-nav" aria-label="Experience by employer">
+          {careerIndex.map(item => <a key={item.href} href={item.href}>{item.title}</a>)}
+        </nav>
+        <article className="experience-role" id="role-ganotec" aria-labelledby="ganotec-title">
+          <div className="experience-rail" aria-hidden="true"><span>01</span><div /><small>Role</small></div>
+          <div className="experience-card">
+            <header className="role-header">
+              <div className="role-identity">
+                <p className="role-group">Kiewit</p>
+                <h3 id="ganotec-title">Field/Office Coordinator</h3>
+                <p className="role-company">Ganotec District · Industrial construction</p>
+              </div>
+              <dl className="role-meta"><div><dt>Period</dt><dd>Nov 2026 to present</dd></div><div><dt>Department</dt><dd>Field Operations</dd></div></dl>
+            </header>
+            <div className="role-overview"><p className="role-overview-label">Role overview</p><p>I coordinate work between the field and office teams. The role covers drawing reviews, work plans, material deliveries and cost tracking.</p></div>
+          </div>
+        </article>
+        <article className="experience-role" id="role-powerco" aria-labelledby="powerco-role-title">
           <div className="experience-rail" aria-hidden="true">
-            <span>01</span>
+            <span>02</span>
             <div />
             <small>Role</small>
           </div>
@@ -1018,8 +1151,8 @@ function ProfessionalExperience() {
             <header className="role-header">
               <div className="role-identity">
                 <p className="role-group">Volkswagen Group</p>
-                <h3 id="powerco-role-title">Energy Markets &amp; Battery Materials<br />Procurement Co-op</h3>
-                <p className="role-company">PowerCo Canada Inc.</p>
+                <h3 id="powerco-role-title">Energy Markets and Battery Materials Procurement Co-op</h3>
+                <p className="role-company">PowerCo Canada Inc. · St. Thomas, Ontario</p>
               </div>
               <dl className="role-meta">
                 <div>
@@ -1036,24 +1169,23 @@ function ProfessionalExperience() {
             <div className="role-overview">
               <p className="role-overview-label">Role overview</p>
               <p>
-                Supported procurement and energy planning through Ontario electricity-market
-                analysis, facility cost modelling, supplier research and concise reporting for
-                senior leadership.
+                I built a three-year price forecast and a model to check facility bills. I also compared 14 solar suppliers and briefed management on battery materials and electricity markets.
               </p>
             </div>
 
+            <details className="role-fold"><summary>Forecast accuracy, procurement and supporting work</summary>
             <div className="role-metrics" aria-label="PowerCo selected results">
               <div>
-                <strong>9.89</strong>
-                <span>Mean absolute error in $/MWh for the three-year Ontario electricity-price forecast.</span>
+                <strong>CAD 9.89</strong>
+                <span>Mean absolute error per MWh for the three-year Ontario electricity price forecast.</span>
               </div>
               <div>
-                <strong>$50M+ CAD</strong>
-                <span>Energy and industrial incentives identified to support PowerCo procurement planning.</span>
+                <strong>CAD 50M+</strong>
+                <span>Potential energy and industrial incentives reviewed for procurement planning.</span>
               </div>
               <div>
-                <strong>14 + 11</strong>
-                <span>Compared 14 solar suppliers and 11 PPA or VPPA case studies for renewable electricity decisions.</span>
+                <strong>14</strong>
+                <span>Solar suppliers compared alongside 11 case studies of physical and virtual power purchase agreements.</span>
               </div>
             </div>
 
@@ -1078,8 +1210,7 @@ function ProfessionalExperience() {
                   <p className="role-subheading">Additional contribution</p>
                   <h4>Microsoft Copilot workshop</h4>
                   <p>
-                    Delivered a practical workshop to about 40 employees and managers on
-                    procurement-focused AI use cases.
+                    Led a Microsoft Copilot workshop for about 40 employees and managers on using AI in procurement.
                   </p>
                 </div>
                 <div className="role-tools">
@@ -1094,12 +1225,13 @@ function ProfessionalExperience() {
               <p className="role-subheading">PowerCo experience</p>
               <ProjectMediaCarousel media={powercoMedia} label="PowerCo Canada experience" />
             </div>
+            </details>
           </div>
         </article>
 
-        <article className="experience-role" aria-labelledby="telecom-role-title">
+        <article className="experience-role" id="role-telecom" aria-labelledby="telecom-role-title">
           <div className="experience-rail" aria-hidden="true">
-            <span>02</span>
+            <span>03</span>
             <div />
             <small>Role</small>
           </div>
@@ -1108,7 +1240,7 @@ function ProfessionalExperience() {
             <header className="role-header">
               <div className="role-identity">
                 <p className="role-group">Telecommunications Infrastructure</p>
-                <h3 id="telecom-role-title">Technical Vendor<br />Management Engineer</h3>
+                <h3 id="telecom-role-title">Technical vendor management<br />and supplier quality</h3>
                 <p className="role-company">Telecom Egypt</p>
               </div>
               <dl className="role-meta">
@@ -1130,23 +1262,22 @@ function ProfessionalExperience() {
             <div className="role-overview">
               <p className="role-overview-label">Role overview</p>
               <p>
-                Coordinated suppliers and internal teams across technical review, product
-                inspection, acceptance, corrective actions, commercial evaluation and
-                telecommunications equipment recovery.
+                I coordinated inspections and corrective actions with suppliers and 53 technical teams. We resolved 84% of 433 supplier issues and recovered 103,000 devices.
               </p>
             </div>
 
+            <details className="role-fold"><summary>Supplier results and recovery savings</summary>
             <div className="role-metrics role-metrics-four" aria-label="Telecom Egypt selected results">
               <div>
                 <strong>84%</strong>
-                <span>Resolved 84% of 433 supplier issues through technical reviews and corrective-action follow-up.</span>
+                <span>Share of 433 supplier issues resolved through technical reviews and corrective actions.</span>
               </div>
               <div>
                 <strong>Up to 66%</strong>
-                <span>Reduced unclaimed-task downtime across 53 teams using SOPs, RACI matrices, Gantt planning and clear ownership.</span>
+                <span>Reduction in downtime from unassigned tasks across 53 teams after clarifying responsibilities and schedules.</span>
               </div>
               <div>
-                <strong>103K</strong>
+                <strong>103,000</strong>
                 <span>Recovered 22,000 ADSL units through recycling and 81,000 VDSL units through refurbishment.</span>
               </div>
               <div>
@@ -1189,12 +1320,13 @@ function ProfessionalExperience() {
                 </div>
               </aside>
             </div>
+            </details>
           </div>
         </article>
 
-        <article className="experience-role" aria-labelledby="khalda-role-title">
+        <article className="experience-role" id="role-khalda" aria-labelledby="khalda-role-title">
           <div className="experience-rail" aria-hidden="true">
-            <span>03</span>
+            <span>04</span>
             <div />
             <small>Role</small>
           </div>
@@ -1203,7 +1335,7 @@ function ProfessionalExperience() {
             <header className="role-header">
               <div className="role-identity">
                 <p className="role-group">Oil &amp; Gas Field Operations</p>
-                <h3 id="khalda-role-title">Electrical Maintenance<br />Engineer Intern</h3>
+                <h3 id="khalda-role-title">Electrical Maintenance Intern</h3>
                 <p className="role-company">Khalda Petroleum Company (Apache)</p>
               </div>
               <dl className="role-meta">
@@ -1225,14 +1357,14 @@ function ProfessionalExperience() {
             <div className="role-overview">
               <p className="role-overview-label">Role overview</p>
               <p>
-                Gained field exposure to medium-voltage maintenance, electrical diagnostics
-                and equipment servicing within an operating oil and gas environment.
+                I assisted maintenance teams with field diagnostics and medium-voltage equipment servicing at an operating oil and gas site.
               </p>
             </div>
 
+            <details className="role-fold"><summary>Equipment and maintenance training</summary>
             <div className="role-systems" aria-label="Khalda Petroleum equipment exposure">
               <div><span>01</span><strong>Medium-voltage systems</strong><p>Observed field diagnostics, inspection and maintenance activities involving medium-voltage electrical distribution equipment.</p></div>
-              <div><span>02</span><strong className="role-system-title-long">Electric submersible pump systems</strong><p>Gained field exposure to ESP motors and associated electrical equipment used in oil-well production.</p></div>
+              <div><span>02</span><strong className="role-system-title-long">Electric submersible pump systems</strong><p>Observed how electric submersible pump motors and associated electrical equipment support oil production.</p></div>
               <div><span>03</span><strong className="role-system-title-long">Power transformers</strong><p>Observed inspection and maintenance activities involving field power transformers and associated distribution equipment.</p></div>
               <div><span>04</span><strong>Variable-speed drives</strong><p>Reviewed VSD operation and maintenance practices used for motor control in field applications.</p></div>
             </div>
@@ -1258,8 +1390,7 @@ function ProfessionalExperience() {
                   <p className="role-subheading">Field context</p>
                   <h4>Maintenance in an operating environment</h4>
                   <p>
-                    The placement provided practical exposure to electrical equipment,
-                    maintenance routines and safety requirements used in oil-field operations.
+                    The field team demonstrated how site safety requirements shaped equipment inspections and maintenance at operating wells.
                   </p>
                 </div>
                 <div className="role-tools">
@@ -1275,12 +1406,13 @@ function ProfessionalExperience() {
               <ProjectMediaCarousel media={khaldaMedia} label="Khalda Petroleum field training" />
               <a className="experience-certificate-link" href="/certificates/khalda-petroleum-electrical-training.pdf" target="_blank" rel="noreferrer">View Training Certificate <span>↗</span></a>
             </div>
+            </details>
           </div>
         </article>
 
-        <article className="experience-role" aria-labelledby="solar-role-title">
+        <article className="experience-role" id="role-solar" aria-labelledby="solar-role-title">
           <div className="experience-rail" aria-hidden="true">
-            <span>04</span>
+            <span>05</span>
             <div />
             <small>Role</small>
           </div>
@@ -1289,7 +1421,7 @@ function ProfessionalExperience() {
             <header className="role-header">
               <div className="role-identity">
                 <p className="role-group">Renewable Energy Installation</p>
-                <h3 id="solar-role-title">Renewable Energy<br />Engineer Intern</h3>
+                <h3 id="solar-role-title">Renewable Energy Intern</h3>
                 <p className="role-company">Smart Solar Company</p>
               </div>
               <dl className="role-meta">
@@ -1311,13 +1443,11 @@ function ProfessionalExperience() {
             <div className="role-overview">
               <p className="role-overview-label">Role overview</p>
               <p>
-                Supported installation and commissioning activities for a 500 kW rooftop solar PV
-                system at an industrial facility. The work included positioning and mounting modules,
-                routing and connecting cables, setting up inverters, assisting with system testing and
-                following site-safety requirements.
+                I assisted with installation and commissioning of a 500 kW industrial rooftop solar array. My work included module mounting, cable routing and connections, inverter setup and system testing under site safety procedures.
               </p>
             </div>
 
+            <details className="role-fold"><summary>Installation work and site photos</summary>
             <div className="role-body">
               <div className="role-contributions">
                 <p className="role-subheading">Experience</p>
@@ -1339,8 +1469,7 @@ function ProfessionalExperience() {
                   <p className="role-subheading">Project context</p>
                   <h4>Installation through commissioning</h4>
                   <p>
-                    The placement provided practical exposure to the main site stages of a
-                    commercial rooftop solar project, from module layout to final testing.
+                    I followed the rooftop installation from the first module layout through electrical connections and final testing.
                   </p>
                 </div>
                 <div className="role-tools">
@@ -1356,18 +1485,18 @@ function ProfessionalExperience() {
               <ProjectMediaCarousel media={solarMedia} label="Smart Solar rooftop photovoltaic training" />
               <a className="experience-certificate-link" href="/certificates/smart-solar-training.pdf" target="_blank" rel="noreferrer">View Training Certificate <span>↗</span></a>
             </div>
+            </details>
           </div>
         </article>
 
-        <section className="additional-experience" aria-labelledby="additional-experience-title">
+        <section id="role-additional" className="additional-experience" aria-labelledby="additional-experience-title">
           <header className="additional-experience-heading">
             <div>
               <p className="section-label section-label-light">Additional Experience</p>
-              <h3 id="additional-experience-title">Commercial work.<br />International technical training.</h3>
+              <h3 id="additional-experience-title">Commercial experience and international training</h3>
             </div>
             <p>
-              Additional work in budgeting, pricing, client coordination and international
-              technical training that complements the engineering experience above.
+              I managed client budgets and pricing in a remote commercial role and studied industrial energy systems during technical visits in Italy.
             </p>
           </header>
 
@@ -1593,10 +1722,11 @@ const dataCenterDeliveryProject: ProjectCaseData = {
   context: "Independent AI-Assisted Portfolio Simulation | Fictional 1 MW Data Centre",
   title: "Data-Centre Electrical Project Delivery & Controls",
   overview:
-    "Developed a complete project-delivery and controls package for the electrical scope and enabling interfaces of a fictional 1 MW data-centre project. The simulation links scope, a work-breakdown structure, schedule, cost, procurement, risk, change control, commissioning and closeout records. No construction, purchasing or client delivery is claimed.",
+    "I planned the electrical work for a fictional 1 MW data centre, from purchasing through commissioning. I used the schedule and budget to test how a late switchgear shipment would affect handover. All costs and dates are simulated.",
   role: "Independent project owner and analyst",
   tools: "Excel | ProjectLibre | Python | CPM Scheduling",
   media: [
+    {"src": "/studies/p02-switchgear-schedule-recovery/chart.webp", "alt": "Baseline completion was workday 218. The delay moved it to 233 and the recovery proposal brought it to 223.", "caption": "Baseline completion was workday 218. The delay moved it to 233 and the recovery proposal brought it to 223."},
     {
       src: "/assets/projects/data-center-controls/baseline.webp",
       alt: "ProjectLibre baseline schedule for the simulated data-centre electrical project",
@@ -1629,10 +1759,11 @@ const dataCenterDeliveryProject: ProjectCaseData = {
     { value: "CAD 5.505M", label: "Fictional distributed cost baseline" },
     { value: "10 days", label: "Recovery proposed for a simulated 15-day delay" },
   ],
-  objectiveTitle: "Translate an electrical concept into a controlled and reviewable delivery plan.",
+  objectiveTitle: "Could a faster switchgear delivery keep the handover on schedule?",
   objective:
     "The scope covers electrical works and enabling interfaces rather than the full facility, land, cooling plant or IT systems. A CAD 5.505 million distributed baseline and CAD 550,500 management reserve were used to demonstrate planning controls. A fictional reporting cutoff produced CPI 0.907 and SPI 0.950, which triggered forecast and recovery analysis.",
   details: [
+    { title: "Switchgear recovery", detail: "The CAD 45,000 proposal recovered 10 of 15 workdays in the simulation. The factory would need to raise throughput by 65.1% to meet that schedule. I would hold approval until the supplier demonstrates capacity and the sponsor confirms funding." },
     { title: "Scope and responsibilities", detail: "Prepared the charter, scope boundaries, work-breakdown structure, responsibility matrix and communication plan so ownership and exclusions were explicit." },
     { title: "Schedule and project controls", detail: "Built a logic-linked critical-path schedule, cost baseline, earned-value snapshot and Python cross-checks, then verified the schedule scenarios in ProjectLibre." },
     { title: "Procurement and delivery records", detail: "Created a procurement tracker, bid comparison, document register, risk register, issue and action log, change register and handover checklist." },
@@ -1640,6 +1771,8 @@ const dataCenterDeliveryProject: ProjectCaseData = {
   ],
   methods: ["Project Charter", "Scope Definition", "WBS", "RACI", "Critical Path Method", "Earned Value", "Procurement Tracking", "Risk Register", "Change Control", "Commissioning & Closeout", "Python Verification"],
   links: [
+    { label: "Updated analysis · Switchgear recovery", href: "/studies/p02-switchgear-schedule-recovery/index.html" },
+    { label: "One-page brief (PDF)", href: "/studies/p02-switchgear-schedule-recovery/brief.pdf" },
     { label: "View One-Page Project Brief", href: "/reports/data-center-delivery-project-brief.pdf" },
     { label: "View Management Plan", href: "/reports/data-center-delivery-management-plan.pdf" },
     { label: "View Concepts & Calculations", href: "/reports/data-center-delivery-concepts-and-calculations.pdf" },
@@ -1657,10 +1790,11 @@ const aiTelecomRecoveryProject: ProjectCaseData = {
   context: "Independent AI-Assisted Portfolio Prototype | Fictional Telecom Company | Synthetic Data",
   title: "AI-Assisted Telecom Service Recovery",
   overview:
-    "Built and tested a prototype that helps a telecom service agent classify a case, retrieve relevant guidance, identify cases requiring specialist review and record a human decision. The work combines a local Python assistance engine, a Salesforce trial, Power BI, SQL, Jira and Miro. It uses synthetic data and does not claim production deployment, realised savings or measured customer improvement.",
+    "I built a prototype that suggests guidance for telecom service requests and flags cases for specialist review. A person makes the final decision. I tested it with synthetic cases, so the results describe the prototype rather than live customer outcomes.",
   role: "Independent project owner, developer and tester",
   tools: "Python | Salesforce | Power BI | SQL | Jira | Miro",
   media: [
+    {"src": "/studies/p06-telecom-service-recovery/chart.webp", "alt": "Mismatches per 34 examples were 8 for outage, 7 for Wi-Fi, 5 for equipment, 3 for billing and 2 each for appointments and out-of-scope cases.", "caption": "Mismatches per 34 examples were 8 for outage, 7 for Wi-Fi, 5 for equipment, 3 for billing and 2 each for appointments and out-of-scope cases."},
     {
       src: "/assets/projects/telecom-ai/powerbi-dashboard.webp",
       alt: "Power BI dashboard analysing 600 synthetic telecom service cases",
@@ -1693,7 +1827,7 @@ const aiTelecomRecoveryProject: ProjectCaseData = {
     },
   ],
   metrics: [
-    { value: "83.3%", label: "Accuracy on 30 synthetic held-out cases" },
+    { value: "83.3%", label: "Original accuracy on 30 synthetic held-out cases" },
     { value: "600", label: "Unique synthetic operational cases analysed" },
     { value: "25", label: "Automated tests passed" },
     { value: "6", label: "Synthetic Salesforce cases used for workflow testing" },
@@ -1702,6 +1836,7 @@ const aiTelecomRecoveryProject: ProjectCaseData = {
   objective:
     "The local engine uses term frequency-inverse document frequency text vectors and class centroids to classify cases, retrieve guidance, create a redacted extractive summary and flag escalation conditions. Similarity is treated as a matching score, not a confidence probability. The prototype deliberately excludes automated customer messages, credits, technician dispatch and case closure.",
   details: [
+    { title: "Topic accuracy and specialist referrals", detail: "The original classifier scored 25/30 (83.3%). The revised version scored 28/30 on that regression set. On the separate 204-case topic benchmark, both versions scored 177/204 (86.76%), below the 90% goal. All 44 known critical cases triggered referral." },
     { title: "Classification and guidance", detail: "Built a local Python engine for case classification, approved-knowledge retrieval, extractive summaries, escalation checks and timestamped review logging without a generative API." },
     { title: "Human review and governance", detail: "Configured Salesforce fields and review flows for approval, rejection and specialist referral, then tested changed-case protection, approval invalidation and limited-reviewer access." },
     { title: "Analytics and verification", detail: "Created a Power BI report over 600 synthetic cases and confirmed unique case IDs, repeat-case counts and filter results with independent SQL checks." },
@@ -1709,6 +1844,8 @@ const aiTelecomRecoveryProject: ProjectCaseData = {
   ],
   methods: ["TF-IDF Classification", "Knowledge Retrieval", "Human-in-the-Loop Review", "Salesforce Screen Flows", "Approval Invalidation", "Power BI", "DAX", "SQL Validation", "Automated Testing", "Jira", "Miro", "Financial Scenario Analysis"],
   links: [
+    { label: "Updated analysis · Topic accuracy and specialist referrals", href: "/studies/p06-telecom-service-recovery/index.html" },
+    { label: "One-page brief (PDF)", href: "/studies/p06-telecom-service-recovery/brief.pdf" },
     { label: "View Project Record", href: "/reports/ai-telecom-recovery-project-record.pdf" },
     { label: "View Design Basis", href: "/reports/ai-telecom-recovery-design-basis.pdf" },
     { label: "View Decision Brief", href: "/reports/ai-telecom-recovery-decision-brief.pdf" },
@@ -1809,6 +1946,226 @@ const revitProject: ProjectCaseData = {
   ],
 };
 
+const caseSummaries: Record<string, string[]> = {
+  "data-center-delivery": [
+    "Test whether a supplier recovery plan could protect a simulated data centre handover.",
+    "Compared three ProjectLibre schedules against the 218-workday baseline and checked supplier output and funding in Excel.",
+    "The simulated CAD 45,000 recovery plan regained 10 of 15 lost workdays. It required a 65.1% production increase and still left handover five workdays late."
+  ],
+  "ai-telecom-recovery": [
+    "Prevent routine replies when a service request needs specialist review.",
+    "Tested the offline assistant on synthetic requests, scoring topic classification separately from referral decisions.",
+    "All 44 known critical cases triggered referral. Topic accuracy was 177/204 (86.76%), below the 90% target."
+  ],
+  "01": [
+    "Find the operating limits of a modified IEEE 14-bus network.",
+    "Led a two-person study using PSAT for power flow and MATLAB for fault and network calculations. Tested line outages and voltage support.",
+    "Losing line 2–4 reduced the secure additional transfer from 72.70 MW to 57.25 MW. The calculated three-phase fault current at Bus 6 was 39.873 kA."
+  ],
+  "02": [
+    "Determine which overcurrent relay should operate first for a downstream fault.",
+    "Used ETAP load flows and fault currents to coordinate six relay positions and check current-transformer selection.",
+    "The study established a grading interval of about 0.4 seconds between successive relay positions."
+  ],
+  "13": [
+    "Supply 975 MW at minimum modelled fuel cost within generator limits.",
+    "Compared incremental costs and held Unit 1 at its 450 MW maximum while dispatching the other two units.",
+    "Units 2 and 3 supplied 325 MW and 200 MW. Their incremental costs matched at $9.40/MWh."
+  ],
+  "03": [
+    "Fit lighting, power and low-current services into a shared parking level.",
+    "Coordinated conduit and tray routes in Revit MEP, resolved interferences and revised electrical families.",
+    "Produced a 12-sheet drawing package linking the coordinated model to plans and service layouts."
+  ],
+  "04": [
+    "Follow a building design from load estimates to coordinated distribution drawings.",
+    "Worked through low- and medium-voltage exercises covering sources, protection, cable selection, lighting and earthing.",
+    "Completed two certified 24-hour training phases and documented how source and protection choices affect panel schedules and layouts."
+  ],
+  "05": [
+    "Make each motor connection traceable from the schematic to the panel.",
+    "Matched feeder tags, starters and terminals to the AutoCAD Electrical panel layout.",
+    "Documented 14 three-phase feeders for pumps and agitators rated from 0.2 to 3.7 kW."
+  ],
+  "14": [
+    "Compare how electrical energy translates into light, traction and heat.",
+    "Calculated luminous flux, traction energy and heating power for different resistor connections.",
+    "The traction example required 38.24 Wh/t-km. Reconnecting the same heaters from series to parallel raised calculated power from 1 to 16 kW."
+  ],
+  "autocad-building-lighting-power-design": [
+    "Coordinate residential lighting and socket circuits.",
+    "Mapped switches, luminaires and receptacles to circuit routes and distribution boards in AutoCAD.",
+    "Produced separate lighting and power plans with consistent board locations."
+  ],
+  "06": [
+    "Reduce scooter downtime by exchanging a discharged 60 V battery for a charged one.",
+    "Led a four-person team that combined mechanical interlocks, electrical protection and embedded monitoring in a physical prototype.",
+    "Built a three-bay swapping station with controlled access and a 45 °C charging cut-off threshold."
+  ],
+  "07": [
+    "Connect converter switching decisions to voltage and current behaviour.",
+    "Analysed buck-boost duty ratio, applied Clarke and Park transformations and modelled an inverter in Simulink.",
+    "Mapped all eight inverter switching states and showed how three-phase signals can be represented in a rotating frame."
+  ],
+  "08": [
+    "Study independent control of motor torque and magnetic flux for EV traction.",
+    "Modelled a permanent-magnet motor in rotating coordinates and connected speed and current control loops in Simulink.",
+    "The team model linked the speed command to two current loops, the inverter and the motor using a Tesla Model 3 application case."
+  ],
+  "09": [
+    "Study how an EV charger should respond as the battery reaches its voltage limit.",
+    "Modelled the three-phase converter, battery and current and voltage controllers in MATLAB and Simulink.",
+    "The simulated controller changed from constant-current charging to voltage regulation as the battery approached its upper voltage limit."
+  ],
+  "10": [
+    "Investigate the twice-line-frequency power ripple in a single-phase charger.",
+    "Modelled grid synchronisation and voltage and current control with an active decoupling circuit.",
+    "The simulation traced the ripple path and showed where the additional circuit could absorb fluctuating power before it reached the battery."
+  ],
+  "11": [
+    "Determine how the secondary bridge changes an isolated converter’s control requirements.",
+    "Compared simulated current and voltage waveforms with a controlled secondary bridge and a diode rectifier.",
+    "The single-active-bridge model eliminated secondary gate control. The dual-active-bridge model retained phase-shift control between bridges."
+  ],
+  "12": [
+    "Connect cell behaviour to EV pack sizing and driving demand.",
+    "Compared three cell chemistries, modelled two RC branches and simulated urban and highway cycles in MATLAB.",
+    "In the 110S72P highway simulation, state of charge fell from 50% to 48.29%. The modular sizing exercise used a separate configuration."
+  ],
+  "power-electronics-dc-dc-converters": [
+    "Compare ways to raise and lower DC voltage.",
+    "Studied buck, boost, buck-boost and Ćuk circuits in Proteus and Simulink.",
+    "Documented switching behaviour alongside circuit and printed-circuit-board layouts."
+  ],
+  "bidirectional-electrical-drives": [
+    "Explain how braking energy can return to a drive’s supply.",
+    "Compared dual converters and bidirectional DC conversion.",
+    "Traced the change in power direction between motoring and regenerative braking."
+  ],
+  "wind-turbine-design-testing": [
+    "Estimate how rotor output changes with wind speed.",
+    "Used the NACA 4412 airfoil in QBlade and compared lift and drag with rotor operating conditions.",
+    "Produced simulated power estimates and calculated energy and power coefficients from physical turbine tests."
+  ],
+  "12-v-pv-battery-charging-system": [
+    "Run a DC motor from stored solar energy.",
+    "Connected a photovoltaic module to a 12 V battery and tested charging and motor operation.",
+    "The physical setup powered the motor from the charged battery."
+  ],
+  "sustainable-building-circular-economy-studies": [
+    "Determine how orientation and materials influence building heat gain.",
+    "Compared physical models using thermal images, solar data and calculated thermal transmittance.",
+    "Related measured surface temperatures to heat transfer and compared material choices through a circular-economy assessment."
+  ],
+  "15": [
+    "Determine how image noise affects boundary detection.",
+    "Added Gaussian noise and compared Sobel, Prewitt, Laplacian of Gaussian and Canny detectors in MATLAB.",
+    "Produced error curves across noise levels and documented line and circle detection in a separate Hough transform study."
+  ],
+  "pic-digital-stopwatch": [
+    "Build a microcontroller-based stopwatch.",
+    "Programmed a PIC16F877A in C and checked timing and display logic in Proteus.",
+    "Assembled a working physical prototype after circuit simulation."
+  ],
+  "uav-cloud-seeding-wildfire-prevention": [
+    "Assess potential uses of drones in wildfire-risk planning for Fort McMurray.",
+    "Reviewed cloud seeding and automated environmental monitoring as a team.",
+    "Co-authored a proposal and white paper. The work did not measure wildfire reduction in the field."
+  ],
+  "matlab-logic-dynamic-system-studies": [
+    "Encode a hidden square by changing one coin on an 8 × 8 board.",
+    "Implemented six-bit parity checks and exclusive-OR logic in MATLAB.",
+    "The second player could recover the hidden location from the changed board state."
+  ],
+  "wireless-robotic-arm": [
+    "Position a robotic arm remotely with a joystick.",
+    "Sent commands over Bluetooth and converted them into servo pulses in Arduino C++.",
+    "The 3D-printed arm translated joystick movements into joint positions."
+  ],
+  "p00": [
+    "Keep the estimated voltage drop within the 5% study limit after allowing for route uncertainty.",
+    "Checked 909 device records and 85 branch circuits against 32 AutoCAD sheets. Applied a 0.50 percentage point allowance.",
+    "Upsizing 13 branches reduced the highest screened drop from 5.326% to 4.931%, leaving 0.069 percentage points of margin."
+  ],
+  "p01": [
+    "Check whether all 100 rack feeds could meet the 98% bypass voltage target.",
+    "Combined seven ETAP panel load flows with branch drops from coordinated Revit circuits to calculate 700 rack estimates.",
+    "With balanced sharing, a trial transformer tap increased the number of feeds meeting the target from 45 to 100. Transfer and protection checks remain open."
+  ],
+  "p03": [
+    "Deliver 1,350 kWh to 12 vehicles by 06:00 despite late arrivals.",
+    "Compared grid capacity and storage options, then tested charging schedules with vehicle taper at one-minute intervals.",
+    "A 150 kW connection fell 162.5 kWh short in ten hours even without taper. The 200 kW early charging simulation met the deadline with taper."
+  ],
+  "p04": [
+    "Reduce the monthly electricity bill while completing 600 kWh of flexible work each day.",
+    "Compared production schedules under an Ontario tariff and replayed 9,840 individual interruptions at two demand levels.",
+    "The earlier schedule cut the simulated June bill by CAD 4,386.91 (16.21%). All interruption cases met the energy target, but higher demand reduced spare capacity."
+  ],
+  "p5a": [
+    "Choose a capacity forecast for different prediction horizons.",
+    "Checked 636 measured discharges from four NASA cells and compared four methods across 8,544 predictions.",
+    "The latest measurement had the lowest one-step error at 11.05 mAh. A recent trend led at five, ten and twenty steps in the extended evaluation."
+  ],
+  "p5b": [
+    "Check the temperature and efficiency margins of a 5 V, 2 A buck converter.",
+    "Routed a two-layer KiCad board and evaluated 115,968 operating points across the output tolerance.",
+    "The highest modelled junction temperature was 99.3 °C at 5.25 V. Minimum full-load efficiency was 74.48% at 4.75 V, below the 80% goal. Bench tests remain open."
+  ],
+  "p07": [
+    "Determine when recovering 35 workdays justifies a CAD 175,000 UPS premium.",
+    "Compared three delivery strategies and evaluated demand timing and pricing over 3,000 paired trials.",
+    "At a fixed premium, the mean gain of CAD 10,937 for July 5 demand became a CAD 3,735 loss for July 19. With a variable premium, the July 5 mean was a CAD 15,783 loss."
+  ]
+};
+
+function ProjectSummary({ code }: { code: string }) {
+  const lines = caseSummaries[code];
+  return (
+    <dl className="case-summary" aria-label="Project summary">
+      {["Objective", "Method", "Result"].map((label, i) => (
+        <div key={label}><dt>{label}</dt><dd>{lines[i]}</dd></div>
+      ))}
+    </dl>
+  );
+}
+
+function ProjectGallery({ media, label }: { media: FeaturedMedia[]; label: string }) {
+  const [active, setActive] = useState(0);
+  const item = media[active];
+  const move = (step: number) => setActive((index) => (index + step + media.length) % media.length);
+  return (
+    <figure className="gallery" data-figures={JSON.stringify(media)} aria-label={label}
+      onKeyDown={event => {
+        if (event.key === "ArrowLeft") move(-1);
+        if (event.key === "ArrowRight") move(1);
+      }}>
+      <a className="gallery-image" href={item.src} data-inspect={active} aria-label={"Enlarge " + item.alt}>
+        <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
+      </a>
+      <div className="gallery-tools">
+        <a href={item.src} data-inspect={active} aria-label={"Inspect " + item.alt}>Enlarge ↗</a>
+        {media.length > 1 && (
+          <div>
+            <button type="button" aria-label="Previous project image" onClick={()=>move(-1)}>←</button>
+            <span>{active+1} / {media.length}</span>
+            <button type="button" aria-label="Next project image" onClick={()=>move(1)}>→</button>
+          </div>
+        )}
+      </div>
+      <figcaption aria-live="polite">{item.caption}</figcaption>
+      {media.length>1 && <div className="gallery-strip" aria-label="Choose a figure">
+        {media.map((slide,index)=>(
+          <button type="button" key={slide.src} aria-pressed={active===index} aria-label={"Show " + slide.alt}
+            title={slide.alt} onClick={()=>setActive(index)}>
+            <img loading="lazy" decoding="async" alt="" src={slide.src} />
+          </button>
+        ))}
+      </div>}
+    </figure>
+  );
+}
+
 function ProjectCaseStudy({ project }: { project: ProjectCaseData }) {
   return (
     <article id={`project-${project.id}`} className="project-case-study project-case-study-secondary" data-project={project.id} aria-labelledby={`project-${project.id}-title`}>
@@ -1827,8 +2184,9 @@ function ProjectCaseStudy({ project }: { project: ProjectCaseData }) {
           </dl>
         </div>
       </header>
+      <ProjectSummary code={project.id} />
       <div className="project-case-visual">
-        <ProjectMediaCarousel media={project.media} label={project.title} />
+        <ProjectGallery media={project.media} label={project.title} />
       </div>
       <div className={`project-results project-results-${project.metrics.length}`} aria-label={`${project.title} selected facts`}>
         {project.metrics.map((metric, index) => (
@@ -1962,9 +2320,10 @@ function SchneiderDistributionProject() {
           </dl>
         </div>
       </header>
+      <ProjectSummary code="04" />
 
       <div className="project-case-visual schneider-project-visual">
-        <ProjectMediaCarousel media={schneiderProjectMedia} label="Schneider electrical distribution practice models" />
+        <ProjectGallery media={schneiderProjectMedia} label="Schneider electrical distribution practice models" />
       </div>
 
       <div className="schneider-design-workflow" aria-label="Electrical distribution design workflow">
@@ -2341,7 +2700,7 @@ const technicalProjects: TechnicalProjectData[] = [
       },
       {
         src: "/assets/projects/autocad-electrical/course-certificate.png",
-        alt: "AutoCAD Electrical 2026 course completion certificate for Ahmed ElMetwally",
+        alt: "AutoCAD Electrical 2026 course completion document for Ahmed Elmetwally",
         caption: "Course certificate for AutoCAD Electrical 2026: Tutorials, Exercises, and Projects, completed May 29, 2026.",
       },
     ],
@@ -2457,7 +2816,11 @@ function TechnicalProjectCard({ project }: { project: TechnicalProjectData }) {
       <div className="technical-project-copy">
         <p className="technical-project-context">{project.context}</p>
         <h3 id={`technical-project-${project.id}`}>{project.title}</h3>
-        <p className="technical-project-overview">{project.overview}</p>
+        <ProjectSummary code={project.id} />
+        <details className="case-background">
+          <summary>Project background</summary>
+          <p className="technical-project-overview">{project.overview}</p>
+        </details>
       </div>
       <div className="technical-project-board" aria-label={`${project.title} technical scope`}>
         {project.scope.map((item, index) => (
@@ -2470,7 +2833,7 @@ function TechnicalProjectCard({ project }: { project: TechnicalProjectData }) {
       </div>
       {project.media ? (
         <div className="technical-project-evidence">
-          <ProjectMediaCarousel media={project.media} label={`${project.title} project evidence`} />
+          <ProjectGallery media={project.media} label={`${project.title} project evidence`} />
         </div>
       ) : null}
       {project.results ? (
@@ -2529,10 +2892,10 @@ const additionalProjects: AdditionalProjectData[] = [
     reportHref: "/reports/qblade-wind-turbine-report.pdf",
     reportLabel: "View QBlade Report",
   },
-  { number: "02", discipline: "renewable" as ProjectDiscipline, title: "12 V PV Battery-Charging System", category: "Photovoltaics", detail: "Built and tested a small photovoltaic system that used a solar module to charge a 12 V battery, then powered a direct-current motor from the stored energy.", tools: "Photovoltaic Module | 12 V Battery Charging | Direct-Current Motor" },
-  { number: "08", discipline: "battery" as ProjectDiscipline, title: "Power Electronics & DC-DC Converters", category: "Power Conversion", detail: "Studied how buck, boost, buck-boost and Cuk converters raise or lower direct-current voltage. The work also covered circuit and printed-circuit-board layouts, a MOSFET inverter, thyristor switching and resonant converter behaviour.", tools: "Proteus | Simulink | Printed-Circuit-Board Layout" },
-  { number: "02", discipline: "computational" as ProjectDiscipline, title: "PIC Digital Stopwatch", category: "Programmable Devices", detail: "Programmed a stopwatch in C for a PIC16F877A microcontroller, verified the timing and display circuit in Proteus and assembled a working physical prototype.", tools: "PIC16F877A Microcontroller | mikroC | Proteus" },
-  { number: "09", discipline: "battery" as ProjectDiscipline, title: "Bidirectional Electrical Drives", category: "Electrical Drives", detail: "Analysed converter arrangements that allow an electric drive to move power in both directions, including regenerative operation that returns braking energy to the electrical source.", tools: "Regenerative Operation | Dual Converters | Bidirectional DC-DC Conversion" },
+  { number: "02", discipline: "renewable" as ProjectDiscipline, title: "12 V PV Battery-Charging System", category: "Photovoltaics", media: [{"src": "/assets/diagrams/solar.svg", "alt": "Solar module, 12 V battery and motor in energy-flow order.", "caption": "Concept diagram of the tested energy path. The battery stores solar energy for the motor."}], detail: "Built and tested a small photovoltaic system that used a solar module to charge a 12 V battery, then powered a direct-current motor from the stored energy.", tools: "Photovoltaic Module | 12 V Battery Charging | Direct-Current Motor" },
+  { number: "08", discipline: "battery" as ProjectDiscipline, title: "Power Electronics & DC-DC Converters", category: "Power Conversion", media: [{"src": "/assets/diagrams/conversion.svg", "alt": "Buck reduces voltage, boost raises it, and buck-boost and Ćuk can do either.", "caption": "Concept comparison of voltage magnitudes. The bars show operating modes without implying measured conversion ratios."}], detail: "Studied how buck, boost, buck-boost and Cuk converters raise or lower direct-current voltage. The work also covered circuit and printed-circuit-board layouts, a MOSFET inverter, thyristor switching and resonant converter behaviour.", tools: "Proteus | Simulink | Printed-Circuit-Board Layout" },
+  { number: "02", discipline: "computational" as ProjectDiscipline, title: "PIC Digital Stopwatch", category: "Programmable Devices", media: [{"src": "/assets/diagrams/timer.svg", "alt": "Stopwatch timing logic runs on a PIC16F877A and drives a display.", "caption": "Functional diagram. The display value is illustrative. The circuit was simulated in Proteus before assembly."}], detail: "Programmed a stopwatch in C for a PIC16F877A microcontroller, verified the timing and display circuit in Proteus and assembled a working physical prototype.", tools: "PIC16F877A Microcontroller | mikroC | Proteus" },
+  { number: "09", discipline: "battery" as ProjectDiscipline, title: "Bidirectional Electrical Drives", category: "Electrical Drives", media: [{"src": "/assets/diagrams/drives.svg", "alt": "Motoring sends power to the motor. Regenerative braking reverses power flow.", "caption": "Energy-flow concept for a bidirectional drive. The upper arrows show motoring and the lower arrows show regeneration."}], detail: "Analysed converter arrangements that allow an electric drive to move power in both directions, including regenerative operation that returns braking energy to the electrical source.", tools: "Regenerative Operation | Dual Converters | Bidirectional DC-DC Conversion" },
   {
     number: "03",
     discipline: "renewable" as ProjectDiscipline,
@@ -2569,7 +2932,7 @@ const additionalProjects: AdditionalProjectData[] = [
     discipline: "computational" as ProjectDiscipline,
     title: "UAV Cloud Seeding & Wildfire Prevention",
     category: "Technical Communications",
-    detail: "Co-developed a proposal and white paper assessing whether unmanned aerial vehicles could support cloud seeding and automated environmental monitoring as part of a proactive wildfire-risk strategy for Fort McMurray.",
+    media: [{"src": "/assets/diagrams/uav.svg", "alt": "Two proposed activities, environmental monitoring and cloud seeding.", "caption": "Proposal illustration for Fort McMurray. The white paper explored both uses without claiming a field trial."}], detail: "Co-developed a proposal and white paper assessing whether unmanned aerial vehicles could support cloud seeding and automated environmental monitoring as part of a proactive wildfire-risk strategy for Fort McMurray.",
     tools: "Technical Proposal | Research Synthesis | Sustainability | Risk Assessment",
     reportLinks: [
       { label: "View Team Proposal", href: "/reports/uav-cloud-seeding-project-proposal.pdf" },
@@ -2581,11 +2944,11 @@ const additionalProjects: AdditionalProjectData[] = [
     discipline: "computational" as ProjectDiscipline,
     title: "MATLAB Logic & Dynamic-System Studies",
     category: "Computational Methods",
-    detail: "Implemented an 8 x 8 chessboard logic method in MATLAB where changing one coin encodes a hidden square and a second player can recover that location from the board state. The code uses parity checks, six-bit binary states and exclusive-OR logic. Related coursework covered optimization, Fourier analysis, proportional-integral-derivative control and dynamic-system modelling.",
+    media: [{"src": "/assets/diagrams/board.svg", "alt": "A highlighted coin illustrates a single change on an eight-by-eight board.", "caption": "Illustrative board for the MATLAB exercise. The changed coin and the hidden square need not occupy the same location."}], detail: "Implemented an 8 x 8 chessboard logic method in MATLAB where changing one coin encodes a hidden square and a second player can recover that location from the board state. The code uses parity checks, six-bit binary states and exclusive-OR logic. Related coursework covered optimization, Fourier analysis, proportional-integral-derivative control and dynamic-system modelling.",
     tools: "MATLAB | Exclusive-OR Logic | PID Control | Fourier Analysis",
     reportLinks: [{ label: "View Chessboard MATLAB Code", href: "/code/matlab-chessboard-logic.m" }],
   },
-  { number: "05", discipline: "computational" as ProjectDiscipline, title: "Wireless Robotic Arm", category: "Embedded Systems", detail: "Developed a 3D-printed robotic arm controlled wirelessly through Bluetooth. Joystick inputs were translated into pulse-width-modulated servo commands to position the arm joints.", tools: "Arduino C++ | Bluetooth | Pulse-Width Modulation" },
+  { number: "05", discipline: "computational" as ProjectDiscipline, title: "Wireless Robotic Arm", category: "Embedded Systems", media: [{"src": "/assets/diagrams/arm.svg", "alt": "Joystick input crosses a Bluetooth link and controls servo positions.", "caption": "Concept diagram of the control chain. Joint positions respond to the pulse widths generated by the Arduino."}], detail: "Developed a 3D-printed robotic arm controlled wirelessly through Bluetooth. Joystick inputs were translated into pulse-width-modulated servo commands to position the arm joints.", tools: "Arduino C++ | Bluetooth | Pulse-Width Modulation" },
 ];
 
 const projectDisciplines: {
@@ -2601,7 +2964,7 @@ const projectDisciplines: {
     number: "01",
     title: "Project Delivery & Controls",
     shortTitle: "Project Delivery",
-    count: "1 project",
+    count: "2 projects",
     description: "Electrical project planning, scheduling, cost control, procurement, risk and recovery analysis.",
   },
   {
@@ -2610,14 +2973,14 @@ const projectDisciplines: {
     title: "AI, Data & Technical Operations",
     shortTitle: "AI & Data",
     count: "1 project",
-    description: "Human-reviewed AI assistance, workflow controls, service analytics and technical delivery.",
+    description: "Service requests, specialist referrals and human review of AI recommendations.",
   },
   {
     id: "power",
     number: "03",
     title: "Power Systems & Protection",
     shortTitle: "Power Systems",
-    count: "3 projects",
+    count: "5 projects",
     description: "Network analysis, fault studies, protection coordination and power-system economics.",
   },
   {
@@ -2625,7 +2988,7 @@ const projectDisciplines: {
     number: "04",
     title: "Electrical Design & BIM",
     shortTitle: "Electrical Design",
-    count: "5 projects",
+    count: "6 projects",
     description: "Building distribution, BIM coordination, motor-control documentation and construction drawings.",
   },
   {
@@ -2633,7 +2996,7 @@ const projectDisciplines: {
     number: "05",
     title: "Batteries, EVs & Power Conversion",
     shortTitle: "Batteries & EVs",
-    count: "9 projects",
+    count: "12 projects",
     description: "Battery systems, state estimation, EV charging, motor control and converter studies.",
   },
   {
@@ -2657,6 +3020,7 @@ const projectDisciplines: {
 const projectDirectory: Record<ProjectDiscipline, { title: string; href: string; type: string }[]> = {
   delivery: [
     { title: "Data-Centre Electrical Project Delivery & Controls", href: "#project-data-center-delivery", type: "Primary case study" },
+    { title: "The cost of earlier UPS delivery", href: "/studies/p07-ups-delivery-economics/index.html", type: "Recent study · PDF brief" },
   ],
   ai: [
     { title: "AI-Assisted Telecom Service Recovery", href: "#project-ai-telecom-recovery", type: "Primary case study" },
@@ -2665,6 +3029,8 @@ const projectDirectory: Record<ProjectDiscipline, { title: string; href: string;
     { title: "Modified IEEE 14-Bus Power-System Analysis", href: "#project-01", type: "Primary case study" },
     { title: "ETAP Relay Coordination & Protection Studies", href: "#project-02", type: "Focused case study" },
     { title: "Constrained Generation Economics & Dispatch", href: "#project-13", type: "Focused case study" },
+    { title: "Data centre power during maintenance", href: "/studies/p01-data-centre-critical-power/index.html", type: "Recent study · PDF brief" },
+    { title: "Electricity cost and flexible-load recovery", href: "/studies/p04-flexible-electricity-demand/index.html", type: "Recent study · PDF brief" },
   ],
   design: [
     { title: "Revit MEP Electrical Parking Design", href: "#project-03", type: "Primary case study" },
@@ -2672,6 +3038,7 @@ const projectDirectory: Record<ProjectDiscipline, { title: string; href: string;
     { title: "AutoCAD Electrical MCC Schematic & Panel Layout", href: "#project-05", type: "Focused case study" },
     { title: "Distribution, Lighting, Traction & Industrial Heating", href: "#project-14", type: "Focused case study" },
     { title: "AutoCAD Building Lighting & Power Design", href: "#project-autocad-building-lighting-power-design", type: "Related technical work" },
+    { title: "Office electrical design and coordination", href: "/studies/p00-office-electrical-design/index.html", type: "Recent study · PDF brief" },
   ],
   battery: [
     { title: "60 V Battery Swapping Station for Electric Scooters", href: "#project-06", type: "Primary case study" },
@@ -2683,6 +3050,9 @@ const projectDirectory: Record<ProjectDiscipline, { title: string; href: string;
     { title: "Battery Pack Design, ECM & Drive-Cycle Studies", href: "#project-12", type: "Focused case study" },
     { title: "Power Electronics & DC-DC Converters", href: "#project-power-electronics-dc-dc-converters", type: "Related technical work" },
     { title: "Bidirectional Electrical Drives", href: "#project-bidirectional-electrical-drives", type: "Related technical work" },
+    { title: "Overnight charging for an Ontario depot", href: "/studies/p03-ev-depot-charging/index.html", type: "Recent study · PDF brief" },
+    { title: "Battery degradation and capacity forecasts", href: "/studies/p5a-battery-capacity-forecasts/index.html", type: "Recent study · PDF brief" },
+    { title: "5 V, 2 A buck converter and thermal margins", href: "/studies/p5b-dc-buck-converter/index.html", type: "Recent study · PDF brief" },
   ],
   renewable: [
     { title: "Wind-Turbine Design & Testing", href: "#project-wind-turbine-design-testing", type: "Documented project" },
@@ -2706,38 +3076,224 @@ function projectSlug(title: string) {
     .replace(/^-|-$/g, "");
 }
 
+const subjectTerms: Record<string, string> = {
+  "#project-data-center-delivery": "switchgear schedule recovery ProjectLibre data centre delivery controls",
+  "#project-ai-telecom-recovery": "topic accuracy referral routing classification AI data technical operations",
+  "#project-01": "power systems load flow short circuit fault voltage stability contingency N-1 transfer capability",
+  "#project-02": "fault curves relay protection",
+  "#project-03": "conduit parking garage BIM",
+  "#project-04": "distribution feeders phases",
+  "#project-05": "motor control center drafting",
+  "#project-06": "electric vehicle battery swap prototype",
+  "#project-07": "DC DC inverter power conversion boost",
+  "#project-08": "PMSM FOC electric vehicle motor drives control",
+  "#project-09": "CC CV electric vehicle charger",
+  "#project-10": "EV onboard charger OBC",
+  "#project-11": "DAB SAB DC DC power converter",
+  "#project-12": "equivalent circuit model EV battery pack drive cycle",
+  "#project-13": "power systems generation economic dispatch optimisation optimization",
+  "#project-14": "industrial lighting heating traction",
+  "#project-15": "computer vision image processing",
+  "#project-autocad-building-lighting-power-design": "lighting layout electrical drafting",
+  "#project-power-electronics-dc-dc-converters": "power electronics DC DC converters",
+  "#project-bidirectional-electrical-drives": "motor drive",
+  "#project-wind-turbine-design-testing": "wind renewable energy generation testing",
+  "#project-12-v-pv-battery-charging-system": "renewable energy photovoltaic solar PV battery",
+  "#project-sustainable-building-circular-economy-studies": "renewable energy sustainability building materials",
+  "#project-pic-digital-stopwatch": "PIC microcontroller timer",
+  "#project-uav-cloud-seeding-wildfire-prevention": "drone wildfire",
+  "#project-matlab-logic-dynamic-system-studies": "logic dynamic systems modelling",
+  "#project-wireless-robotic-arm": "robotics wireless control",
+};
+
+const recentOrder = [
+  "/studies/p01-data-centre-critical-power/index.html",
+  "/studies/p00-office-electrical-design/index.html",
+  "/studies/p03-ev-depot-charging/index.html",
+  "#project-data-center-delivery",
+  "/studies/p04-flexible-electricity-demand/index.html",
+  "/studies/p5a-battery-capacity-forecasts/index.html",
+  "/studies/p5b-dc-buck-converter/index.html",
+  "#project-ai-telecom-recovery",
+  "/studies/p07-ups-delivery-economics/index.html",
+];
+
+const directoryItems = projectDisciplines.flatMap((discipline) =>
+  projectDirectory[discipline.id].map((project) => {
+    const code = project.href.startsWith("#") ? project.href.slice(9) : project.href.split("/")[2].split("-")[0];
+    const entry = portfolioSearchItems.find((item) => item.href === project.href);
+    const rank = recentOrder.indexOf(project.href);
+    const extra = project.href.includes("/p01-") ? "UPS rack voltage bypass critical power systems data center"
+      : project.href.includes("/p00-") ? "electrical design lighting branch circuits voltage drop"
+      : project.href.includes("/p03-") ? "electric vehicle fleet charging grid battery storage"
+      : project.href.includes("/p04-") ? "demand response tariff energy Ontario"
+      : project.href.includes("/p5a-") ? "NASA battery capacity degradation forecast"
+      : project.href.includes("/p5b-") ? "PCB KiCad DC DC converter thermal LM2596"
+      : project.href.includes("/p07-") ? "investment risk NPV UPS data center" : "";
+    return {
+      ...project, discipline, rank, category: discipline.title,
+      summary: entry?.summary ?? caseSummaries[code][2],
+      keywords: [...(entry?.keywords ?? []), entry?.title ?? "", entry?.category ?? "",
+        subjectTerms[project.href] ?? "", extra, project.type, ...caseSummaries[code]],
+    };
+  })
+).sort((a,b) => (a.rank < 0 ? 99 : a.rank) - (b.rank < 0 ? 99 : b.rank));
+
+const careerIndex: PortfolioSearchItem[] = [
+  { title: "Kiewit · Ganotec", category: "Experience", summary: "Field/Office Coordinator", keywords: ["industrial construction field office coordination work planning"], href: "#role-ganotec" },
+  {
+    "title": "PowerCo Canada",
+    "category": "Experience",
+    "summary": "Energy markets and procurement",
+    "keywords": [
+      "Excel Power Query battery materials electricity pricing IESO Hydro One St. Thomas Ontario Copilot"
+    ],
+    "href": "#role-powerco"
+  },
+  {
+    "title": "Telecom Egypt",
+    "category": "Experience",
+    "summary": "Supplier quality and equipment recovery",
+    "keywords": [
+      "vendor management Giza recycling 103000 devices"
+    ],
+    "href": "#role-telecom"
+  },
+  {
+    "title": "Khalda Petroleum",
+    "category": "Experience",
+    "summary": "Electrical maintenance internship",
+    "keywords": [
+      "Apache transformers drives medium voltage ESP Egypt"
+    ],
+    "href": "#role-khalda"
+  },
+  {
+    "title": "Smart Solar",
+    "category": "Experience",
+    "summary": "Solar installation internship",
+    "keywords": [
+      "Cairo PV 500 kW rooftop solar commissioning"
+    ],
+    "href": "#role-solar"
+  },
+  {
+    "title": "Additional experience",
+    "category": "Experience",
+    "summary": "Commercial work and technical training",
+    "keywords": [
+      "Businex marketing media buyer advertising ROI EUROP Italy"
+    ],
+    "href": "#role-additional"
+  }
+];
+
+const fullSearchIndex = [
+  ...careerIndex,
+  ...directoryItems,
+  ...portfolioSearchItems.filter((item) => !directoryItems.some((p) => p.href === item.href)),
+];
+
+function searchText(value: string) {
+  return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ").replace(/\bcentres?\b/g, "center")
+    .replace(/\bbatteries\b/g, "battery").replace(/\bev(s)?\b/g, "electric vehicle")
+    .replace(/\bdc dc\b/g, "dcdc").trim();
+}
+
+function matchesSearch(item: PortfolioSearchItem, query: string) {
+  const category = searchText(item.category);
+  const text = searchText([item.title, item.summary === item.category || item.summary.endsWith(" · " + item.category) ? "" : item.summary, ...item.keywords].join(" "));
+  if (category === searchText(query)) return true;
+  const terms = searchText(query).split(" ");
+  if (!terms[0]) return false;
+  return terms.every((term) =>
+    term.length <= 2 ? (" " + text + " ").includes(" " + term + " ") : text.includes(term)
+  );
+}
+
 function ProjectDisciplineNav() {
+  useEffect(() => {
+    const finder = document.getElementById("project-directory");
+    if (!finder) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      document.body.classList.toggle("browsing-directory", entry.isIntersecting);
+    });
+    observer.observe(finder);
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove("browsing-directory");
+    };
+  }, []);
+  const [group, setGroup] = useState("all");
+  const [query, setQuery] = useState("");
+  const [recent, setRecent] = useState(false);
+  const [expanded, setExpanded] = useState(false);
+  const [alphabetic, setAlphabetic] = useState(false);
+  const candidates = directoryItems.filter((item) =>
+    (!recent || item.rank >= 0) && (!query.trim() || matchesSearch(item, query))
+  );
+  const results = candidates.filter((item) => group === "all" || item.discipline.id === group);
+  if (alphabetic) results.sort((a,b) => a.title.localeCompare(b.title,"en"));
+  const selected = projectDisciplines.find((d) => d.id === group);
+  const groups = [{id:"all", title:"All disciplines", count:candidates.length},
+    ...projectDisciplines.map((d) => ({id:d.id,title:d.title,count:candidates.filter((p)=>p.discipline.id===d.id).length}))];
+  const choose = (value:string) => { setGroup(value); setExpanded(false); };
+  const reset = () => { choose("all"); setQuery(""); setRecent(false); setAlphabetic(false); };
+  const shown = expanded || selected || query.trim() || recent || alphabetic ? results : results.slice(0,6);
+
   return (
-    <nav id="project-directory" className="project-discipline-nav" aria-label="Engineering project directory">
-      <div className="project-directory-heading">
-        <div>
-          <p className="project-discipline-nav-label">Project directory</p>
-          <h3>Explore projects by engineering discipline.</h3>
-          <p className="project-directory-guide">
-            Choose a discipline to review project objectives, engineering methods, calculations,
-            models, drawings, visuals and results.
-          </p>
-        </div>
-      </div>
-      <div className="project-discipline-grid">
-        {projectDisciplines.map((discipline) => (
-          <a href={`#project-group-${discipline.id}`} key={discipline.id}>
-            <span>{discipline.number}</span>
-            <strong>{discipline.shortTitle}</strong>
-            <small>{discipline.count}</small>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-          </a>
+    <nav id="project-directory" className="finder" aria-label="Engineering project directory">
+      <div className="finder-disciplines">
+        <h3>Discipline</h3>
+        {groups.map((d) => (
+          <button key={d.id} type="button" aria-pressed={group===d.id} onClick={()=>choose(d.id)}>
+            {d.title}<span>{d.count}</span>
+          </button>
         ))}
+      </div>
+      <div className="finder-body">
+        <label className="finder-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" value={query} aria-label="Search projects" placeholder="Search projects or skills"
+            onChange={(event)=>{setQuery(event.target.value);setExpanded(false);}} />
+        </label>
+        <select aria-label="Project discipline" className="finder-mobile" value={group} onChange={(event)=>choose(event.target.value)}>
+          {groups.map((d)=><option key={d.id} value={d.id}>{d.title} ({d.count})</option>)}
+        </select>
+        <div className="finder-filters">
+          <label><input type="checkbox" checked={recent} onChange={()=>{setRecent(!recent);setExpanded(false);}} /> Recent studies only</label>
+          <select aria-label="Sort projects" value={alphabetic?"az":"featured"} onChange={(event)=>setAlphabetic(event.target.value==="az")}>
+            <option value="featured">Featured first</option><option value="az">Title A–Z</option>
+          </select>
+        </div>
+        <div className="finder-status">
+          <span role="status">{shown.length === results.length ? results.length : shown.length+" of "+results.length} {results.length===1?"project":"projects"}</span>
+          {selected && <a href={"#project-group-"+selected.id}>Open chapter ↓</a>}
+          {(selected || query || recent || alphabetic) && <button type="button" onClick={reset}>Reset</button>}
+        </div>
+        <ul className="finder-results">
+          {shown.map((item)=>(
+            <li key={item.href}><a href={item.href}>
+              <span><small>{item.discipline.shortTitle}{item.rank>=0 ? (item.href.startsWith("#")?" · Updated":" · Study"):""}</small>
+              <strong>{item.title}</strong></span><span aria-hidden="true">→</span>
+            </a></li>
+          ))}
+        </ul>
+        {!results.length && <p className="finder-empty">No matching projects. Try another keyword or reset the filters.</p>}
+        {shown.length<results.length && <button type="button" className="finder-more" onClick={()=>setExpanded(true)}>Show all {results.length} projects ↓</button>}
+        {expanded && !query.trim() && !selected && !recent && !alphabetic && <button type="button" className="finder-more" onClick={()=>{setExpanded(false);document.getElementById("project-directory")?.scrollIntoView();}}>Show fewer ↑</button>}
       </div>
     </nav>
   );
 }
 
+
 function DisciplineProjectIndex({ discipline }: { discipline: (typeof projectDisciplines)[number] }) {
   return (
     <nav className="discipline-project-index" aria-label={`${discipline.title} project index`}>
       <div className="discipline-project-index-heading">
-        <span>In this chapter</span>
+        <span>Projects and related studies</span>
         <strong>{discipline.count}</strong>
       </div>
       <ol>
@@ -2809,7 +3365,7 @@ function TechnicalProjectCollection({ discipline }: { discipline: ProjectDiscipl
       <header className="technical-projects-heading">
         <div>
           <p className="section-label">Focused Case Studies</p>
-          <h3>Focused work in this discipline.</h3>
+          <h3>Technical studies</h3>
         </div>
       </header>
       <div className="technical-projects-grid">
@@ -2831,7 +3387,7 @@ function AdditionalProjectGallery({ discipline }: { discipline: ProjectDisciplin
       <header className="additional-projects-heading">
         <div>
           <p className="section-label">Related Technical Work</p>
-          <h3>More work in this discipline.</h3>
+          <h3>Additional projects</h3>
         </div>
       </header>
       <div className={`additional-projects-grid ${hasFeaturedMedia ? "has-featured-media" : ""}`}>
@@ -2839,10 +3395,14 @@ function AdditionalProjectGallery({ discipline }: { discipline: ProjectDisciplin
           <article id={`project-${projectSlug(project.title)}`} className={`additional-project-card ${project.media ? "has-media" : ""}`} key={project.title}>
             <div><span>{project.number}</span><span>{project.category}</span></div>
             <h4>{project.title}</h4>
-            <p>{project.detail}</p>
+            <ProjectSummary code={projectSlug(project.title)} />
+            <details className="case-background">
+              <summary>Project background</summary>
+              <p>{project.detail}</p>
+            </details>
             {project.media ? (
               <div className="additional-project-media">
-                <ProjectMediaCarousel media={project.media} label={`${project.title} project evidence`} />
+                <ProjectGallery media={project.media} label={`${project.title} project evidence`} />
               </div>
             ) : null}
             {project.reportHref || project.reportLinks ? (
@@ -2883,30 +3443,39 @@ function SelectedProjects() {
   return (
     <section id="projects" className="projects-section" aria-labelledby="projects-title">
       <div className="projects-shell">
-        <header className="projects-heading projects-heading-solo">
+        <header className="finder-heading">
           <div>
-            <p className="section-label">Selected Engineering Projects</p>
-            <h2 id="projects-title">Selected engineering projects,<br />methods and results.</h2>
+            <p className="section-label">Engineering portfolio</p>
+            <h2 id="projects-title">Explore 34 projects</h2>
+            <p>Browse seven disciplines or search by tool, skill or project name.</p>
           </div>
+          <a href="/studies/index.html">Nine recent studies ↗<small>Explore the calculations, charts and one-page briefs</small></a>
         </header>
-
         <ProjectDisciplineNav />
 
-        <section id="project-group-delivery" className="project-discipline-section" data-discipline="delivery" aria-label="Project Delivery and Controls projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[0].number}</span><strong>{projectDisciplines[0].title}</strong><small>{projectDisciplines[0].count}</small></summary>
+          <section id="project-group-delivery" className="project-discipline-section" data-discipline="delivery" aria-label="Project Delivery and Controls projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[0]} />
           <DisciplineProjectIndex discipline={projectDisciplines[0]} />
           <ProjectCaseStudy project={dataCenterDeliveryProject} />
           <DisciplineFooterNav index={0} />
         </section>
+        </details>
 
-        <section id="project-group-ai" className="project-discipline-section" data-discipline="ai" aria-label="AI, Data and Technical Operations projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[1].number}</span><strong>{projectDisciplines[1].title}</strong><small>{projectDisciplines[1].count}</small></summary>
+          <section id="project-group-ai" className="project-discipline-section" data-discipline="ai" aria-label="AI, Data and Technical Operations projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[1]} />
           <DisciplineProjectIndex discipline={projectDisciplines[1]} />
           <ProjectCaseStudy project={aiTelecomRecoveryProject} />
           <DisciplineFooterNav index={1} />
         </section>
+        </details>
 
-        <section id="project-group-power" className="project-discipline-section" data-discipline="power" aria-label="Power Systems and Protection projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[2].number}</span><strong>{projectDisciplines[2].title}</strong><small>{projectDisciplines[2].count}</small></summary>
+          <section id="project-group-power" className="project-discipline-section" data-discipline="power" aria-label="Power Systems and Protection projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[2]} />
           <DisciplineProjectIndex discipline={projectDisciplines[2]} />
 
@@ -2932,9 +3501,10 @@ function SelectedProjects() {
               </dl>
             </div>
           </header>
+      <ProjectSummary code="01" />
 
           <div className="project-case-visual">
-            <ProjectMediaCarousel media={ieeeProjectMedia} label="IEEE 14-bus project" />
+            <ProjectGallery media={ieeeProjectMedia} label="IEEE 14-bus project" />
           </div>
 
           <div className="project-results" aria-label="Selected project findings">
@@ -2989,8 +3559,11 @@ function SelectedProjects() {
           <AdditionalProjectGallery discipline="power" />
           <DisciplineFooterNav index={2} />
         </section>
+        </details>
 
-        <section id="project-group-design" className="project-discipline-section" data-discipline="design" aria-label="Electrical Design and BIM projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[3].number}</span><strong>{projectDisciplines[3].title}</strong><small>{projectDisciplines[3].count}</small></summary>
+          <section id="project-group-design" className="project-discipline-section" data-discipline="design" aria-label="Electrical Design and BIM projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[3]} />
           <DisciplineProjectIndex discipline={projectDisciplines[3]} />
           <ProjectCaseStudy project={revitProject} />
@@ -2999,8 +3572,11 @@ function SelectedProjects() {
           <AdditionalProjectGallery discipline="design" />
           <DisciplineFooterNav index={3} />
         </section>
+        </details>
 
-        <section id="project-group-battery" className="project-discipline-section" data-discipline="battery" aria-label="Batteries, EVs and Power Conversion projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[4].number}</span><strong>{projectDisciplines[4].title}</strong><small>{projectDisciplines[4].count}</small></summary>
+          <section id="project-group-battery" className="project-discipline-section" data-discipline="battery" aria-label="Batteries, EVs and Power Conversion projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[4]} />
           <DisciplineProjectIndex discipline={projectDisciplines[4]} />
           <ProjectCaseStudy project={batteryProject} />
@@ -3008,21 +3584,28 @@ function SelectedProjects() {
           <AdditionalProjectGallery discipline="battery" />
           <DisciplineFooterNav index={4} />
         </section>
+        </details>
 
-        <section id="project-group-renewable" className="project-discipline-section" data-discipline="renewable" aria-label="Renewable Energy and Sustainability projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[5].number}</span><strong>{projectDisciplines[5].title}</strong><small>{projectDisciplines[5].count}</small></summary>
+          <section id="project-group-renewable" className="project-discipline-section" data-discipline="renewable" aria-label="Renewable Energy and Sustainability projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[5]} />
           <DisciplineProjectIndex discipline={projectDisciplines[5]} />
           <AdditionalProjectGallery discipline="renewable" />
           <DisciplineFooterNav index={5} />
         </section>
+        </details>
 
-        <section id="project-group-computational" className="project-discipline-section" data-discipline="computational" aria-label="Computational and Embedded Systems projects">
+        <details className="chapter-fold">
+          <summary><span>{projectDisciplines[6].number}</span><strong>{projectDisciplines[6].title}</strong><small>{projectDisciplines[6].count}</small></summary>
+          <section id="project-group-computational" className="project-discipline-section" data-discipline="computational" aria-label="Computational and Embedded Systems projects">
           <ProjectDisciplineHeader discipline={projectDisciplines[6]} />
           <DisciplineProjectIndex discipline={projectDisciplines[6]} />
           <TechnicalProjectCollection discipline="computational" />
           <AdditionalProjectGallery discipline="computational" />
           <DisciplineFooterNav index={6} />
         </section>
+        </details>
       </div>
     </section>
   );
@@ -3039,6 +3622,15 @@ type Credential = {
 };
 
 const credentials: Credential[] = [
+  {
+    name: "Golden Key International Honour Society",
+    provider: "Golden Key International Honour Society",
+    date: "December 15, 2026",
+    category: "Academic Recognition",
+    description: "Lifetime member. Golden Key invites students to join based on academic achievement.",
+    href: "/certificates/golden-key.pdf",
+    previewSrc: "/assets/certificates/golden-key.webp",
+  },
   {
     name: "Master of Engineering Honour Roll",
     provider: "University of Windsor | Faculty of Engineering",
@@ -3062,7 +3654,7 @@ const credentials: Credential[] = [
     provider: "CADCIM Technologies | Udemy",
     date: "May 29, 2026 | 6.5 hours",
     category: "Electrical Design",
-    description: "Project-based AutoCAD Electrical training supported by the MCC schematic and panel-layout work shown in this portfolio.",
+    description: "Applied AutoCAD Electrical to a motor control centre schematic and its corresponding panel layout.",
     href: "/certificates/autocad-electrical-2026.pdf",
     previewSrc: "/assets/certificates/autocad-electrical.webp",
   },
@@ -3071,7 +3663,7 @@ const credentials: Credential[] = [
     provider: "Ontario Society of Professional Engineers",
     date: "September 12, 2025 | Member No. 40057096",
     category: "Professional Membership",
-    description: "Professional membership with the Ontario Society of Professional Engineers. Professional membership, not P.Eng. licensure.",
+    description: "This document records my membership in the Ontario Society of Professional Engineers. OSPE membership does not confer P.Eng. licensure.",
     href: "/certificates/ospe-membership-certificate.pdf",
     previewSrc: "/assets/certificates/ospe-membership-certificate.webp",
   },
@@ -3098,7 +3690,7 @@ const credentials: Credential[] = [
     provider: "Rutgers University | Coursera",
     date: "December 25, 2025",
     category: "Procurement",
-    description: "Core purchasing terminology, supplier processes and procurement decision support.",
+    description: "Covered purchasing terminology, supplier processes and the information buyers use to compare offers.",
     href: "/certificates/procurement-basics.pdf",
     previewSrc: "/assets/certificates/procurement-basics.webp",
   },
@@ -3134,7 +3726,7 @@ const credentials: Credential[] = [
     provider: "Khalda Petroleum Company (Apache)",
     date: "August 20 to September 3, 2022",
     category: "Industrial Training",
-    description: "Field exposure to MV systems, transformers, ESP motors, variable speed drives, maintenance practices and HSE.",
+    description: "Field training in medium-voltage systems, transformers, submersible pump motors, variable-speed drives, maintenance and site safety.",
     href: "/certificates/khalda-petroleum-electrical-training.pdf",
     previewSrc: "/assets/certificates/khalda-petroleum-electrical-training.webp",
   },
@@ -3143,7 +3735,7 @@ const credentials: Credential[] = [
     provider: "Smart Solar Company",
     date: "September 30, 2021",
     category: "Solar Energy",
-    description: "Solar-station training connected to the El Serag Refrigerator Project and practical rooftop PV work.",
+    description: "Practical training in rooftop photovoltaic installation on the El Serag Refrigerator Project.",
     href: "/certificates/smart-solar-training.pdf",
     previewSrc: "/assets/certificates/smart-solar-training.webp",
   },
@@ -3250,7 +3842,7 @@ function EducationSection() {
           <header className="education-heading">
             <div>
               <p className="section-label section-label-light">Education</p>
-              <h2 id="education-title">Electrical engineering education<br />and graduate specialization.</h2>
+              <h2 id="education-title">Degrees and specializations</h2>
             </div>
           </header>
 
@@ -3267,24 +3859,26 @@ function EducationSection() {
                 </div>
                 <a id="honour-roll-evidence" className="education-honour-link" href="/certificates/university-of-windsor-meng-honour-roll.pdf" target="_blank" rel="noreferrer">
                   <span>Academic Recognition</span>
-                  <strong>View Master of Engineering Honour Roll</strong>
+                  <strong>View Honour Roll document</strong>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
                 </a>
+                <a className="education-honour-link" href="/certificates/golden-key.pdf" target="_blank" rel="noreferrer">
+                  <span>Lifetime member · December 2026</span>
+                  <strong>Golden Key International Honour Society ↗</strong>
+                </a>
                 <figure className="education-photo">
-                  <img src="/assets/education/meng-graduation.webp" alt="Ahmed ElMetwally at his Master of Engineering graduation wearing honour cords" loading="lazy" />
+                  <img src="/assets/education/meng-graduation.webp" alt="Ahmed Elmetwally at his Master of Engineering graduation wearing honour cords" loading="lazy" />
                   <figcaption>Master of Engineering graduation | Honour cords and academic recognition</figcaption>
                 </figure>
                 <p className="education-summary">
-                  Completed all degree requirements, including an engineering co-op work term.
-                  Graduate coursework focused on power systems, energy storage, EV power conversion,
-                  engineering modelling and simulation using MATLAB, Simulink and PSAT, and engineering
-                  project management.
+                  I completed a co-op term at PowerCo Canada and used MATLAB, Simulink and PSAT to analyse power systems, energy storage and EV power conversion. My coursework also covered engineering project management.
                 </p>
               </div>
               <div className="education-coursework" aria-label="Master of Engineering coursework">
                 <p>Selected coursework</p>
                 <div>{mengCourses.map((course) => <span key={course}>{course}</span>)}</div>
               </div>
+            <div className="degree-links"><a href="#project-01">Power system analysis →</a><a href="#role-powerco">Co-op at PowerCo →</a></div>
             </article>
 
             <article className="education-card education-card-bsc">
@@ -3295,21 +3889,21 @@ function EducationSection() {
                 <span className="education-program-note">ABET-accredited | September 2018 to July 2023</span>
                 <div className="education-grade">
                   <strong>95%</strong>
-                  <div><span>3.8 / 4.0</span><span>Excellent with Honours | Top-three academic standing</span></div>
+                  <div><span>3.8 / 4.0</span><span>Excellent with Honours | Ranked in the top three</span></div>
                 </div>
                 <figure className="education-photo education-photo-bsc">
-                  <img src="/assets/education/bsc-graduation.webp" alt="Ahmed ElMetwally at his Bachelor of Science graduation holding his degree certificate" loading="lazy" />
+                  <img src="/assets/education/bsc-graduation.webp" alt="Ahmed Elmetwally at his Bachelor of Science graduation holding his degree certificate" loading="lazy" />
                   <figcaption>Bachelor of Science graduation | Electrical Energy Engineering</figcaption>
                 </figure>
                 <p className="education-summary">
-                  Built a broad electrical-energy foundation through power-system analysis,
-                  machines, protection, power electronics, control, high voltage and renewable-energy projects.
+                  I studied electrical machines, power systems, protection, power electronics, control, high voltage and renewable energy. For my graduation project, I led a team of four that built a battery swapping station for electric scooters.
                 </p>
               </div>
               <div className="education-coursework" aria-label="Bachelor of Science technical areas">
                 <p>Technical foundation</p>
                 <div>{bscAreas.map((area) => <span key={area}>{area}</span>)}</div>
               </div>
+            <div className="degree-links"><a href="#project-06">Battery swapping prototype →</a><a href="#project-02">Protection studies →</a></div>
             </article>
           </div>
         </div>
@@ -3317,7 +3911,23 @@ function EducationSection() {
   );
 }
 
+const credentialGroups = [
+  { title: "All records", categories: [] },
+  { title: "Recognition and membership", categories: ["Academic Recognition", "Professional Membership"] },
+  { title: "Electrical design", categories: ["Electrical Design & BIM", "Electrical Design", "Power Systems & Design", "Electrical Distribution", "Building Systems"] },
+  { title: "Energy and fieldwork", categories: ["Solar Energy", "Renewable Energy", "Industrial Training"] },
+  { title: "AI and procurement", categories: ["AI & Professional Development", "Procurement"] },
+  { title: "Workshops and competitions", categories: ["International Training", "Automotive Engineering", "Technical Workshop", "Robotics Competition"] },
+];
+const credentialIndex: PortfolioSearchItem[] = credentials.map(c => ({
+  title: c.name, summary: c.provider, keywords: [c.category, c.description], category: "Supporting document", href: c.href || "#certifications",
+}));
 function CertificationsContact() {
+  const [filter, setFilter] = useState(0);
+  const [allRecords, setAllRecords] = useState(false);
+  const groups = credentialGroups.map(g => ({ ...g, items: credentials.filter(c => !g.categories.length || g.categories.includes(c.category)) }));
+  const selected = groups[filter];
+  const visibleRecords = filter || allRecords ? selected.items : selected.items.slice(0,6);
   const contactInterests = [
     "Power Systems",
     "Electrical Design",
@@ -3334,27 +3944,33 @@ function CertificationsContact() {
           <header className="certifications-heading">
             <div>
               <p className="section-label">Certifications &amp; Training</p>
-              <h2 id="certifications-title">Continued technical development.</h2>
+              <h2 id="certifications-title">Credentials and training</h2>
             </div>
             <div className="certifications-intro">
               <p>
-                Courses, technical training and professional credentials across electrical design,
-                power distribution, renewable energy, artificial intelligence, procurement and automation.
-                Each item below includes the original certificate or supporting PDF.
+                Browse academic recognition, professional membership, courses and field training. Each entry links to its supporting document.
               </p>
             </div>
           </header>
 
+          <div className="credential-filter" role="group" aria-label="Filter records">
+            {groups.map((group, index) => (
+              <button type="button" key={group.title} aria-pressed={filter===index} onClick={()=>{ setFilter(index); setAllRecords(false); }}>
+                {group.title} <span>{group.items.length}</span>
+              </button>
+            ))}
+          </div>
+          <p className="credential-count" role="status">Showing {visibleRecords.length} of {credentials.length} records</p>
           <div className="certification-grid">
-            {credentials.map((credential, index) => (
+            {visibleRecords.map((credential) => (
               <article className="certification-card" key={credential.name}>
                 <div className="certification-topline">
-                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <span>{String(credentials.indexOf(credential) + 1).padStart(2, "0")}</span>
                   <span>{credential.category}</span>
                 </div>
                 {credential.previewSrc && credential.href ? (
                   <a className="certification-preview" href={credential.href} target="_blank" rel="noreferrer" aria-label={`View ${credential.name} credential`}>
-                    <img src={credential.previewSrc} alt={`${credential.name} certificate for Ahmed ElMetwally`} loading="lazy" />
+                    <img src={credential.previewSrc} alt={`${credential.name} document for Ahmed Elmetwally`} loading="lazy" />
                   </a>
                 ) : null}
                 <h3>{credential.name}</h3>
@@ -3364,14 +3980,15 @@ function CertificationsContact() {
                   <time>{credential.date}</time>
                   {credential.href ? (
                     <a href={credential.href} target="_blank" rel="noreferrer">
-                      View Credential
+                      View document
                       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
                     </a>
-                  ) : <span>Verified training</span>}
+                  ) : <span>Training record</span>}
                 </div>
               </article>
             ))}
           </div>
+          {filter === 0 && <button className="records-more" type="button" aria-expanded={allRecords} onClick={() => { if (allRecords) document.getElementById("certifications")?.scrollIntoView(); setAllRecords(!allRecords); }}>{allRecords ? "Show fewer records" : "View all "+credentials.length+" records"}</button>}
         </div>
       </section>
 
@@ -3380,11 +3997,9 @@ function CertificationsContact() {
         <div className="contact-shell">
           <div className="contact-copy">
             <p className="section-label section-label-light">Contact</p>
-            <h2 id="contact-title">Let&apos;s connect.</h2>
+            <h2 id="contact-title">Contact Ahmed</h2>
             <p>
-              I am open to early-career opportunities in Canada across electrical engineering,
-              power systems, electrical design, renewable energy, EV batteries, project coordination
-              and supplier-focused technical work.
+              I’m based in Mississauga, Ontario. Get in touch to discuss a project, compare design approaches or ask about the calculations behind my work.
             </p>
             <div className="contact-interests" aria-label="Areas of interest">
               {contactInterests.map((interest) => <span key={interest}>{interest}</span>)}
@@ -3403,14 +4018,14 @@ function CertificationsContact() {
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
             </a>
             <a href="/resume/Ahmed-ElMetwally-Resume.pdf" target="_blank" rel="noreferrer">
-              <span>03 | Resume</span>
-              <strong>View current resume</strong>
+              <span>03 | Résumé</span>
+              <strong>View résumé (PDF)</strong>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
             </a>
           </div>
         </div>
         <footer className="site-footer">
-          <p>© 2026 Ahmed ElMetwally</p>
+          <p>© 2026 Ahmed Elmetwally</p>
           <p>Electrical Engineering Portfolio</p>
           <a href="#hero">Back to top <span aria-hidden="true">↑</span></a>
         </footer>
@@ -3419,22 +4034,47 @@ function CertificationsContact() {
   );
 }
 
+function DrawingSpotlight() {
+  const [active, setActive] = useState(0);
+  const views = [
+    { title: "Overview", file: "overview", alt: "Coordinated Revit view of the rack rows, overhead routes and electrical rooms" },
+    { title: "Equipment", file: "equipment", alt: "Electrical equipment and cable tray layout with the rack rows isolated" },
+    { title: "Floor plan", file: "plan", alt: "Power distribution plan showing five rack rows between the electrical rooms" },
+  ];
+  const view = views[active];
+  return (
+    <aside className="drawing-spot" aria-labelledby="spot-title">
+      <div className="spot-intro"><span>Project spotlight</span><span>Revit + ETAP</span></div>
+      <h2 id="spot-title">Data centre critical power</h2>
+      <div className="plate">
+        <div className="plate-controls" role="group" aria-label="Choose a Revit drawing">
+          {views.map((v, i) => (
+            <button key={v.file} type="button" aria-pressed={i === active} onClick={() => setActive(i)}>{v.title}</button>
+          ))}
+        </div>
+        <a className="plate-link" href="/assets/northline/coordination.pdf" target="_blank" rel="noreferrer" aria-label="Open all eight coordination drawings (PDF)">
+          <img loading="lazy" decoding="async" src={`/assets/northline/${view.file}.webp`} alt={view.alt} width="1541" height="945" />
+          <span>8 drawings ↗</span>
+        </a>
+      </div>
+      <p>For a 1 MW IT load, I compared seven operating cases to see how maintenance could affect voltage at 50 dual-fed racks.</p>
+      <a className="case-link" href="/studies/p01-data-centre-critical-power/index.html">Read the voltage study <span aria-hidden="true">→</span></a>
+    </aside>
+  );
+}
+
 export default function Home() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
   const searchButtonRef = useRef<HTMLButtonElement>(null);
   const searchPanelRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const normalizedSearchQuery = searchQuery.trim().toLowerCase();
   const searchResults = normalizedSearchQuery
-    ? portfolioSearchItems.filter((item) =>
-        [item.title, item.category, item.summary, ...item.keywords]
-          .join(" ")
-          .toLowerCase()
-          .includes(normalizedSearchQuery)
-      )
+    ? [...fullSearchIndex, ...credentialIndex].filter((item) => matchesSearch(item, normalizedSearchQuery))
     : portfolioSearchItems.slice(0, 5);
 
   useEffect(() => {
@@ -3447,6 +4087,8 @@ export default function Home() {
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
+        if (searchButtonRef.current?.getAttribute("aria-expanded") === "true") searchButtonRef.current.focus();
+        if (menuButtonRef.current?.getAttribute("aria-expanded") === "true") menuButtonRef.current.focus();
         setMenuOpen(false);
         setSearchOpen(false);
       }
@@ -3491,7 +4133,7 @@ export default function Home() {
         entry.target.classList.add("reveal-visible");
         observer.unobserve(entry.target);
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.01 });
 
     targets.forEach((target) => observer.observe(target));
     return () => observer.disconnect();
@@ -3501,14 +4143,26 @@ export default function Home() {
     let frame = 0;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    const showChapter = (item: HTMLElement | null) => {
+      const chapter = item?.closest<HTMLDetailsElement>("details.chapter-fold");
+      if (chapter) chapter.open = true;
+    };
+    const onHash = () => {
+      const item = document.getElementById(location.hash.slice(1));
+      if (!item?.closest("details.chapter-fold")) return;
+      showChapter(item);
+      item.scrollIntoView();
+    };
+    onHash();
+    window.addEventListener("hashchange",onHash);
     const onAnchorClick = (event: MouseEvent) => {
       const origin = event.target as Element | null;
       const anchor = origin?.closest<HTMLAnchorElement>('a[href^="#"]');
-      if (!anchor) return;
+      if (!anchor || anchor.classList.contains("skip-content")) return;
       const targetId = anchor.getAttribute("href")?.slice(1);
       const target = targetId ? document.getElementById(targetId) : null;
       if (!target) return;
-
+      showChapter(target);
       event.preventDefault();
       window.cancelAnimationFrame(frame);
       const start = window.scrollY;
@@ -3534,19 +4188,22 @@ export default function Home() {
     document.addEventListener("click", onAnchorClick);
     return () => {
       document.removeEventListener("click", onAnchorClick);
+      window.removeEventListener("hashchange",onHash);
       window.cancelAnimationFrame(frame);
     };
   }, []);
 
   return (
     <div className="site-shell">
+      <a className="skip-content" href="#main-content">Skip to main content</a>
+      <Script src="/studies/inspect.js" strategy="afterInteractive" />
       <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
         <div className="nav-shell">
-          <a className="brand" href="#hero" aria-label="Ahmed ElMetwally, home">
+          <a className="brand" href="#hero" aria-label="Ahmed Elmetwally, home">
             <span className="brand-portrait" aria-hidden="true">
               <img src="/assets/about/ahmed-portrait.webp" alt="" />
             </span>
-            <span>Ahmed ElMetwally</span>
+            <span>Ahmed Elmetwally</span>
           </a>
           <nav className="desktop-nav" aria-label="Primary navigation">
             {navItems.map((item) => (
@@ -3571,6 +4228,7 @@ export default function Home() {
             </button>
             <a className="nav-cta" href="#contact">Let&apos;s Connect</a>
             <button
+              ref={menuButtonRef}
               className={`menu-toggle ${menuOpen ? "is-open" : ""}`}
               type="button"
               aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
@@ -3591,15 +4249,15 @@ export default function Home() {
           id="portfolio-search"
           className={`portfolio-search-panel ${searchOpen ? "is-open" : ""}`}
           role="search"
-          aria-label="Search Ahmed ElMetwally's portfolio"
-          aria-hidden={!searchOpen}
+          aria-label="Search Ahmed Elmetwally's portfolio"
+          inert={!searchOpen} aria-hidden={!searchOpen}
         >
           <div className="portfolio-search-head">
             <div>
               <span>Portfolio Search</span>
-              <strong>Find the projects, skills and results most relevant to your role.</strong>
+              <strong>Search by project, employer, skill or credential.</strong>
             </div>
-            <button type="button" onClick={() => setSearchOpen(false)} aria-label="Close portfolio search">
+            <button type="button" onClick={() => { setSearchOpen(false); searchButtonRef.current?.focus(); }} aria-label="Close portfolio search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
             </button>
           </div>
@@ -3611,15 +4269,15 @@ export default function Home() {
               type="search"
               value={searchQuery}
               onChange={(event) => setSearchQuery(event.target.value)}
-              placeholder="Search skills, projects, tools or experience"
+              placeholder="Search projects, skills, employers or credentials"
               autoComplete="off"
             />
             {searchQuery ? (
               <button type="button" onClick={() => setSearchQuery("")} aria-label="Clear search">Clear</button>
             ) : <kbd>ESC</kbd>}
           </label>
-          <div className="portfolio-search-keywords" aria-label="Popular hiring keywords">
-            <span>Popular hiring keywords</span>
+          <div className="portfolio-search-keywords" aria-label="Suggested searches">
+            <span>Suggested searches</span>
             <div>
               {popularSearchKeywords.map((keyword) => (
                 <button key={keyword} type="button" onClick={() => setSearchQuery(keyword)}>{keyword}</button>
@@ -3629,7 +4287,7 @@ export default function Home() {
           <div className="portfolio-search-results" aria-live="polite">
             <div className="portfolio-search-results-head">
               <span>{normalizedSearchQuery ? `${searchResults.length} matches` : "Suggested paths"}</span>
-              <small>Choose a result to jump directly to that section</small>
+              <small>Select a section or supporting document</small>
             </div>
             {searchResults.length ? (
               <div className="portfolio-search-result-list">
@@ -3643,12 +4301,12 @@ export default function Home() {
                 ))}
               </div>
             ) : (
-              <p className="portfolio-search-empty">No exact match yet. Try Electrical Design, Power Systems, EV Batteries, Procurement or MATLAB.</p>
+              <p className="portfolio-search-empty">No matches. Try Electrical Design, Power Systems, EV Batteries, Procurement or MATLAB.</p>
             )}
           </div>
         </div>
         <nav
-          id="mobile-navigation"
+          id="mobile-navigation" inert={!menuOpen}
           className={`mobile-nav ${menuOpen ? "is-open" : ""}`}
           aria-label="Mobile navigation"
         >
@@ -3665,71 +4323,41 @@ export default function Home() {
         </nav>
       </header>
 
-      <main>
-        <section id="hero" className="hero-section" aria-labelledby="hero-title">
-          <ParticleCanvas />
-          <div className="hero-ribbon ribbon-one" aria-hidden="true" />
-          <div className="hero-ribbon ribbon-two" aria-hidden="true" />
-          <div className="hero-grid-lines" aria-hidden="true" />
-          <div className="hero-container">
-            <div className="hero-copy">
-              <div className="status-pill">
-                <span className="status-dot" aria-hidden="true" />
-                Open to early-career engineering opportunities in Canada
+      <main id="main-content" tabIndex={-1}>
+        <section id="hero" className="landing" aria-labelledby="hero-title">
+          <div className="landing-layout">
+            <div className="identity">
+              <p className="availability">Field/Office Coordinator · Kiewit’s Ganotec District</p>
+              <div className="nameplate">
+                <img src="/assets/about/ahmed-portrait.webp" alt="Ahmed Elmetwally" />
+                <h1 id="hero-title">Ahmed<br />Elmetwally</h1>
               </div>
-              <p className="hero-kicker">Electrical Engineering Graduate | MEng</p>
-              <div className="hero-name-lockup">
-                <figure className="hero-portrait" aria-label="Portrait of Ahmed ElMetwally">
-                  <img src="/assets/about/ahmed-portrait.webp" alt="Portrait of Ahmed ElMetwally" />
-                </figure>
-                <h1 id="hero-title"><span>Ahmed</span><span>ElMetwally</span></h1>
+              <p className="degree-line">MEng · Electrical and Computer Engineering</p>
+              <p className="positioning">I work in industrial construction and study how electrical systems perform under load, from data centres to EV charging depots.</p>
+              <p className="experience-line">I lead by setting clear priorities and asking my team what I’ve missed. When a plan falls short, I try a different approach and follow through.</p>
+              <div className="landing-actions">
+                <a className="button button-primary" href="#projects">Browse 34 projects <span aria-hidden="true">↓</span></a>
+                <a className="button button-secondary" href="/resume/Ahmed-ElMetwally-Resume.pdf" target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+                <a className="landing-contact" href="#contact">Contact</a>
               </div>
-              <p className="hero-disciplines">
-                Power Systems <span>•</span> Electrical Design <span>•</span> Renewable Energy{" "}
-                <span>•</span> EV Batteries <span>•</span> Project Coordination
-              </p>
-              <p className="hero-intro">
-                Electrical engineering graduate with experience across power systems, electrical design,
-                energy-market analysis, supplier management, renewable energy and battery systems. My
-                professional work includes electricity-price forecasting and facility billing models,
-                supplier quality and process improvement, procurement research and technical coordination.
-                My engineering projects include power-system studies, Revit and AutoCAD electrical design,
-                EV power conversion and battery-system development.
-              </p>
-              <div className="hero-actions">
-                <a className="button button-primary" href="#featured">
-                  View Engineering Work
-                  <svg className="wrench-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z" />
-                  </svg>
-                </a>
-                <a className="button button-secondary" href="#contact">Contact Me</a>
-              </div>
+            </div>
+            <DrawingSpotlight />
+          </div>
+          <div className="landing-foot">
+            <details>
+              <summary>Career highlights and education</summary>
+              <div className="profile-grid">
+                <div><p className="profile-bio">I led a team of four that built a battery swapping station for electric scooters. At Telecom Egypt, I helped recover 103,000 devices and save about US$120,000. At PowerCo Canada, I compared 14 solar suppliers and built a three-year electricity price forecast.</p>
               <ul className="hero-meta" aria-label="Professional details">
                 <li><span>Education</span>Master of Engineering (MEng)</li>
-                <li><span>Registration status</span>Engineer-in-Training (EIT) application pending, Engineers and Geoscientists British Columbia (EGBC)</li>
-                <li><span>Focus</span>Electrical Engineering</li>
-              </ul>
-            </div>
-
-            <aside className="hero-visual" aria-label="Engineering focus areas">
-              <div className="visual-topline visual-topline-single"><span>Electrical Engineering Portfolio</span></div>
-              <div className="visual-structure" aria-hidden="true">
-                <span className="beam beam-a" /><span className="beam beam-b" /><span className="beam beam-c" />
-                <span className="structure-node node-a" /><span className="structure-node node-b" /><span className="structure-node node-c" />
-              </div>
-              <div className="focus-stack">
-                <p className="focus-label">Engineering focus</p>
-                <div className="focus-row"><span>01</span><strong>Power systems</strong></div>
-                <div className="focus-row"><span>02</span><strong>Electrical design</strong></div>
-                <div className="focus-row"><span>03</span><strong>Energy &amp; EV systems</strong></div>
-                <div className="focus-row"><span>04</span><strong>Project coordination</strong></div>
-              </div>
-              <div className="visual-proof" aria-label="Academic results">
+                <li><span>Professional goal</span>Obtain a licence through Professional Engineers Ontario (PEO).</li>
+                <li><span>Focus</span>Electrical engineering, renewable energy engineering, and electrical and computer engineering</li>
+              </ul></div>
+                <div className="visual-proof" aria-label="Academic results">
                 <div className="proof-row">
                   <div>
                     <span className="proof-institution">University of Windsor</span>
-                    <p>Master of Engineering | Honour Roll</p>
+                    <p>MEng Honour Roll · Golden Key lifetime member</p>
                   </div>
                   <strong className="proof-grade">
                     <span className="grade-main">93.13%</span>
@@ -3748,12 +4376,25 @@ export default function Home() {
                   </strong>
                 </div>
               </div>
-            </aside>
+
+              </div>
+            </details>
+            <a href="#featured">Selected work ↓</a>
           </div>
-          <div className="hero-bottom">
-            <a href="#featured" className="scroll-cue"><span aria-hidden="true" />Scroll to selected work</a>
-            <p>Engineering projects documented through methods, calculations, drawings, models and results.</p>
-          </div>
+      <nav className="floating-contact-dock" aria-label="Quick contact">
+        <a className="floating-contact-primary" href="#contact">
+          <span>Let&apos;s Connect</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+        </a>
+        <a href="mailto:ahmedoelmetwally@gmail.com" aria-label="Email Ahmed Elmetwally">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6" /></svg>
+          <span>Email</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ahmedoelmetwally/" target="_blank" rel="noreferrer" aria-label="Ahmed Elmetwally on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9v8M7 6.5v.01M11 17v-4.5a3 3 0 0 1 6 0V17M11 9v8" /></svg>
+          <span>LinkedIn</span>
+        </a>
+      </nav>
         </section>
 
         <FeaturedWork />
@@ -3763,20 +4404,7 @@ export default function Home() {
         <SelectedProjects />
         <CertificationsContact />
       </main>
-      <nav className="floating-contact-dock" aria-label="Quick contact">
-        <a className="floating-contact-primary" href="#contact">
-          <span>Let&apos;s Connect</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
-        </a>
-        <a href="mailto:ahmedoelmetwally@gmail.com" aria-label="Email Ahmed ElMetwally">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6" /></svg>
-          <span>Email</span>
-        </a>
-        <a href="https://www.linkedin.com/in/ahmedoelmetwally/" target="_blank" rel="noreferrer" aria-label="Ahmed ElMetwally on LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9v8M7 6.5v.01M11 17v-4.5a3 3 0 0 1 6 0V17M11 9v8" /></svg>
-          <span>LinkedIn</span>
-        </a>
-      </nav>
+
     </div>
   );
 }

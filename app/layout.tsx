@@ -3,27 +3,28 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ahmedoelmetwally.github.io/"),
-  title: "Ahmed ElMetwally | Electrical Engineering Portfolio",
-  description:
-    "Electrical engineering portfolio featuring power systems, electrical design, energy analysis, renewable energy, EV battery projects, project coordination and professional technical experience.",
+  title: "Ahmed Elmetwally | Electrical Engineering Portfolio",
+  description: "Ahmed Elmetwally, MEng, is a Field/Office Coordinator at Kiewit’s Ganotec District. Explore 34 projects in electrical design, power systems and renewable energy.",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Ahmed ElMetwally | Electrical Engineering Portfolio",
-    description:
-      "Power systems, electrical design, renewable energy, EV batteries and project coordination supported by documented engineering work and measurable professional results.",
+    url: "/",
+    locale: "en_CA",
+    title: "Ahmed Elmetwally | Electrical Engineering Portfolio",
+    description: "Ahmed Elmetwally, MEng, is a Field/Office Coordinator at Kiewit’s Ganotec District. Explore 34 projects in electrical design, power systems and renewable energy.",
     type: "website",
     images: [
       {
         url: "/linkedin-sharing.png",
         width: 1200,
         height: 630,
-        alt: "Ahmed ElMetwally Electrical Engineering Portfolio",
+        alt: "Ahmed Elmetwally Electrical Engineering Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ahmed ElMetwally | Electrical Engineering Portfolio",
-    description: "Power systems, electrical design, energy, EV batteries and project coordination.",
+    title: "Ahmed Elmetwally | Electrical Engineering Portfolio",
+    description: "Ahmed Elmetwally, MEng, is a Field/Office Coordinator at Kiewit’s Ganotec District. Explore 34 projects in electrical design, power systems and renewable energy.",
     images: ["/linkedin-sharing.png"],
   },
   icons: {
@@ -41,7 +42,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en-CA">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
